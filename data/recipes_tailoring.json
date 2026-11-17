@@ -209,9 +209,9 @@
     "profession": "Tailoring",
     "skill_req": 75,
     "orange": 75,
-    "yellow": 90,
-    "green": 97,
-    "grey": 105,
+    "yellow": 78,
+    "green": 82,
+    "grey": 85,
     "quality": "common",
     "reagents": [
       {
@@ -223,6 +223,31 @@
     "ilvl": 0,
     "slot": "Trade Goods",
     "vendor_price": 25
+  },
+  {
+    "id": 10047,
+    "name": "Simple Kilt",
+    "profession": "Tailoring",
+    "skill_req": 75,
+    "orange": 75,
+    "yellow": 100,
+    "green": 117,
+    "grey": 135,
+    "quality": "common",
+    "reagents": [
+      {
+        "item": "Bolt of Linen Cloth",
+        "count": 4
+      },
+      {
+        "item": "Fine Thread",
+        "count": 1
+      }
+    ],
+    "yield_count": 1,
+    "ilvl": 18,
+    "slot": "Legs",
+    "vendor_price": 120
   },
   {
     "id": 4240,
