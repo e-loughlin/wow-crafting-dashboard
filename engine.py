@@ -72,6 +72,72 @@ class CraftingEngine:
             return self.prices[item_name].get("price", 0)
         return 0
 
+    def is_vendor(self, item_name: str) -> bool:
+        """Returns True if the item is known to be purchased from trade vendors."""
+        if item_name in self.prices:
+            return bool(self.prices[item_name].get("is_vendor", False))
+        vendor_keywords = ["Thread", "Dye", "Wood", "Vial", "Flint", "Salt", "Rod"]
+        return any(kw in item_name for kw in vendor_keywords)
+
+    @staticmethod
+    def _consolidate_plan_steps(steps: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        if not steps:
+            return []
+        import copy
+        consolidated = []
+        curr = copy.deepcopy(steps[0])
+        for s in steps[1:]:
+            if s["recipe_name"] == curr["recipe_name"] and s.get("action") == curr.get("action"):
+                curr["to_skill"] = s["to_skill"]
+                curr["crafts"] += s["crafts"]
+                curr["total_copper"] = curr.get("total_copper", 0) + s.get("total_copper", 0)
+                if "extra_copper" in curr:
+                    curr["extra_copper"] += s.get("extra_copper", 0)
+                if "ah_revenue" in curr:
+                    curr["ah_revenue"] += s.get("ah_revenue", 0)
+
+                # Merge bought_from_vendor_or_ah
+                b_map = {b["item"]: b for b in curr.get("bought_from_vendor_or_ah", [])}
+                for b in s.get("bought_from_vendor_or_ah", []):
+                    it = b["item"]
+                    if it in b_map:
+                        b_map[it]["count"] += b["count"]
+                        b_map[it]["cost"] += b["cost"]
+                    else:
+                        b_map[it] = copy.deepcopy(b)
+                curr["bought_from_vendor_or_ah"] = list(b_map.values())
+
+                # Merge consumed_from_inventory
+                c_map = {c["item"]: c for c in curr.get("consumed_from_inventory", [])}
+                for c in s.get("consumed_from_inventory", []):
+                    it = c["item"]
+                    if it in c_map:
+                        c_map[it]["count"] += c["count"]
+                    else:
+                        c_map[it] = copy.deepcopy(c)
+                curr["consumed_from_inventory"] = list(c_map.values())
+
+                # Merge consumed_from_pool
+                p_map = {p["item"]: p for p in curr.get("consumed_from_pool", [])}
+                for p in s.get("consumed_from_pool", []):
+                    it = p["item"]
+                    if it in p_map:
+                        p_map[it]["count"] = round(p_map[it]["count"] + p["count"], 1)
+                    else:
+                        p_map[it] = copy.deepcopy(p)
+                curr["consumed_from_pool"] = list(p_map.values())
+
+                # Update note with merged counts
+                if curr.get("action") == "Stash in Bags (Crafted Reagent)":
+                    curr["note"] = f"Kept {curr['crafts']}x in bags for upcoming recipes"
+                elif curr.get("action") == "Disenchant for Mats":
+                    curr["note"] = f"Disenchant all {curr['crafts']}x for enchanting materials"
+            else:
+                consolidated.append(curr)
+                curr = copy.deepcopy(s)
+        consolidated.append(curr)
+        return consolidated
+
     def set_price(self, item_name: str, price_copper: int) -> None:
         if item_name in self.prices:
             self.prices[item_name]["price"] = price_copper
@@ -514,14 +580,34 @@ class CraftingEngine:
                         raw_cloth, mult, _ = bolt_to_cloth[rg_name]
                         cloth_count = deficit * mult
                         shopping_tailoring[raw_cloth] = shopping_tailoring.get(raw_cloth, 0) + cloth_count
-                        cost_def = cloth_count * self.get_price(raw_cloth)
+                        u_price = self.get_price(raw_cloth)
+                        cost_def = cloth_count * u_price
                         step_out_of_pocket += cost_def
-                        bought_this_step.append({"item": raw_cloth, "count": cloth_count, "cost": cost_def})
+                        is_v = self.is_vendor(raw_cloth)
+                        bought_this_step.append({
+                            "item": raw_cloth,
+                            "count": cloth_count,
+                            "unit_cost": u_price,
+                            "cost": cost_def,
+                            "is_vendor": is_v,
+                            "source": "Vendor" if is_v else "AH / Farm",
+                            "note": f"Crafts {deficit}x {rg_name}"
+                        })
                     else:
                         shopping_tailoring[rg_name] = shopping_tailoring.get(rg_name, 0) + deficit
-                        cost_def = deficit * self.get_price(rg_name)
+                        u_price = self.get_price(rg_name)
+                        cost_def = deficit * u_price
                         step_out_of_pocket += cost_def
-                        bought_this_step.append({"item": rg_name, "count": deficit, "cost": cost_def})
+                        is_v = self.is_vendor(rg_name)
+                        bought_this_step.append({
+                            "item": rg_name,
+                            "count": deficit,
+                            "unit_cost": u_price,
+                            "cost": cost_def,
+                            "is_vendor": is_v,
+                            "source": "Vendor" if is_v else "AH / Farm",
+                            "note": ""
+                        })
 
             total_tailor_cost += step_out_of_pocket
 
@@ -650,18 +736,34 @@ class CraftingEngine:
 
             # Deduct used materials from pool or add to shopping list
             step_extra_cost = 0
+            consumed_from_pool_e = []
+            bought_this_step_e = []
             for rg in recipe_e.get("reagents", []):
                 rg_name = rg["item"]
                 needed_units = rg["count"] * crafts_needed_e
                 avail = enchanting_mat_pool.get(rg_name, 0.0)
                 if avail >= needed_units:
                     enchanting_mat_pool[rg_name] -= needed_units
+                    consumed_from_pool_e.append({"item": rg_name, "count": needed_units})
                 else:
-                    deficit = needed_units - avail
-                    enchanting_mat_pool[rg_name] = 0.0
-                    deficit_int = int(math.ceil(deficit))
+                    if avail > 0:
+                        consumed_from_pool_e.append({"item": rg_name, "count": round(avail, 1)})
+                        needed_units -= avail
+                        enchanting_mat_pool[rg_name] = 0.0
+                    deficit_int = int(math.ceil(needed_units))
                     shopping_enchanting[rg_name] = shopping_enchanting.get(rg_name, 0) + deficit_int
-                    step_extra_cost += deficit_int * self.get_price(rg_name)
+                    u_price = self.get_price(rg_name)
+                    cost_def = deficit_int * u_price
+                    step_extra_cost += cost_def
+                    is_v = self.is_vendor(rg_name)
+                    bought_this_step_e.append({
+                        "item": rg_name,
+                        "count": deficit_int,
+                        "unit_cost": u_price,
+                        "cost": cost_def,
+                        "is_vendor": is_v,
+                        "source": "Vendor" if is_v else "AH / Farm"
+                    })
 
             total_enchant_extra_cost += step_extra_cost
 
@@ -675,7 +777,9 @@ class CraftingEngine:
                 "crafts": crafts_needed_e,
                 "is_wand": best_e["is_wand"],
                 "extra_copper": step_extra_cost,
-                "ah_revenue": (best_e["ah_sale"] * crafts_needed_e) if best_e["is_wand"] else 0
+                "ah_revenue": (best_e["ah_sale"] * crafts_needed_e) if best_e["is_wand"] else 0,
+                "consumed_from_pool": consumed_from_pool_e,
+                "bought_from_vendor_or_ah": bought_this_step_e
             })
 
             current_enchant += pts_to_do
@@ -725,6 +829,10 @@ class CraftingEngine:
         total_expenses = total_tailor_cost + total_enchant_extra_cost
         total_revenue = total_wand_ah_revenue + excess_mats_revenue + surplus_bolt_revenue
         net_profit_loss = total_revenue - total_expenses
+
+        # Consolidate consecutive steps of identical recipes into cohesive stages
+        tailor_plan = self._consolidate_plan_steps(tailor_plan)
+        enchant_plan = self._consolidate_plan_steps(enchant_plan)
 
         return {
             "tailor_range": [tailor_start, tailor_target],

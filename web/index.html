@@ -811,35 +811,86 @@
           badgeColor = 'bg-amber-500/10 text-amber-300 border-amber-500/30';
         }
 
-        let costText = step.total_copper > 0 
-          ? `Out-of-pocket: ${formatMoney(step.total_copper)}` 
-          : `<span class="text-emerald-400 font-medium">0c (Reused Inventory Bolts)</span>`;
-
-        let subBadges = '';
+        // Reagents from bags
+        let bagsListHtml = '';
         if (step.consumed_from_inventory && step.consumed_from_inventory.length > 0) {
-          const invList = step.consumed_from_inventory.map(c => `${c.count}x ${c.item}`).join(', ');
-          subBadges += `<div class="text-sky-400 text-[11px] mt-0.5 flex items-center gap-1"><span>📦</span> Reused ${invList} from bags (0c cloth cost)</div>`;
+          const invList = step.consumed_from_inventory.map(c => `<span class="font-mono font-bold text-sky-300">${c.count}x</span> ${c.item}`).join(', ');
+          bagsListHtml = `
+            <div class="text-sky-400 text-[11px] mt-1.5 flex items-center gap-1.5 bg-sky-950/30 border border-sky-800/40 px-2 py-1 rounded">
+              <span>📦</span> <span><strong>Use from Bags:</strong> ${invList} <span class="text-sky-500 text-[10px]">(0c cloth cost &bull; crafted earlier)</span></span>
+            </div>
+          `;
         }
+
+        // Note / Action explanation
+        let noteHtml = '';
         if (step.action.includes('Stash')) {
-          subBadges += `<div class="text-amber-400/90 text-[11px] mt-0.5 flex items-center gap-1"><span>✨</span> ${step.note || 'Stashed in bags to supply upcoming recipes'}</div>`;
+          noteHtml = `<div class="text-amber-400/90 text-[11px] mt-1 flex items-center gap-1"><span>✨</span> ${step.note || 'Stashed in bags to supply upcoming recipes'}</div>`;
         } else if (step.note && !step.action.includes('Disenchant')) {
-          subBadges += `<div class="text-slate-500 text-[11px] mt-0.5">${step.note}</div>`;
+          noteHtml = `<div class="text-slate-500 text-[11px] mt-1">${step.note}</div>`;
+        }
+
+        // Items to buy for this stage
+        let buyListHtml = '';
+        if (step.bought_from_vendor_or_ah && step.bought_from_vendor_or_ah.length > 0) {
+          const itemsHtml = step.bought_from_vendor_or_ah.map(b => {
+            const isV = b.is_vendor;
+            const tagStyle = isV 
+              ? 'bg-blue-500/10 text-blue-400 border-blue-500/30' 
+              : 'bg-amber-500/10 text-amber-400 border-amber-500/30';
+            const noteText = b.note ? `<span class="text-slate-500 text-[10px] ml-1">(${b.note})</span>` : '';
+            return `
+              <div class="flex items-center justify-between py-1 px-2.5 bg-slate-900/80 rounded border border-slate-800 text-[11px]">
+                <div class="flex items-center gap-1.5">
+                  <span class="font-mono font-bold text-amber-300">${b.count}x</span>
+                  <span class="text-slate-200 font-medium">${b.item}</span>
+                  ${noteText}
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="font-mono text-slate-400 text-[10px]">${formatMoney(b.cost)}</span>
+                  <span class="px-1.5 py-0.2 rounded border text-[9px] font-semibold uppercase tracking-wider ${tagStyle}">${b.source}</span>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+          buyListHtml = `
+            <div class="mt-2.5 pt-2 border-t border-slate-800/80">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-amber-400/90 mb-1.5 flex items-center justify-between">
+                <span class="flex items-center gap-1"><span>🛒</span> Buy for this stage (${step.bought_from_vendor_or_ah.length} item${step.bought_from_vendor_or_ah.length > 1 ? 's' : ''}):</span>
+                <span class="font-mono font-normal text-slate-400">Stage Cost: ${formatMoney(step.total_copper)}</span>
+              </div>
+              <div class="space-y-1">
+                ${itemsHtml}
+              </div>
+            </div>
+          `;
+        } else {
+          buyListHtml = `
+            <div class="mt-2 pt-2 border-t border-slate-800/80 text-[11px] text-emerald-400/90 flex items-center gap-1.5">
+              <span>✅</span> <span><strong>0 Items to Buy:</strong> 100% supplied from previously crafted bag inventory</span>
+            </div>
+          `;
         }
 
         const row = document.createElement("div");
-        row.className = "p-3 bg-slate-950/60 rounded-xl border border-slate-800/80 flex items-center justify-between text-xs";
+        row.className = "p-3 bg-slate-950/60 rounded-xl border border-slate-800/80 text-xs";
         row.innerHTML = `
-          <div>
-            <div class="flex items-center gap-2">
-              <span class="font-mono text-amber-400 font-bold">${step.from_skill} → ${step.to_skill}</span>
-              <span class="font-semibold ${qualityClass}">${step.recipe_name}</span>
+          <div class="flex items-center justify-between">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-amber-400 font-bold text-sm">${step.from_skill} → ${step.to_skill}</span>
+                <span class="font-semibold text-sm ${qualityClass}">${step.recipe_name}</span>
+              </div>
+              <div class="text-slate-400 text-[11px] mt-0.5">
+                Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span>
+              </div>
             </div>
-            <div class="text-slate-400 text-[11px] mt-1">
-              Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span> &bull; ${costText}
-            </div>
-            ${subBadges}
+            <span class="px-2 py-0.5 rounded border text-[11px] font-medium whitespace-nowrap ml-2 ${badgeColor}">${step.action}</span>
           </div>
-          <span class="px-2 py-0.5 rounded border text-[11px] font-medium whitespace-nowrap ml-2 ${badgeColor}">${step.action}</span>
+          ${bagsListHtml}
+          ${noteHtml}
+          ${buyListHtml}
         `;
         tList.appendChild(row);
       });
@@ -855,20 +906,75 @@
           ? `<span class="px-2 py-0.5 rounded border text-[11px] font-medium bg-amber-500/10 text-amber-300 border-amber-500/30">Sell Wand on AH (+${formatMoney(step.ah_revenue)})</span>`
           : `<span class="px-2 py-0.5 rounded border text-[11px] font-medium bg-cyan-500/10 text-cyan-400 border-cyan-500/30">Used Disenchant Mats</span>`;
 
+        // Materials from pool
+        let poolListHtml = '';
+        if (step.consumed_from_pool && step.consumed_from_pool.length > 0) {
+          const pList = step.consumed_from_pool.map(c => `<span class="font-mono font-bold text-cyan-300">${c.count}x</span> ${c.item}`).join(', ');
+          poolListHtml = `
+            <div class="text-cyan-400 text-[11px] mt-1.5 flex items-center gap-1.5 bg-cyan-950/30 border border-cyan-800/40 px-2 py-1 rounded">
+              <span>🔮</span> <span><strong>From Tailor Disenchant:</strong> ${pList}</span>
+            </div>
+          `;
+        }
+
+        // Items to buy for this stage
+        let buyListHtmlE = '';
+        if (step.bought_from_vendor_or_ah && step.bought_from_vendor_or_ah.length > 0) {
+          const itemsHtml = step.bought_from_vendor_or_ah.map(b => {
+            const isV = b.is_vendor;
+            const tagStyle = isV 
+              ? 'bg-blue-500/10 text-blue-400 border-blue-500/30' 
+              : 'bg-amber-500/10 text-amber-400 border-amber-500/30';
+            return `
+              <div class="flex items-center justify-between py-1 px-2.5 bg-slate-900/80 rounded border border-slate-800 text-[11px]">
+                <div class="flex items-center gap-1.5">
+                  <span class="font-mono font-bold text-cyan-300">${b.count}x</span>
+                  <span class="text-slate-200 font-medium">${b.item}</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="font-mono text-slate-400 text-[10px]">${formatMoney(b.cost)}</span>
+                  <span class="px-1.5 py-0.2 rounded border text-[9px] font-semibold uppercase tracking-wider ${tagStyle}">${b.source}</span>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+          buyListHtmlE = `
+            <div class="mt-2.5 pt-2 border-t border-slate-800/80">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-cyan-400/90 mb-1.5 flex items-center justify-between">
+                <span class="flex items-center gap-1"><span>🛒</span> Buy for this stage:</span>
+                <span class="font-mono font-normal text-slate-400">Extra AH Cost: ${formatMoney(step.extra_copper)}</span>
+              </div>
+              <div class="space-y-1">
+                ${itemsHtml}
+              </div>
+            </div>
+          `;
+        } else {
+          buyListHtmlE = `
+            <div class="mt-2 pt-2 border-t border-slate-800/80 text-[11px] text-emerald-400/90 flex items-center gap-1.5">
+              <span>✅</span> <span><strong>0 Extra Mats:</strong> 100% free from Tailoring disenchant pool</span>
+            </div>
+          `;
+        }
+
         const row = document.createElement("div");
-        row.className = "p-3 bg-slate-950/60 rounded-xl border border-slate-800/80 flex items-center justify-between text-xs";
+        row.className = "p-3 bg-slate-950/60 rounded-xl border border-slate-800/80 text-xs";
         row.innerHTML = `
-          <div>
-            <div class="flex items-center gap-2">
-              <span class="font-mono text-cyan-400 font-bold">${step.from_skill} → ${step.to_skill}</span>
-              <span class="font-semibold text-white">${step.recipe_name}</span>
+          <div class="flex items-center justify-between">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-cyan-400 font-bold text-sm">${step.from_skill} → ${step.to_skill}</span>
+                <span class="font-semibold text-white text-sm">${step.recipe_name}</span>
+              </div>
+              <div class="text-slate-400 text-[11px] mt-0.5">
+                Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span>
+              </div>
             </div>
-            <div class="text-slate-400 text-[11px] mt-1">
-              Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span>
-              ${step.extra_copper > 0 ? `&bull; Extra AH Reagents: ${formatMoney(step.extra_copper)}` : `&bull; <span class="text-emerald-400 font-medium">100% Free from Tailor DE!</span>`}
-            </div>
+            ${badge}
           </div>
-          ${badge}
+          ${poolListHtml}
+          ${buyListHtmlE}
         `;
         eList.appendChild(row);
       });
