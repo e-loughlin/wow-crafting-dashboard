@@ -2150,6 +2150,10 @@
                       <span class="text-slate-400">AH Cut (5%):</span>
                       <span class="text-rose-400">-${item.ah_buyout > 0 ? formatMoney(item.ah_buyout * 0.05) : '0c'}</span>
                     </div>
+                    <div class="flex justify-between border-t border-slate-900/80 pt-1 text-[11px]">
+                      <span class="text-slate-400">Listing Deposit (24h):</span>
+                      <span class="text-slate-300 font-mono">${formatMoney(item.deposit_24h || 0)} <span class="text-[10px] text-emerald-400 font-normal font-sans">(100% refunded on sale)</span></span>
+                    </div>
                     <div class="flex justify-between border-t border-slate-800 pt-1 font-bold">
                       <span class="text-amber-300">Net Profit to Craft & Sell:</span>
                       <span class="${isAhProfit ? 'text-emerald-400' : 'text-slate-500'}">${item.ah_buyout > 0 ? (isAhProfit ? '+' : '') + formatMoney(item.net_ah_profit) : '-'}</span>

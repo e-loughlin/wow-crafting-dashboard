@@ -338,6 +338,7 @@ class CraftingEngine:
 
             ah_price = self.get_price(recipe["name"])
             vendor_price = recipe.get("vendor_price", 0)
+            deposit_24h = max(1, int(vendor_price * 0.30)) if vendor_price > 0 else 0
 
             best_action = "Disenchant"
             best_val = edv
@@ -362,6 +363,7 @@ class CraftingEngine:
                 "de_breakdown": de_data["breakdown"],
                 "ah_price": ah_price,
                 "vendor_price": vendor_price,
+                "deposit_24h": deposit_24h,
                 "best_action": best_action
             })
 
@@ -386,6 +388,9 @@ class CraftingEngine:
             craft_cost, reagents = self.calculate_craft_cost(recipe)
             ah_buyout = self.get_price(recipe["name"])
             vendor_price = recipe.get("vendor_price", 0)
+            deposit_12h = max(1, int(vendor_price * 0.15)) if vendor_price > 0 else 0
+            deposit_24h = max(1, int(vendor_price * 0.30)) if vendor_price > 0 else 0
+            deposit_48h = max(1, int(vendor_price * 0.60)) if vendor_price > 0 else 0
 
             is_green = recipe.get("quality") in ["uncommon", "rare"]
             de_data = self.calculate_disenchant_value(recipe.get("ilvl", 0), recipe.get("quality", "common"), "armor") if is_green else {"edv": 0, "breakdown": []}
@@ -424,6 +429,9 @@ class CraftingEngine:
                 "craft_cost": craft_cost,
                 "ah_buyout": ah_buyout,
                 "vendor_price": vendor_price,
+                "deposit_12h": deposit_12h,
+                "deposit_24h": deposit_24h,
+                "deposit_48h": deposit_48h,
                 "edv": edv,
                 "de_breakdown": de_data.get("breakdown", []),
                 "net_ah_profit": net_ah_profit,
