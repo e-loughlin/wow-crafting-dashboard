@@ -428,23 +428,39 @@ class CraftingEngine:
         return catalog
 
     def get_skillup_probability(self, recipe: Dict[str, Any], current_skill: int) -> float:
-        """Returns the authentic WoW skill-up probability (0.0 to 1.0) based on orange/yellow/green/grey thresholds."""
-        orange = recipe.get("orange", recipe["skill_req"])
+        """
+        Returns the authentic World of Warcraft Classic skill-up probability (0.0 to 1.0):
+        - Below orange: 0.0 (cannot craft / no skillup)
+        - Orange (orange to yellow): 1.0 (100% guaranteed skill-up)
+        - Yellow / Green (yellow to grey): (grey - current_skill) / (grey - yellow)
+        - Grey (>= grey): 0.0 (trivial, 0% chance)
+        """
+        orange = recipe.get("orange", recipe.get("skill_req", 1))
         yellow = recipe.get("yellow", orange + 15)
-        green = recipe.get("green", yellow + 15)
-        grey = recipe.get("grey", green + 15)
+        grey = recipe.get("grey", yellow + 30)
 
         if current_skill < orange or current_skill >= grey:
             return 0.0
         if current_skill < yellow:
             return 1.0  # Orange: 100% guaranteed skill-up
-        if current_skill < green:
-            # Yellow: Linear decay from 100% down to 50%
-            ratio = (current_skill - yellow) / max(1, green - yellow)
-            return 1.0 - (0.50 * ratio)
-        # Green: Steep decay from 50% down to 5%
-        ratio = (current_skill - green) / max(1, grey - green)
-        return max(0.05, 0.50 * (1.0 - ratio))
+        
+        # Authentic Classic WoW formula for Yellow & Green:
+        return max(0.0, min(1.0, (grey - current_skill) / max(1, grey - yellow)))
+
+    def calculate_crafts_for_range(self, recipe: Dict[str, Any], from_skill: int, to_skill: int) -> int:
+        """
+        Calculates total expected crafts required to progress from from_skill to to_skill.
+        Sums 1 / p(s) point-by-point, capturing real-world probability decay as skill rises.
+        """
+        if to_skill <= from_skill:
+            return 0
+        total_crafts = 0.0
+        for s in range(from_skill, to_skill):
+            prob = self.get_skillup_probability(recipe, s)
+            if prob <= 0.0:
+                return 999999
+            total_crafts += 1.0 / prob
+        return int(math.ceil(total_crafts))
 
     def optimize_dual_leveling(
         self,
@@ -490,11 +506,20 @@ class CraftingEngine:
                 break
 
             scored_candidates = []
-            has_orange_or_yellow = any(self.get_skillup_probability(r, current_tailor) >= 0.50 for r in candidates)
+            orange_candidates = [
+                r for r in candidates
+                if self.get_skillup_probability(r, current_tailor) >= 1.0
+            ]
+            has_orange = len(orange_candidates) > 0
+            has_orange_or_yellow = any(self.get_skillup_probability(r, current_tailor) >= 0.40 for r in candidates)
 
             for r in candidates:
                 prob = self.get_skillup_probability(r, current_tailor)
                 if prob <= 0.0 or current_tailor >= r.get("grey", 0):
+                    continue
+
+                # Strict Classic Rule: Never level on Green if Orange or Yellow recipes exist!
+                if prob < 0.40 and has_orange_or_yellow:
                     continue
 
                 # Calculate marginal out-of-pocket cost per craft using current inventory
@@ -525,7 +550,7 @@ class CraftingEngine:
                 eff_cost_per_point = net_cost * expected_crafts_per_point
 
                 # Intelligent upfront bolt crafting bonus:
-                if is_bolt and prob >= 0.50:
+                if is_bolt and prob >= 0.40:
                     target = bolt_to_cloth[r["name"]][2]
                     cur_b = reagent_inventory.get(r["name"], 0)
                     if cur_b < target:
@@ -533,9 +558,9 @@ class CraftingEngine:
                     else:
                         eff_cost_per_point -= 1500
 
-                # Strongly penalize green recipes if reliable orange/yellow recipes exist
-                if prob < 0.50 and has_orange_or_yellow:
-                    eff_cost_per_point += 2500
+                # Strict Orange Priority: If guaranteed orange gear recipes exist, heavily penalize yellow gear RNG
+                if has_orange and prob < 1.0 and not is_bolt:
+                    eff_cost_per_point += 50000
 
                 # Preference bonus for disenchantable greens to fuel Enchanting
                 if policy in ["balanced_profit", "self_sustaining"] and is_green and prob >= 0.50:
@@ -559,7 +584,7 @@ class CraftingEngine:
             best = scored_candidates[0]
             recipe = best["recipe"]
 
-            # Advance by skill step up to next color threshold or grey
+            # Advance by skill step up to next color threshold or next trainer unlock
             if current_tailor < recipe.get("yellow", current_tailor + 10):
                 limit = recipe["yellow"]
             elif current_tailor < recipe.get("green", current_tailor + 10):
@@ -567,12 +592,18 @@ class CraftingEngine:
             else:
                 limit = recipe.get("grey", current_tailor + 10)
 
+            # Never overshoot when a new recipe becomes trainable at the profession trainer
+            for cand in self.tailoring_recipes:
+                req = cand.get("skill_req", 0)
+                if current_tailor < req < limit:
+                    limit = req
+
             max_points = min(tailor_target - current_tailor, 10)
             points_to_do = min(max_points, limit - current_tailor)
             points_to_do = min(points_to_do, recipe.get("grey", 300) - current_tailor)
             points_to_do = max(1, points_to_do)
 
-            crafts_needed = int(math.ceil(points_to_do / best["prob"]))
+            crafts_needed = self.calculate_crafts_for_range(recipe, current_tailor, current_tailor + points_to_do)
             
             step_out_of_pocket = 0
             consumed_this_step = []
@@ -720,11 +751,20 @@ class CraftingEngine:
                 break
 
             scored_enchants = []
-            has_orange_or_yellow_e = any(self.get_skillup_probability(r, current_enchant) >= 0.50 for r in candidates)
+            orange_candidates_e = [
+                r for r in candidates
+                if self.get_skillup_probability(r, current_enchant) >= 1.0
+            ]
+            has_orange_e = len(orange_candidates_e) > 0
+            has_orange_or_yellow_e = any(self.get_skillup_probability(r, current_enchant) >= 0.40 for r in candidates)
 
             for r in candidates:
                 prob = self.get_skillup_probability(r, current_enchant)
                 if prob <= 0.0 or current_enchant >= r.get("grey", 0):
+                    continue
+
+                # Strict Classic Rule: Never level on Green if Orange or Yellow recipes exist!
+                if prob < 0.40 and has_orange_or_yellow_e:
                     continue
 
                 r_cost = 0
@@ -746,8 +786,9 @@ class CraftingEngine:
                 if is_wand:
                     eff_cost_pt -= 500  # Bonus preference for lucrative wands/staves
 
-                if prob < 0.50 and has_orange_or_yellow_e:
-                    eff_cost_pt += 2000
+                # Strict Orange Priority: If guaranteed orange enchants exist, heavily penalize yellow RNG
+                if has_orange_e and prob < 1.0:
+                    eff_cost_pt += 50000
 
                 scored_enchants.append({
                     "recipe": r,
@@ -773,13 +814,19 @@ class CraftingEngine:
             else:
                 limit_e = recipe_e.get("grey", current_enchant + 10)
 
+            # Never overshoot when a new enchant becomes trainable at the trainer
+            for cand in self.enchanting_recipes:
+                req = cand.get("skill_req", 0)
+                if current_enchant < req < limit_e:
+                    limit_e = req
+
             max_pts = min(enchant_target - current_enchant, 10)
             pts_to_do = min(max_pts, limit_e - current_enchant)
             # HARD CAP: Can NEVER skill up past grey!
             pts_to_do = min(pts_to_do, recipe_e.get("grey", 300) - current_enchant)
             pts_to_do = max(1, pts_to_do)
 
-            crafts_needed_e = int(math.ceil(pts_to_do / best_e["prob"]))
+            crafts_needed_e = self.calculate_crafts_for_range(recipe_e, current_enchant, current_enchant + pts_to_do)
 
             # Deduct used materials from pool or add to shopping list
             step_extra_cost = 0
@@ -832,6 +879,7 @@ class CraftingEngine:
                 "to_skill": current_enchant + pts_to_do,
                 "recipe_name": recipe_e["name"],
                 "crafts": crafts_needed_e,
+                "action": "Sell Wand on AH" if best_e["is_wand"] else "Skill-up Training",
                 "is_wand": best_e["is_wand"],
                 "extra_copper": step_extra_cost,
                 "total_copper": step_extra_cost,

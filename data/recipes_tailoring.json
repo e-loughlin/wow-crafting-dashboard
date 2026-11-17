@@ -284,9 +284,9 @@
     "profession": "Tailoring",
     "skill_req": 75,
     "orange": 75,
-    "yellow": 100,
-    "green": 117,
-    "grey": 135,
+    "yellow": 85,
+    "green": 100,
+    "grey": 115,
     "quality": "common",
     "reagents": [
       {
@@ -302,6 +302,35 @@
     "ilvl": 18,
     "slot": "Legs",
     "vendor_price": 120
+  },
+  {
+    "id": 2587,
+    "name": "Gray Woolen Shirt",
+    "profession": "Tailoring",
+    "skill_req": 100,
+    "orange": 100,
+    "yellow": 115,
+    "green": 122,
+    "grey": 130,
+    "quality": "common",
+    "reagents": [
+      {
+        "item": "Bolt of Woolen Cloth",
+        "count": 2
+      },
+      {
+        "item": "Fine Thread",
+        "count": 1
+      },
+      {
+        "item": "Gray Dye",
+        "count": 1
+      }
+    ],
+    "yield_count": 1,
+    "ilvl": 20,
+    "slot": "Shirt",
+    "vendor_price": 100
   },
   {
     "id": 4240,
