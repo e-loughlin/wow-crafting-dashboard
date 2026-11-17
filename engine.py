@@ -132,6 +132,9 @@ class CraftingEngine:
                 stage_cost = curr.get("total_copper", curr.get("extra_copper", 0))
                 curr["net_copper"] = curr["estimated_earnings"] - stage_cost
 
+                # Merge vendor baseline
+                curr["tot_vendor"] = curr.get("tot_vendor", 0) + s.get("tot_vendor", 0)
+
                 # Update notes and descriptions with merged counts
                 e_type = curr.get("earnings_type", "")
                 if e_type == "AH Sale":
@@ -139,7 +142,13 @@ class CraftingEngine:
                 elif e_type == "Vendor Sale":
                     curr["earnings_desc"] = f"Vendor all {curr['crafts']}x for {CraftingEngine.format_money_simple(curr['estimated_earnings'])}"
                 elif e_type == "Disenchant Value":
-                    curr["earnings_desc"] = f"Disenchant all {curr['crafts']}x for ~{CraftingEngine.format_money_simple(curr['estimated_earnings'])} in materials"
+                    edv_tot = curr["estimated_earnings"]
+                    tot_v = curr.get("tot_vendor", 0)
+                    v_diff = edv_tot - tot_v
+                    if tot_v > 0 and v_diff > 0:
+                        curr["earnings_desc"] = f"Disenchant all {curr['crafts']}x for ~{CraftingEngine.format_money_simple(edv_tot)} in mats (vs Vendor: {CraftingEngine.format_money_simple(tot_v)}, +{CraftingEngine.format_money_simple(v_diff)} gain)"
+                    else:
+                        curr["earnings_desc"] = f"Disenchant all {curr['crafts']}x for ~{CraftingEngine.format_money_simple(edv_tot)} in enchanting materials"
                 elif e_type == "Reagent Stash":
                     curr["earnings_desc"] = f"Stashed {curr['crafts']}x in bags for upcoming recipes"
 
@@ -692,9 +701,14 @@ class CraftingEngine:
                 })
                 action_type = "Disenchant for Mats"
                 edv_tot = crafts_needed * best["edv"]
+                tot_v = vendor_unit * crafts_needed
                 est_earnings = edv_tot
                 earnings_type = "Disenchant Value"
-                earnings_desc = f"Disenchant all {crafts_needed}x for ~{self.format_money_simple(edv_tot)} in enchanting materials"
+                v_diff = edv_tot - tot_v
+                if tot_v > 0 and v_diff > 0:
+                    earnings_desc = f"Disenchant all {crafts_needed}x for ~{self.format_money_simple(edv_tot)} in mats (vs Vendor: {self.format_money_simple(tot_v)}, +{self.format_money_simple(v_diff)} gain)"
+                else:
+                    earnings_desc = f"Disenchant all {crafts_needed}x for ~{self.format_money_simple(edv_tot)} in enchanting materials"
                 note = f"Disenchant all {crafts_needed}x for enchanting materials"
             else:
                 action_type = "Vendor" if vendor_unit > 0 else "Keep / Use"
@@ -721,7 +735,9 @@ class CraftingEngine:
                 "note": note,
                 "consumed_from_inventory": consumed_this_step,
                 "bought_from_vendor_or_ah": bought_this_step,
-                "edv_each": best["edv"]
+                "edv_each": best["edv"],
+                "vendor_unit": vendor_unit,
+                "tot_vendor": vendor_unit * crafts_needed
             })
 
             current_tailor += points_to_do
