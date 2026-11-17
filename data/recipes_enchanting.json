@@ -7,7 +7,7 @@
     "orange": 1,
     "yellow": 15,
     "green": 30,
-    "grey": 45,
+    "grey": 40,
     "quality": "common",
     "reagents": [
       { "item": "Strange Dust", "count": 1 }
@@ -24,7 +24,7 @@
     "orange": 10,
     "yellow": 35,
     "green": 60,
-    "grey": 85,
+    "grey": 75,
     "quality": "uncommon",
     "reagents": [
       { "item": "Simple Wood", "count": 1 },
@@ -44,7 +44,7 @@
     "orange": 10,
     "yellow": 25,
     "green": 40,
-    "grey": 55,
+    "grey": 50,
     "quality": "common",
     "reagents": [
       { "item": "Lesser Magic Essence", "count": 1 },
@@ -55,356 +55,14 @@
     "type": "Enchant"
   },
   {
-    "id": 7457,
-    "name": "Enchant Bracer - Minor Stamina",
-    "profession": "Enchanting",
-    "skill_req": 50,
-    "orange": 50,
-    "yellow": 65,
-    "green": 80,
-    "grey": 95,
-    "quality": "common",
-    "reagents": [
-      { "item": "Strange Dust", "count": 3 }
-    ],
-    "yield_count": 1,
-    "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 14807,
-    "name": "Greater Magic Wand",
-    "profession": "Enchanting",
-    "skill_req": 70,
-    "orange": 70,
-    "yellow": 95,
-    "green": 115,
-    "grey": 135,
-    "quality": "uncommon",
-    "reagents": [
-      { "item": "Simple Wood", "count": 1 },
-      { "item": "Greater Magic Essence", "count": 1 }
-    ],
-    "yield_count": 1,
-    "slot": "Ranged (Wand)",
-    "type": "Crafted Item",
-    "ilvl": 20,
-    "vendor_price": 150
-  },
-  {
-    "id": 7748,
-    "name": "Enchant Bracer - Minor Agility",
-    "profession": "Enchanting",
-    "skill_req": 80,
-    "orange": 80,
-    "yellow": 95,
-    "green": 110,
-    "grey": 125,
-    "quality": "common",
-    "reagents": [
-      { "item": "Strange Dust", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 7779,
-    "name": "Enchant Bracer - Lesser Stamina",
-    "profession": "Enchanting",
-    "skill_req": 100,
-    "orange": 100,
-    "yellow": 115,
-    "green": 130,
-    "grey": 145,
-    "quality": "common",
-    "reagents": [
-      { "item": "Soul Dust", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 14809,
-    "name": "Lesser Mystic Wand",
-    "profession": "Enchanting",
-    "skill_req": 115,
-    "orange": 115,
-    "yellow": 130,
-    "green": 145,
-    "grey": 160,
-    "quality": "uncommon",
-    "reagents": [
-      { "item": "Star Wood", "count": 1 },
-      { "item": "Lesser Astral Essence", "count": 1 },
-      { "item": "Soul Dust", "count": 1 }
-    ],
-    "yield_count": 1,
-    "slot": "Ranged (Wand)",
-    "type": "Crafted Item",
-    "ilvl": 30,
-    "vendor_price": 350
-  },
-  {
-    "id": 7788,
-    "name": "Enchant Bracer - Greater Defense",
-    "profession": "Enchanting",
-    "skill_req": 130,
-    "orange": 130,
-    "yellow": 145,
-    "green": 160,
-    "grey": 175,
-    "quality": "common",
-    "reagents": [
-      { "item": "Soul Dust", "count": 2 },
-      { "item": "Lesser Astral Essence", "count": 1 }
-    ],
-    "yield_count": 1,
-    "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 13501,
-    "name": "Enchant Bracer - Lesser Strength",
-    "profession": "Enchanting",
-    "skill_req": 140,
-    "orange": 140,
-    "yellow": 155,
-    "green": 170,
-    "grey": 185,
-    "quality": "common",
-    "reagents": [
-      { "item": "Soul Dust", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 14810,
-    "name": "Greater Mystic Wand",
-    "profession": "Enchanting",
-    "skill_req": 155,
-    "orange": 155,
-    "yellow": 170,
-    "green": 185,
-    "grey": 200,
-    "quality": "uncommon",
-    "reagents": [
-      { "item": "Star Wood", "count": 1 },
-      { "item": "Greater Astral Essence", "count": 1 },
-      { "item": "Soul Dust", "count": 1 }
-    ],
-    "yield_count": 1,
-    "slot": "Ranged (Wand)",
-    "type": "Crafted Item",
-    "ilvl": 35,
-    "vendor_price": 550
-  },
-  {
-    "id": 13622,
-    "name": "Enchant Bracer - Greater Stamina",
-    "profession": "Enchanting",
-    "skill_req": 170,
-    "orange": 170,
-    "yellow": 185,
-    "green": 200,
-    "grey": 215,
-    "quality": "common",
-    "reagents": [
-      { "item": "Vision Dust", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 13661,
-    "name": "Enchant Bracer - Greater Strength",
-    "profession": "Enchanting",
-    "skill_req": 180,
-    "orange": 180,
-    "yellow": 195,
-    "green": 210,
-    "grey": 225,
-    "quality": "common",
-    "reagents": [
-      { "item": "Vision Dust", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 13644,
-    "name": "Enchant Bracer - Superior Stamina",
-    "profession": "Enchanting",
-    "skill_req": 205,
-    "orange": 205,
-    "yellow": 220,
-    "green": 235,
-    "grey": 250,
-    "quality": "common",
-    "reagents": [
-      { "item": "Vision Dust", "count": 4 }
-    ],
-    "yield_count": 1,
-    "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 13890,
-    "name": "Enchant Boots - Minor Speed",
-    "profession": "Enchanting",
-    "skill_req": 225,
-    "orange": 225,
-    "yellow": 240,
-    "green": 255,
-    "grey": 270,
-    "quality": "rare",
-    "reagents": [
-      { "item": "Small Radiant Shard", "count": 1 },
-      { "item": "Aquamarine", "count": 1 },
-      { "item": "Lesser Nether Essence", "count": 1 }
-    ],
-    "yield_count": 1,
-    "slot": "Boots",
-    "type": "Enchant"
-  },
-  {
-    "id": 13915,
-    "name": "Enchant Bracer - Greater Agility",
-    "profession": "Enchanting",
-    "skill_req": 225,
-    "orange": 225,
-    "yellow": 240,
-    "green": 255,
-    "grey": 270,
-    "quality": "common",
-    "reagents": [
-      { "item": "Dream Dust", "count": 2 },
-      { "item": "Greater Nether Essence", "count": 1 }
-    ],
-    "yield_count": 1,
-    "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 13931,
-    "name": "Enchant Chest - Superior Defense",
-    "profession": "Enchanting",
-    "skill_req": 230,
-    "orange": 230,
-    "yellow": 245,
-    "green": 260,
-    "grey": 275,
-    "quality": "common",
-    "reagents": [
-      { "item": "Vision Dust", "count": 3 }
-    ],
-    "yield_count": 1,
-    "slot": "Chest",
-    "type": "Enchant"
-  },
-  {
-    "id": 13941,
-    "name": "Enchant Chest - Greater Stamina",
-    "profession": "Enchanting",
-    "skill_req": 245,
-    "orange": 245,
-    "yellow": 260,
-    "green": 275,
-    "grey": 290,
-    "quality": "common",
-    "reagents": [
-      { "item": "Dream Dust", "count": 3 }
-    ],
-    "yield_count": 1,
-    "slot": "Chest",
-    "type": "Enchant"
-  },
-  {
-    "id": 20008,
-    "name": "Enchant Bracer - Greater Intellect",
-    "profession": "Enchanting",
-    "skill_req": 255,
-    "orange": 255,
-    "yellow": 270,
-    "green": 285,
-    "grey": 300,
-    "quality": "common",
-    "reagents": [
-      { "item": "Lesser Eternal Essence", "count": 3 }
-    ],
-    "yield_count": 1,
-    "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 20014,
-    "name": "Enchant Chest - Greater Stats",
-    "profession": "Enchanting",
-    "skill_req": 275,
-    "orange": 275,
-    "yellow": 290,
-    "green": 305,
-    "grey": 320,
-    "quality": "rare",
-    "reagents": [
-      { "item": "Large Radiant Shard", "count": 3 },
-      { "item": "Dream Dust", "count": 3 },
-      { "item": "Greater Eternal Essence", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Chest",
-    "type": "Enchant"
-  },
-  {
-    "id": 20025,
-    "name": "Enchant Bracer - Superior Agility",
-    "profession": "Enchanting",
-    "skill_req": 295,
-    "orange": 295,
-    "yellow": 305,
-    "green": 315,
-    "grey": 325,
-    "quality": "rare",
-    "reagents": [
-      { "item": "Illusion Dust", "count": 4 },
-      { "item": "Greater Eternal Essence", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 20034,
-    "name": "Enchant Weapon - Crusader",
-    "profession": "Enchanting",
-    "skill_req": 300,
-    "orange": 300,
-    "yellow": 310,
-    "green": 320,
-    "grey": 330,
-    "quality": "rare",
-    "reagents": [
-      { "item": "Large Brilliant Shard", "count": 4 },
-      { "item": "Righteous Orb", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Weapon",
-    "type": "Enchant"
-  },
-  {
     "id": 91001,
     "name": "Enchanted Wooden Staff",
     "profession": "Enchanting",
     "skill_req": 35,
     "orange": 35,
-    "yellow": 60,
-    "green": 85,
-    "grey": 110,
+    "yellow": 50,
+    "green": 65,
+    "grey": 75,
     "quality": "uncommon",
     "reagents": [
       { "item": "Simple Wood", "count": 2 },
@@ -423,9 +81,9 @@
     "profession": "Enchanting",
     "skill_req": 45,
     "orange": 45,
-    "yellow": 65,
-    "green": 85,
-    "grey": 105,
+    "yellow": 55,
+    "green": 65,
+    "grey": 75,
     "quality": "common",
     "reagents": [
       { "item": "Strange Dust", "count": 2 }
@@ -435,14 +93,68 @@
     "type": "Enchant"
   },
   {
+    "id": 7457,
+    "name": "Enchant Bracer - Minor Stamina",
+    "profession": "Enchanting",
+    "skill_req": 50,
+    "orange": 50,
+    "yellow": 65,
+    "green": 75,
+    "grey": 85,
+    "quality": "common",
+    "reagents": [
+      { "item": "Strange Dust", "count": 3 }
+    ],
+    "yield_count": 1,
+    "slot": "Bracer",
+    "type": "Enchant"
+  },
+  {
+    "id": 14807,
+    "name": "Greater Magic Wand",
+    "profession": "Enchanting",
+    "skill_req": 70,
+    "orange": 70,
+    "yellow": 85,
+    "green": 100,
+    "grey": 110,
+    "quality": "uncommon",
+    "reagents": [
+      { "item": "Simple Wood", "count": 1 },
+      { "item": "Greater Magic Essence", "count": 1 }
+    ],
+    "yield_count": 1,
+    "slot": "Ranged (Wand)",
+    "type": "Crafted Item",
+    "ilvl": 20,
+    "vendor_price": 150
+  },
+  {
+    "id": 7748,
+    "name": "Enchant Bracer - Minor Agility",
+    "profession": "Enchanting",
+    "skill_req": 80,
+    "orange": 80,
+    "yellow": 95,
+    "green": 105,
+    "grey": 115,
+    "quality": "common",
+    "reagents": [
+      { "item": "Strange Dust", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Bracer",
+    "type": "Enchant"
+  },
+  {
     "id": 91003,
     "name": "Enchant Off-Hand - Minor Intellect",
     "profession": "Enchanting",
     "skill_req": 85,
     "orange": 85,
-    "yellow": 105,
-    "green": 125,
-    "grey": 145,
+    "yellow": 95,
+    "green": 105,
+    "grey": 115,
     "quality": "common",
     "reagents": [
       { "item": "Strange Dust", "count": 2 },
@@ -453,14 +165,52 @@
     "type": "Enchant"
   },
   {
+    "id": 7779,
+    "name": "Enchant Bracer - Lesser Stamina",
+    "profession": "Enchanting",
+    "skill_req": 100,
+    "orange": 100,
+    "yellow": 115,
+    "green": 125,
+    "grey": 135,
+    "quality": "common",
+    "reagents": [
+      { "item": "Soul Dust", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Bracer",
+    "type": "Enchant"
+  },
+  {
+    "id": 14809,
+    "name": "Lesser Mystic Wand",
+    "profession": "Enchanting",
+    "skill_req": 115,
+    "orange": 115,
+    "yellow": 130,
+    "green": 140,
+    "grey": 150,
+    "quality": "uncommon",
+    "reagents": [
+      { "item": "Star Wood", "count": 1 },
+      { "item": "Lesser Astral Essence", "count": 1 },
+      { "item": "Soul Dust", "count": 1 }
+    ],
+    "yield_count": 1,
+    "slot": "Ranged (Wand)",
+    "type": "Crafted Item",
+    "ilvl": 30,
+    "vendor_price": 350
+  },
+  {
     "id": 91004,
     "name": "Mystic Idol of Focus",
     "profession": "Enchanting",
     "skill_req": 135,
     "orange": 135,
-    "yellow": 155,
-    "green": 175,
-    "grey": 195,
+    "yellow": 145,
+    "green": 155,
+    "grey": 165,
     "quality": "uncommon",
     "reagents": [
       { "item": "Star Wood", "count": 1 },
@@ -474,14 +224,86 @@
     "vendor_price": 450
   },
   {
+    "id": 13501,
+    "name": "Enchant Bracer - Lesser Strength",
+    "profession": "Enchanting",
+    "skill_req": 140,
+    "orange": 140,
+    "yellow": 155,
+    "green": 165,
+    "grey": 175,
+    "quality": "common",
+    "reagents": [
+      { "item": "Soul Dust", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Bracer",
+    "type": "Enchant"
+  },
+  {
+    "id": 14810,
+    "name": "Greater Mystic Wand",
+    "profession": "Enchanting",
+    "skill_req": 155,
+    "orange": 155,
+    "yellow": 170,
+    "green": 180,
+    "grey": 190,
+    "quality": "uncommon",
+    "reagents": [
+      { "item": "Star Wood", "count": 1 },
+      { "item": "Greater Astral Essence", "count": 1 },
+      { "item": "Soul Dust", "count": 1 }
+    ],
+    "yield_count": 1,
+    "slot": "Ranged (Wand)",
+    "type": "Crafted Item",
+    "ilvl": 35,
+    "vendor_price": 550
+  },
+  {
+    "id": 13622,
+    "name": "Enchant Bracer - Greater Stamina",
+    "profession": "Enchanting",
+    "skill_req": 170,
+    "orange": 170,
+    "yellow": 180,
+    "green": 190,
+    "grey": 200,
+    "quality": "common",
+    "reagents": [
+      { "item": "Vision Dust", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Bracer",
+    "type": "Enchant"
+  },
+  {
+    "id": 13661,
+    "name": "Enchant Bracer - Greater Strength",
+    "profession": "Enchanting",
+    "skill_req": 180,
+    "orange": 180,
+    "yellow": 190,
+    "green": 200,
+    "grey": 210,
+    "quality": "common",
+    "reagents": [
+      { "item": "Vision Dust", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Bracer",
+    "type": "Enchant"
+  },
+  {
     "id": 91005,
     "name": "Runic Shimmering Cane",
     "profession": "Enchanting",
     "skill_req": 185,
     "orange": 185,
-    "yellow": 205,
-    "green": 225,
-    "grey": 245,
+    "yellow": 195,
+    "green": 205,
+    "grey": 215,
     "quality": "uncommon",
     "reagents": [
       { "item": "Star Wood", "count": 2 },
@@ -495,14 +317,85 @@
     "vendor_price": 1200
   },
   {
+    "id": 13644,
+    "name": "Enchant Bracer - Superior Stamina",
+    "profession": "Enchanting",
+    "skill_req": 205,
+    "orange": 205,
+    "yellow": 215,
+    "green": 225,
+    "grey": 235,
+    "quality": "common",
+    "reagents": [
+      { "item": "Vision Dust", "count": 4 }
+    ],
+    "yield_count": 1,
+    "slot": "Bracer",
+    "type": "Enchant"
+  },
+  {
+    "id": 13890,
+    "name": "Enchant Boots - Minor Speed",
+    "profession": "Enchanting",
+    "skill_req": 225,
+    "orange": 225,
+    "yellow": 235,
+    "green": 245,
+    "grey": 255,
+    "quality": "rare",
+    "reagents": [
+      { "item": "Small Radiant Shard", "count": 1 },
+      { "item": "Aquamarine", "count": 1 },
+      { "item": "Lesser Nether Essence", "count": 1 }
+    ],
+    "yield_count": 1,
+    "slot": "Boots",
+    "type": "Enchant"
+  },
+  {
+    "id": 13915,
+    "name": "Enchant Bracer - Greater Agility",
+    "profession": "Enchanting",
+    "skill_req": 225,
+    "orange": 225,
+    "yellow": 235,
+    "green": 245,
+    "grey": 255,
+    "quality": "common",
+    "reagents": [
+      { "item": "Dream Dust", "count": 2 },
+      { "item": "Greater Nether Essence", "count": 1 }
+    ],
+    "yield_count": 1,
+    "slot": "Bracer",
+    "type": "Enchant"
+  },
+  {
+    "id": 13931,
+    "name": "Enchant Chest - Superior Defense",
+    "profession": "Enchanting",
+    "skill_req": 230,
+    "orange": 230,
+    "yellow": 240,
+    "green": 250,
+    "grey": 260,
+    "quality": "common",
+    "reagents": [
+      { "item": "Vision Dust", "count": 3 }
+    ],
+    "yield_count": 1,
+    "slot": "Chest",
+    "type": "Enchant"
+  },
+  {
     "id": 91006,
     "name": "Enchant Off-Hand - Spell Power",
     "profession": "Enchanting",
     "skill_req": 240,
     "orange": 240,
-    "yellow": 255,
-    "green": 270,
-    "grey": 285,
+    "yellow": 250,
+    "green": 260,
+    "grey": 270,
     "quality": "rare",
     "reagents": [
       { "item": "Dream Dust", "count": 4 },
@@ -510,6 +403,59 @@
     ],
     "yield_count": 1,
     "slot": "Off-Hand",
+    "type": "Enchant"
+  },
+  {
+    "id": 13941,
+    "name": "Enchant Chest - Greater Stamina",
+    "profession": "Enchanting",
+    "skill_req": 245,
+    "orange": 245,
+    "yellow": 255,
+    "green": 265,
+    "grey": 275,
+    "quality": "common",
+    "reagents": [
+      { "item": "Dream Dust", "count": 3 }
+    ],
+    "yield_count": 1,
+    "slot": "Chest",
+    "type": "Enchant"
+  },
+  {
+    "id": 20008,
+    "name": "Enchant Bracer - Greater Intellect",
+    "profession": "Enchanting",
+    "skill_req": 255,
+    "orange": 255,
+    "yellow": 265,
+    "green": 275,
+    "grey": 285,
+    "quality": "common",
+    "reagents": [
+      { "item": "Lesser Eternal Essence", "count": 3 }
+    ],
+    "yield_count": 1,
+    "slot": "Bracer",
+    "type": "Enchant"
+  },
+  {
+    "id": 20014,
+    "name": "Enchant Chest - Greater Stats",
+    "profession": "Enchanting",
+    "skill_req": 275,
+    "orange": 275,
+    "yellow": 285,
+    "green": 295,
+    "grey": 305,
+    "quality": "rare",
+    "reagents": [
+      { "item": "Large Radiant Shard", "count": 3 },
+      { "item": "Dream Dust", "count": 3 },
+      { "item": "Greater Eternal Essence", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Chest",
     "type": "Enchant"
   },
   {
@@ -532,5 +478,41 @@
     "type": "Crafted Item",
     "ilvl": 58,
     "vendor_price": 5000
+  },
+  {
+    "id": 20025,
+    "name": "Enchant Bracer - Superior Agility",
+    "profession": "Enchanting",
+    "skill_req": 295,
+    "orange": 295,
+    "yellow": 300,
+    "green": 305,
+    "grey": 310,
+    "quality": "rare",
+    "reagents": [
+      { "item": "Illusion Dust", "count": 4 },
+      { "item": "Greater Eternal Essence", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Bracer",
+    "type": "Enchant"
+  },
+  {
+    "id": 20034,
+    "name": "Enchant Weapon - Crusader",
+    "profession": "Enchanting",
+    "skill_req": 300,
+    "orange": 300,
+    "yellow": 305,
+    "green": 310,
+    "grey": 315,
+    "quality": "rare",
+    "reagents": [
+      { "item": "Large Brilliant Shard", "count": 4 },
+      { "item": "Righteous Orb", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Weapon",
+    "type": "Enchant"
   }
 ]
