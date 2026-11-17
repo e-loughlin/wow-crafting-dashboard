@@ -204,11 +204,11 @@
           <span class="text-xs text-slate-500 mt-1 block">Cloth, threads, dyes & vendor items</span>
         </div>
 
-        <!-- Wand Sales & AH Revenue -->
+        <!-- Crafted Items & AH Sales -->
         <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
-          <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Wand AH Revenue</span>
+          <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Crafted Sales Revenue</span>
           <div id="stat-wand-rev" class="text-xl font-bold font-mono mt-1 text-amber-400">0g 0s 0c</div>
-          <span class="text-xs text-slate-500 mt-1 block">Crafted wands sold on AH (less 5% cut)</span>
+          <span class="text-xs text-slate-500 mt-1 block">Bags &amp; wands sold on AH (less 5% cut)</span>
         </div>
 
         <!-- Surplus Reagents Revenue -->
@@ -842,7 +842,8 @@
     function renderOptimizationResults(data) {
       const f = data.finances;
       document.getElementById("stat-investment").innerHTML = formatMoney(f.total_investment);
-      document.getElementById("stat-wand-rev").innerHTML = formatMoney(f.wand_ah_revenue);
+      const totalCraftSales = (f.wand_ah_revenue || 0) + (f.tailor_sales_revenue || 0);
+      document.getElementById("stat-wand-rev").innerHTML = formatMoney(totalCraftSales);
       document.getElementById("stat-surplus-rev").innerHTML = formatMoney(f.surplus_mats_revenue);
       
       const netElem = document.getElementById("stat-net");

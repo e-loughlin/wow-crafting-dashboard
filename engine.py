@@ -498,6 +498,7 @@ class CraftingEngine:
         tailor_plan = []
         current_tailor = tailor_start
         total_tailor_cost = 0
+        total_tailor_sales_revenue = 0
         tailored_greens = []
         shopping_tailoring: Dict[str, int] = {}
 
@@ -692,10 +693,11 @@ class CraftingEngine:
                 earnings_type = "Reagent Stash"
                 earnings_desc = f"Stashed {units_produced}x in bags (Material value: ~{self.format_money_simple(stashed_val)})"
                 note = f"Kept {units_produced}x in bags for upcoming recipes"
-            elif recipe["name"] in ["Linen Bag", "Woolen Bag", "Small Silk Pack", "Runecloth Bag", "Mooncloth Bag", "Mooncloth"] and item_ah_price > vendor_unit:
+            elif (recipe.get("slot") == "Bag" or (item_ah_price * (1.0 - ah_cut) > vendor_unit and item_ah_price > 0)) and not best["is_green"]:
                 unit_ah_net = int(item_ah_price * (1.0 - ah_cut))
                 tot_ah = unit_ah_net * crafts_needed
                 est_earnings = tot_ah
+                total_tailor_sales_revenue += tot_ah
                 earnings_type = "AH Sale"
                 action_type = "Sell on AH"
                 earnings_desc = f"Sell on AH for ~{self.format_money_simple(tot_ah)} (apx ~{self.format_money_simple(unit_ah_net)} ea net)"
@@ -722,6 +724,7 @@ class CraftingEngine:
                 action_type = "Vendor" if vendor_unit > 0 else "Keep / Use"
                 tot_v = vendor_unit * crafts_needed
                 est_earnings = tot_v
+                total_tailor_sales_revenue += tot_v
                 earnings_type = "Vendor Sale" if vendor_unit > 0 else "Keep / Use"
                 earnings_desc = f"Vendor for {self.format_money_simple(tot_v)}" if vendor_unit > 0 else "Personal gear / craft use"
                 note = f"Vendor for {self.format_money_simple(tot_v)}" if vendor_unit > 0 else ""
@@ -961,7 +964,7 @@ class CraftingEngine:
 
         # Financial Summary
         total_expenses = total_tailor_cost + total_enchant_extra_cost
-        total_revenue = total_wand_ah_revenue + excess_mats_revenue + surplus_bolt_revenue
+        total_revenue = total_wand_ah_revenue + excess_mats_revenue + surplus_bolt_revenue + total_tailor_sales_revenue
         net_profit_loss = total_revenue - total_expenses
 
         # Consolidate consecutive steps of identical recipes into cohesive stages
@@ -982,6 +985,7 @@ class CraftingEngine:
                 "tailor_crafting_cost": total_tailor_cost,
                 "enchanting_deficit_cost": total_enchant_extra_cost,
                 "total_investment": total_expenses,
+                "tailor_sales_revenue": total_tailor_sales_revenue,
                 "wand_ah_revenue": total_wand_ah_revenue,
                 "surplus_mats_revenue": excess_mats_revenue + surplus_bolt_revenue,
                 "total_revenue": total_revenue,
