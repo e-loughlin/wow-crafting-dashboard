@@ -92,6 +92,17 @@
     "Runecloth Cloak": { "id": 14047, "price": 8000, "is_vendor": false, "category": "Crafted Armor" },
     "Runecloth Gloves": { "id": 14048, "price": 8200, "is_vendor": false, "category": "Crafted Armor" },
     "Runecloth Boots": { "id": 14049, "price": 9500, "is_vendor": false, "category": "Crafted Armor" },
-    "Runecloth Pants": { "id": 14050, "price": 11000, "is_vendor": false, "category": "Crafted Armor" }
+    "Runecloth Pants": { "id": 14050, "price": 11000, "is_vendor": false, "category": "Crafted Armor" },
+
+    "Camp Spirit Banner": { "id": 90001, "price": 500, "is_vendor": false, "category": "WoW Forever Utility" },
+    "Tailored Campsite Bedroll": { "id": 90002, "price": 850, "is_vendor": false, "category": "WoW Forever Utility" },
+    "Faction Campsite Pennant": { "id": 90003, "price": 1200, "is_vendor": false, "category": "WoW Forever Utility" },
+    "Silk Camping Canopy": { "id": 90004, "price": 3800, "is_vendor": false, "category": "WoW Forever Utility" },
+    "Mageweave Camp Pavilion": { "id": 90005, "price": 9500, "is_vendor": false, "category": "WoW Forever Utility" },
+
+    "Enchanted Wooden Staff": { "id": 91001, "price": 2800, "is_vendor": false, "category": "WoW Forever Weapon" },
+    "Mystic Idol of Focus": { "id": 91004, "price": 8500, "is_vendor": false, "category": "WoW Forever Relic" },
+    "Runic Shimmering Cane": { "id": 91005, "price": 25000, "is_vendor": false, "category": "WoW Forever Weapon" },
+    "Brilliant Arcane Staff": { "id": 91007, "price": 180000, "is_vendor": false, "category": "WoW Forever Weapon" }
   }
 }

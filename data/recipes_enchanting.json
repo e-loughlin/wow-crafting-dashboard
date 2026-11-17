@@ -395,5 +395,142 @@
     "yield_count": 1,
     "slot": "Weapon",
     "type": "Enchant"
+  },
+  {
+    "id": 91001,
+    "name": "Enchanted Wooden Staff",
+    "profession": "Enchanting",
+    "skill_req": 35,
+    "orange": 35,
+    "yellow": 60,
+    "green": 85,
+    "grey": 110,
+    "quality": "uncommon",
+    "reagents": [
+      { "item": "Simple Wood", "count": 2 },
+      { "item": "Lesser Magic Essence", "count": 2 },
+      { "item": "Strange Dust", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Two-Hand (Staff)",
+    "type": "Crafted Item",
+    "ilvl": 18,
+    "vendor_price": 180
+  },
+  {
+    "id": 91002,
+    "name": "Enchant Neck - Minor Health",
+    "profession": "Enchanting",
+    "skill_req": 45,
+    "orange": 45,
+    "yellow": 65,
+    "green": 85,
+    "grey": 105,
+    "quality": "common",
+    "reagents": [
+      { "item": "Strange Dust", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Neck",
+    "type": "Enchant"
+  },
+  {
+    "id": 91003,
+    "name": "Enchant Off-Hand - Minor Intellect",
+    "profession": "Enchanting",
+    "skill_req": 85,
+    "orange": 85,
+    "yellow": 105,
+    "green": 125,
+    "grey": 145,
+    "quality": "common",
+    "reagents": [
+      { "item": "Strange Dust", "count": 2 },
+      { "item": "Greater Magic Essence", "count": 1 }
+    ],
+    "yield_count": 1,
+    "slot": "Off-Hand",
+    "type": "Enchant"
+  },
+  {
+    "id": 91004,
+    "name": "Mystic Idol of Focus",
+    "profession": "Enchanting",
+    "skill_req": 135,
+    "orange": 135,
+    "yellow": 155,
+    "green": 175,
+    "grey": 195,
+    "quality": "uncommon",
+    "reagents": [
+      { "item": "Star Wood", "count": 1 },
+      { "item": "Soul Dust", "count": 3 },
+      { "item": "Lesser Astral Essence", "count": 1 }
+    ],
+    "yield_count": 1,
+    "slot": "Relic",
+    "type": "Crafted Item",
+    "ilvl": 32,
+    "vendor_price": 450
+  },
+  {
+    "id": 91005,
+    "name": "Runic Shimmering Cane",
+    "profession": "Enchanting",
+    "skill_req": 185,
+    "orange": 185,
+    "yellow": 205,
+    "green": 225,
+    "grey": 245,
+    "quality": "uncommon",
+    "reagents": [
+      { "item": "Star Wood", "count": 2 },
+      { "item": "Vision Dust", "count": 4 },
+      { "item": "Greater Mystic Essence", "count": 1 }
+    ],
+    "yield_count": 1,
+    "slot": "Two-Hand (Staff)",
+    "type": "Crafted Item",
+    "ilvl": 42,
+    "vendor_price": 1200
+  },
+  {
+    "id": 91006,
+    "name": "Enchant Off-Hand - Spell Power",
+    "profession": "Enchanting",
+    "skill_req": 240,
+    "orange": 240,
+    "yellow": 255,
+    "green": 270,
+    "grey": 285,
+    "quality": "rare",
+    "reagents": [
+      { "item": "Dream Dust", "count": 4 },
+      { "item": "Greater Nether Essence", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Off-Hand",
+    "type": "Enchant"
+  },
+  {
+    "id": 91007,
+    "name": "Brilliant Arcane Staff",
+    "profession": "Enchanting",
+    "skill_req": 285,
+    "orange": 285,
+    "yellow": 295,
+    "green": 305,
+    "grey": 315,
+    "quality": "rare",
+    "reagents": [
+      { "item": "Large Brilliant Shard", "count": 2 },
+      { "item": "Greater Eternal Essence", "count": 4 },
+      { "item": "Star Wood", "count": 2 }
+    ],
+    "yield_count": 1,
+    "slot": "Two-Hand (Staff)",
+    "type": "Crafted Item",
+    "ilvl": 58,
+    "vendor_price": 5000
   }
 ]

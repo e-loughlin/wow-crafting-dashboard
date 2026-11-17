@@ -688,5 +688,103 @@
     "ilvl": 60,
     "slot": "Bag",
     "vendor_price": 10000
+  },
+  {
+    "id": 90001,
+    "name": "Camp Spirit Banner",
+    "profession": "Tailoring",
+    "skill_req": 45,
+    "orange": 45,
+    "yellow": 65,
+    "green": 80,
+    "grey": 95,
+    "quality": "uncommon",
+    "reagents": [
+      { "item": "Bolt of Linen Cloth", "count": 2 },
+      { "item": "Coarse Thread", "count": 1 }
+    ],
+    "yield_count": 1,
+    "ilvl": 14,
+    "slot": "Campsite Utility",
+    "vendor_price": 75
+  },
+  {
+    "id": 90002,
+    "name": "Tailored Campsite Bedroll",
+    "profession": "Tailoring",
+    "skill_req": 65,
+    "orange": 65,
+    "yellow": 85,
+    "green": 100,
+    "grey": 115,
+    "quality": "uncommon",
+    "reagents": [
+      { "item": "Bolt of Linen Cloth", "count": 3 },
+      { "item": "Light Leather", "count": 1 },
+      { "item": "Coarse Thread", "count": 1 }
+    ],
+    "yield_count": 1,
+    "ilvl": 16,
+    "slot": "Campsite Utility",
+    "vendor_price": 120
+  },
+  {
+    "id": 90003,
+    "name": "Faction Campsite Pennant",
+    "profession": "Tailoring",
+    "skill_req": 90,
+    "orange": 90,
+    "yellow": 110,
+    "green": 125,
+    "grey": 140,
+    "quality": "uncommon",
+    "reagents": [
+      { "item": "Bolt of Woolen Cloth", "count": 2 },
+      { "item": "Fine Thread", "count": 1 },
+      { "item": "Red Dye", "count": 1 }
+    ],
+    "yield_count": 1,
+    "ilvl": 20,
+    "slot": "Campsite Utility",
+    "vendor_price": 160
+  },
+  {
+    "id": 90004,
+    "name": "Silk Camping Canopy",
+    "profession": "Tailoring",
+    "skill_req": 165,
+    "orange": 165,
+    "yellow": 185,
+    "green": 200,
+    "grey": 215,
+    "quality": "uncommon",
+    "reagents": [
+      { "item": "Bolt of Silk Cloth", "count": 3 },
+      { "item": "Silken Thread", "count": 2 },
+      { "item": "Blue Dye", "count": 1 }
+    ],
+    "yield_count": 1,
+    "ilvl": 36,
+    "slot": "Campsite Utility",
+    "vendor_price": 600
+  },
+  {
+    "id": 90005,
+    "name": "Mageweave Camp Pavilion",
+    "profession": "Tailoring",
+    "skill_req": 235,
+    "orange": 235,
+    "yellow": 255,
+    "green": 270,
+    "grey": 285,
+    "quality": "uncommon",
+    "reagents": [
+      { "item": "Bolt of Mageweave", "count": 4 },
+      { "item": "Heavy Silken Thread", "count": 2 }
+    ],
+    "yield_count": 1,
+    "ilvl": 48,
+    "slot": "Campsite Utility",
+    "vendor_price": 1500
   }
 ]
