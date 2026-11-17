@@ -491,6 +491,7 @@ class CraftingEngine:
                 "reagents": reagents,
                 "de_breakdown": de_data["breakdown"],
                 "ah_price": ah_price,
+                "quantity": self.prices.get(recipe["name"], {}).get("quantity", 0),
                 "vendor_price": vendor_price,
                 "deposit_24h": deposit_24h,
                 "best_action": best_action
@@ -564,6 +565,7 @@ class CraftingEngine:
                 "reagents": reagents,
                 "craft_cost": craft_cost,
                 "ah_buyout": ah_buyout,
+                "ah_quantity": self.prices.get(recipe["name"], {}).get("quantity", 0),
                 "vendor_price": vendor_price,
                 "deposit_12h": deposit_12h,
                 "deposit_24h": deposit_24h,

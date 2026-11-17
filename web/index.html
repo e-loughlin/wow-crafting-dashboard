@@ -396,6 +396,9 @@
                 <th data-col="craft_cost" onclick="sortShufflesBy('craft_cost', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
                   Craft Cost <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
                 </th>
+                <th data-col="quantity" onclick="sortShufflesBy('quantity', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Active on AH <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
                 <th data-col="edv" onclick="sortShufflesBy('edv', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
                   Disenchant Value (EDV) <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
                 </th>
@@ -684,6 +687,7 @@
               <option value="profit_ah">Net AH Profit (High → Low)</option>
               <option value="roi">ROI % (High → Low)</option>
               <option value="savings">Craft vs. Buy Savings</option>
+              <option value="ah_volume">Active on AH (High → Low)</option>
               <option value="de_value">Disenchant Value (EDV)</option>
               <option value="craft_cost_asc">Cost to Make (Low → High)</option>
               <option value="skill">Skill Requirement</option>
@@ -710,6 +714,9 @@
                 </th>
                 <th data-col="ah_buyout" onclick="sortCatalogBy('ah_buyout', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
                   AH Buyout <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="ah_quantity" onclick="sortCatalogBy('ah_quantity', 'number')" class="py-3 px-2 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Active on AH <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
                 </th>
                 <th data-col="edv" onclick="sortCatalogBy('edv', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
                   DE Value (EDV) <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
@@ -1325,10 +1332,16 @@
         const tr = document.createElement("tr");
         tr.className = "hover:bg-slate-800/40 transition-colors";
         tr.innerHTML = `
-          <td class="py-2.5 px-4 font-semibold ${s.quality === 'uncommon' ? 'quality-uncommon' : 'quality-rare'}">${s.name}</td>
+          <td class="py-2.5 px-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-semibold ${s.quality === 'uncommon' ? 'quality-uncommon' : 'quality-rare'}">${s.name}</span>
+              <span class="text-[10px] font-mono ${s.quantity > 0 ? 'text-amber-400 font-semibold' : 'text-slate-500'}">${s.quantity > 0 ? `${s.quantity.toLocaleString()} on AH` : '0 on AH'}</span>
+            </div>
+          </td>
           <td class="py-2.5 px-3 font-mono text-slate-400">${s.skill_req}</td>
           <td class="py-2.5 px-3 font-mono text-slate-400">${s.ilvl}</td>
           <td class="py-2.5 px-3 text-right font-mono">${formatMoney(s.craft_cost)}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-bold ${s.quantity > 0 ? 'text-amber-300' : 'text-slate-600'}">${s.quantity > 0 ? s.quantity.toLocaleString() : '0'}</td>
           <td class="py-2.5 px-3 text-right font-mono text-cyan-300">${formatMoney(s.edv)}</td>
           <td class="py-2.5 px-3 text-right font-mono font-bold ${isProfitable ? 'text-emerald-400' : 'text-rose-400'}">${isProfitable ? '+' : ''}${formatMoney(s.net_profit)}</td>
           <td class="py-2.5 px-3 text-right font-mono ${isProfitable ? 'text-emerald-400' : 'text-slate-500'}">${s.roi_pct}%</td>
@@ -1901,6 +1914,9 @@
       } else if (sortBy === "savings") {
         catalogSortCol = "craft_vs_buy_savings";
         catalogSortDir = "desc";
+      } else if (sortBy === "ah_volume") {
+        catalogSortCol = "ah_quantity";
+        catalogSortDir = "desc";
       } else if (sortBy === "de_value") {
         catalogSortCol = "edv";
         catalogSortDir = "desc";
@@ -1924,6 +1940,8 @@
         dropdown.value = "roi";
       } else if (catalogSortCol === "craft_vs_buy_savings" && catalogSortDir === "desc") {
         dropdown.value = "savings";
+      } else if (catalogSortCol === "ah_quantity" && catalogSortDir === "desc") {
+        dropdown.value = "ah_volume";
       } else if (catalogSortCol === "edv" && catalogSortDir === "desc") {
         dropdown.value = "de_value";
       } else if (catalogSortCol === "craft_cost" && catalogSortDir === "asc") {
@@ -2006,7 +2024,7 @@
       tbody.innerHTML = "";
 
       if (items.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="10" class="py-8 text-center text-slate-500 font-medium">No recipes match the selected filters.</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="11" class="py-8 text-center text-slate-500 font-medium">No recipes match the selected filters.</td></tr>`;
         return;
       }
 
@@ -2043,7 +2061,10 @@
             <div class="flex items-center gap-2">
               <span id="${drawerId}-arrow" class="text-slate-500 text-[10px] transform transition-transform">▶</span>
               <div>
-                <span class="font-semibold ${qualityClass}">${item.name}</span>
+                <div class="flex items-center gap-2">
+                  <span class="font-semibold ${qualityClass}">${item.name}</span>
+                  <span class="text-[10px] font-mono ${item.ah_quantity > 0 ? 'text-amber-400 font-semibold' : 'text-slate-500'}">${item.ah_quantity > 0 ? `${item.ah_quantity.toLocaleString()} on AH` : '0 on AH'}</span>
+                </div>
                 <div class="flex items-center gap-1.5 mt-0.5">
                   <span class="text-[10px] text-slate-500">${item.slot} ${item.ilvl > 0 ? `&bull; iLvl ${item.ilvl}` : ''}</span>
                   ${item.liquidity ? `<span class="text-[9px] px-1.5 py-0.2 rounded font-mono ${item.liquidity.can_rely_on_ah ? 'bg-emerald-500/10 text-emerald-300 border border-emerald-500/20' : 'bg-slate-800 text-slate-400 border border-slate-700'}">${item.liquidity.badge}</span>` : ''}
@@ -2059,6 +2080,7 @@
           <td class="py-3 px-2 font-mono text-slate-300">${item.skill_req}</td>
           <td class="py-3 px-3 text-right font-mono">${formatMoney(item.craft_cost)}</td>
           <td class="py-3 px-3 text-right font-mono text-slate-300">${item.ah_buyout > 0 ? formatMoney(item.ah_buyout) : '<span class="text-slate-600">-</span>'}</td>
+          <td class="py-3 px-2 text-right font-mono font-bold ${item.ah_quantity > 0 ? 'text-amber-300' : 'text-slate-600'}">${item.ah_quantity > 0 ? item.ah_quantity.toLocaleString() : '0'}</td>
           <td class="py-3 px-3 text-right font-mono text-cyan-300">${item.edv > 0 ? formatMoney(item.edv) : '<span class="text-slate-600">-</span>'}</td>
           <td class="py-3 px-3 text-right font-mono font-bold ${isAhProfit ? 'text-emerald-400' : 'text-slate-500'}">
             ${item.ah_buyout > 0 ? (isAhProfit ? '+' : '') + formatMoney(item.net_ah_profit) : '<span class="text-slate-600">-</span>'}
@@ -2105,7 +2127,7 @@
         }
 
         drawerTr.innerHTML = `
-          <td colspan="10" class="p-4">
+          <td colspan="11" class="p-4">
             <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4">
               <div class="flex flex-col sm:flex-row justify-between sm:items-center pb-3 border-b border-slate-800 gap-2">
                 <div>
@@ -2147,6 +2169,10 @@
                     <div class="flex justify-between">
                       <span class="text-slate-400">Cost to Buy on AH:</span>
                       <span class="text-white">${item.ah_buyout > 0 ? formatMoney(item.ah_buyout) : 'No AH Listings'}</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-slate-400">Active AH Listings:</span>
+                      <span class="${item.ah_quantity > 0 ? 'text-amber-300 font-bold' : 'text-slate-500'}">${(item.ah_quantity || 0).toLocaleString()} active on AH</span>
                     </div>
                     <div class="flex justify-between border-t border-slate-900 pt-1">
                       <span class="text-slate-400">Gross Sale on AH:</span>
