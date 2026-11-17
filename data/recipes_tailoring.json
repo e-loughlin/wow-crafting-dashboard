@@ -18,7 +18,7 @@
     "yield_count": 1,
     "ilvl": 0,
     "slot": "Trade Goods",
-    "vendor_price": 5
+    "vendor_price": 10
   },
   {
     "id": 2964,
@@ -41,9 +41,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 3,
+    "ilvl": 5,
     "slot": "Chest",
-    "vendor_price": 12
+    "vendor_price": 15
   },
   {
     "id": 2966,
@@ -51,9 +51,9 @@
     "profession": "Tailoring",
     "skill_req": 15,
     "orange": 15,
-    "yellow": 30,
-    "green": 40,
-    "grey": 50,
+    "yellow": 50,
+    "green": 67,
+    "grey": 85,
     "quality": "common",
     "reagents": [
       {
@@ -66,9 +66,38 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 6,
+    "ilvl": 8,
     "slot": "Waist",
-    "vendor_price": 15
+    "vendor_price": 25
+  },
+  {
+    "id": 10046,
+    "name": "Simple Linen Boots",
+    "profession": "Tailoring",
+    "skill_req": 20,
+    "orange": 20,
+    "yellow": 50,
+    "green": 67,
+    "grey": 85,
+    "quality": "common",
+    "reagents": [
+      {
+        "item": "Bolt of Linen Cloth",
+        "count": 2
+      },
+      {
+        "item": "Light Leather",
+        "count": 1
+      },
+      {
+        "item": "Coarse Thread",
+        "count": 1
+      }
+    ],
+    "yield_count": 1,
+    "ilvl": 9,
+    "slot": "Feet",
+    "vendor_price": 35
   },
   {
     "id": 2968,
@@ -76,9 +105,9 @@
     "profession": "Tailoring",
     "skill_req": 35,
     "orange": 35,
-    "yellow": 45,
-    "green": 55,
-    "grey": 65,
+    "yellow": 60,
+    "green": 77,
+    "grey": 95,
     "quality": "common",
     "reagents": [
       {
@@ -91,38 +120,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 10,
+    "ilvl": 12,
     "slot": "Hands",
-    "vendor_price": 28
-  },
-  {
-    "id": 2969,
-    "name": "Reinforced Linen Boots",
-    "profession": "Tailoring",
-    "skill_req": 40,
-    "orange": 40,
-    "yellow": 50,
-    "green": 60,
-    "grey": 70,
-    "quality": "uncommon",
-    "reagents": [
-      {
-        "item": "Bolt of Linen Cloth",
-        "count": 2
-      },
-      {
-        "item": "Coarse Thread",
-        "count": 1
-      },
-      {
-        "item": "Light Leather",
-        "count": 1
-      }
-    ],
-    "yield_count": 1,
-    "ilvl": 14,
-    "slot": "Feet",
-    "vendor_price": 60
+    "vendor_price": 40
   },
   {
     "id": 4238,
@@ -156,9 +156,9 @@
     "skill_req": 55,
     "orange": 55,
     "yellow": 70,
-    "green": 75,
-    "grey": 80,
-    "quality": "uncommon",
+    "green": 80,
+    "grey": 90,
+    "quality": "common",
     "reagents": [
       {
         "item": "Bolt of Linen Cloth",
@@ -176,7 +176,7 @@
     "yield_count": 1,
     "ilvl": 15,
     "slot": "Chest",
-    "vendor_price": 85
+    "vendor_price": 75
   },
   {
     "id": 2974,
@@ -184,10 +184,10 @@
     "profession": "Tailoring",
     "skill_req": 60,
     "orange": 60,
-    "yellow": 70,
-    "green": 75,
-    "grey": 80,
-    "quality": "uncommon",
+    "yellow": 85,
+    "green": 102,
+    "grey": 120,
+    "quality": "common",
     "reagents": [
       {
         "item": "Bolt of Linen Cloth",
@@ -202,6 +202,35 @@
     "ilvl": 15,
     "slot": "Back",
     "vendor_price": 80
+  },
+  {
+    "id": 2977,
+    "name": "Woolen Boots",
+    "profession": "Tailoring",
+    "skill_req": 70,
+    "orange": 70,
+    "yellow": 95,
+    "green": 112,
+    "grey": 130,
+    "quality": "common",
+    "reagents": [
+      {
+        "item": "Bolt of Woolen Cloth",
+        "count": 4
+      },
+      {
+        "item": "Fine Thread",
+        "count": 2
+      },
+      {
+        "item": "Light Leather",
+        "count": 2
+      }
+    ],
+    "yield_count": 1,
+    "ilvl": 17,
+    "slot": "Feet",
+    "vendor_price": 95
   },
   {
     "id": 2975,
@@ -223,6 +252,31 @@
     "ilvl": 0,
     "slot": "Trade Goods",
     "vendor_price": 25
+  },
+  {
+    "id": 2978,
+    "name": "Woolen Cape",
+    "profession": "Tailoring",
+    "skill_req": 75,
+    "orange": 75,
+    "yellow": 100,
+    "green": 117,
+    "grey": 135,
+    "quality": "common",
+    "reagents": [
+      {
+        "item": "Bolt of Woolen Cloth",
+        "count": 1
+      },
+      {
+        "item": "Fine Thread",
+        "count": 1
+      }
+    ],
+    "yield_count": 1,
+    "ilvl": 19,
+    "slot": "Back",
+    "vendor_price": 40
   },
   {
     "id": 10047,
@@ -255,9 +309,9 @@
     "profession": "Tailoring",
     "skill_req": 80,
     "orange": 80,
-    "yellow": 95,
-    "green": 105,
-    "grey": 115,
+    "yellow": 105,
+    "green": 122,
+    "grey": 140,
     "quality": "common",
     "reagents": [
       {
@@ -275,64 +329,14 @@
     "vendor_price": 100
   },
   {
-    "id": 2977,
-    "name": "Woolen Boots",
-    "profession": "Tailoring",
-    "skill_req": 85,
-    "orange": 85,
-    "yellow": 100,
-    "green": 110,
-    "grey": 120,
-    "quality": "common",
-    "reagents": [
-      {
-        "item": "Bolt of Woolen Cloth",
-        "count": 3
-      },
-      {
-        "item": "Fine Thread",
-        "count": 1
-      }
-    ],
-    "yield_count": 1,
-    "ilvl": 17,
-    "slot": "Feet",
-    "vendor_price": 95
-  },
-  {
-    "id": 2978,
-    "name": "Woolen Cape",
-    "profession": "Tailoring",
-    "skill_req": 95,
-    "orange": 95,
-    "yellow": 110,
-    "green": 120,
-    "grey": 130,
-    "quality": "common",
-    "reagents": [
-      {
-        "item": "Bolt of Woolen Cloth",
-        "count": 1
-      },
-      {
-        "item": "Fine Thread",
-        "count": 1
-      }
-    ],
-    "yield_count": 1,
-    "ilvl": 19,
-    "slot": "Back",
-    "vendor_price": 40
-  },
-  {
     "id": 2981,
     "name": "Gray Woolen Robe",
     "profession": "Tailoring",
     "skill_req": 105,
     "orange": 105,
-    "yellow": 115,
-    "green": 125,
-    "grey": 135,
+    "yellow": 130,
+    "green": 147,
+    "grey": 165,
     "quality": "common",
     "reagents": [
       {
@@ -345,7 +349,7 @@
       },
       {
         "item": "Fine Thread",
-        "count": 1
+        "count": 3
       }
     ],
     "yield_count": 1,
@@ -359,9 +363,9 @@
     "profession": "Tailoring",
     "skill_req": 110,
     "orange": 110,
-    "yellow": 125,
-    "green": 135,
-    "grey": 145,
+    "yellow": 135,
+    "green": 152,
+    "grey": 170,
     "quality": "uncommon",
     "reagents": [
       {
@@ -397,17 +401,46 @@
     "yield_count": 1,
     "ilvl": 0,
     "slot": "Trade Goods",
-    "vendor_price": 75
+    "vendor_price": 60
+  },
+  {
+    "id": 7026,
+    "name": "Azure Silk Hood",
+    "profession": "Tailoring",
+    "skill_req": 145,
+    "orange": 145,
+    "yellow": 155,
+    "green": 160,
+    "grey": 165,
+    "quality": "uncommon",
+    "reagents": [
+      {
+        "item": "Bolt of Silk Cloth",
+        "count": 2
+      },
+      {
+        "item": "Blue Dye",
+        "count": 2
+      },
+      {
+        "item": "Fine Thread",
+        "count": 1
+      }
+    ],
+    "yield_count": 1,
+    "ilvl": 26,
+    "slot": "Head",
+    "vendor_price": 250
   },
   {
     "id": 4315,
     "name": "Small Silk Pack",
     "profession": "Tailoring",
-    "skill_req": 130,
-    "orange": 130,
-    "yellow": 145,
-    "green": 155,
-    "grey": 165,
+    "skill_req": 150,
+    "orange": 150,
+    "yellow": 170,
+    "green": 185,
+    "grey": 200,
     "quality": "common",
     "reagents": [
       {
@@ -425,43 +458,14 @@
     "vendor_price": 300
   },
   {
-    "id": 7026,
-    "name": "Azure Silk Hood",
-    "profession": "Tailoring",
-    "skill_req": 140,
-    "orange": 140,
-    "yellow": 155,
-    "green": 165,
-    "grey": 175,
-    "quality": "uncommon",
-    "reagents": [
-      {
-        "item": "Bolt of Silk Cloth",
-        "count": 2
-      },
-      {
-        "item": "Blue Dye",
-        "count": 2
-      },
-      {
-        "item": "Fine Thread",
-        "count": 1
-      }
-    ],
-    "yield_count": 1,
-    "ilvl": 29,
-    "slot": "Head",
-    "vendor_price": 280
-  },
-  {
     "id": 7033,
     "name": "Silk Headband",
     "profession": "Tailoring",
-    "skill_req": 155,
-    "orange": 155,
-    "yellow": 170,
-    "green": 180,
-    "grey": 190,
+    "skill_req": 160,
+    "orange": 160,
+    "yellow": 165,
+    "green": 170,
+    "grey": 180,
     "quality": "uncommon",
     "reagents": [
       {
@@ -474,19 +478,44 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 34,
+    "ilvl": 28,
     "slot": "Head",
-    "vendor_price": 420
+    "vendor_price": 320
+  },
+  {
+    "id": 10008,
+    "name": "Black Mageweave Leggings",
+    "profession": "Tailoring",
+    "skill_req": 170,
+    "orange": 170,
+    "yellow": 185,
+    "green": 200,
+    "grey": 215,
+    "quality": "uncommon",
+    "reagents": [
+      {
+        "item": "Bolt of Mageweave",
+        "count": 2
+      },
+      {
+        "item": "Silken Thread",
+        "count": 3
+      }
+    ],
+    "yield_count": 1,
+    "ilvl": 34,
+    "slot": "Legs",
+    "vendor_price": 450
   },
   {
     "id": 7047,
     "name": "Azure Silk Cloak",
     "profession": "Tailoring",
-    "skill_req": 165,
-    "orange": 165,
-    "yellow": 175,
-    "green": 185,
-    "grey": 195,
+    "skill_req": 175,
+    "orange": 175,
+    "yellow": 195,
+    "green": 210,
+    "grey": 225,
     "quality": "uncommon",
     "reagents": [
       {
@@ -503,9 +532,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 35,
+    "ilvl": 30,
     "slot": "Back",
-    "vendor_price": 450
+    "vendor_price": 380
   },
   {
     "id": 10214,
@@ -529,14 +558,43 @@
     "vendor_price": 120
   },
   {
+    "id": 7062,
+    "name": "Crimson Silk Cloak",
+    "profession": "Tailoring",
+    "skill_req": 180,
+    "orange": 180,
+    "yellow": 200,
+    "green": 215,
+    "grey": 230,
+    "quality": "uncommon",
+    "reagents": [
+      {
+        "item": "Bolt of Silk Cloth",
+        "count": 5
+      },
+      {
+        "item": "Red Dye",
+        "count": 2
+      },
+      {
+        "item": "Silken Thread",
+        "count": 1
+      }
+    ],
+    "yield_count": 1,
+    "ilvl": 35,
+    "slot": "Back",
+    "vendor_price": 420
+  },
+  {
     "id": 7050,
     "name": "Crimson Silk Vest",
     "profession": "Tailoring",
-    "skill_req": 175,
-    "orange": 175,
-    "yellow": 185,
-    "green": 195,
-    "grey": 205,
+    "skill_req": 185,
+    "orange": 185,
+    "yellow": 205,
+    "green": 215,
+    "grey": 225,
     "quality": "uncommon",
     "reagents": [
       {
@@ -553,19 +611,44 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 38,
+    "ilvl": 33,
     "slot": "Chest",
-    "vendor_price": 750
+    "vendor_price": 480
+  },
+  {
+    "id": 10011,
+    "name": "Black Mageweave Shoulders",
+    "profession": "Tailoring",
+    "skill_req": 190,
+    "orange": 190,
+    "yellow": 205,
+    "green": 220,
+    "grey": 235,
+    "quality": "uncommon",
+    "reagents": [
+      {
+        "item": "Bolt of Mageweave",
+        "count": 3
+      },
+      {
+        "item": "Heavy Silken Thread",
+        "count": 2
+      }
+    ],
+    "yield_count": 1,
+    "ilvl": 38,
+    "slot": "Shoulder",
+    "vendor_price": 550
   },
   {
     "id": 7054,
     "name": "Crimson Silk Pantaloons",
     "profession": "Tailoring",
-    "skill_req": 185,
-    "orange": 185,
-    "yellow": 195,
-    "green": 205,
-    "grey": 215,
+    "skill_req": 195,
+    "orange": 195,
+    "yellow": 215,
+    "green": 225,
+    "grey": 235,
     "quality": "uncommon",
     "reagents": [
       {
@@ -582,38 +665,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 41,
+    "ilvl": 37,
     "slot": "Legs",
-    "vendor_price": 850
-  },
-  {
-    "id": 7062,
-    "name": "Crimson Silk Cloak",
-    "profession": "Tailoring",
-    "skill_req": 195,
-    "orange": 195,
-    "yellow": 205,
-    "green": 215,
-    "grey": 225,
-    "quality": "uncommon",
-    "reagents": [
-      {
-        "item": "Bolt of Silk Cloth",
-        "count": 5
-      },
-      {
-        "item": "Red Dye",
-        "count": 2
-      },
-      {
-        "item": "Silken Thread",
-        "count": 2
-      }
-    ],
-    "yield_count": 1,
-    "ilvl": 43,
-    "slot": "Back",
-    "vendor_price": 950
+    "vendor_price": 520
   },
   {
     "id": 10001,
@@ -640,9 +694,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 44,
+    "ilvl": 41,
     "slot": "Legs",
-    "vendor_price": 1100
+    "vendor_price": 600
   },
   {
     "id": 10003,
@@ -665,44 +719,44 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 46,
+    "ilvl": 43,
     "slot": "Hands",
-    "vendor_price": 1050
+    "vendor_price": 620
   },
   {
-    "id": 10008,
-    "name": "Black Mageweave Leggings",
+    "id": 14046,
+    "name": "Runecloth Belt",
     "profession": "Tailoring",
-    "skill_req": 205,
-    "orange": 205,
-    "yellow": 215,
-    "green": 225,
-    "grey": 235,
-    "quality": "uncommon",
+    "skill_req": 225,
+    "orange": 225,
+    "yellow": 240,
+    "green": 255,
+    "grey": 270,
+    "quality": "common",
     "reagents": [
       {
-        "item": "Bolt of Mageweave",
-        "count": 4
+        "item": "Bolt of Runecloth",
+        "count": 3
       },
       {
-        "item": "Heavy Silken Thread",
-        "count": 2
+        "item": "Rune Thread",
+        "count": 1
       }
     ],
     "yield_count": 1,
     "ilvl": 46,
-    "slot": "Legs",
-    "vendor_price": 1250
+    "slot": "Waist",
+    "vendor_price": 650
   },
   {
     "id": 10009,
     "name": "Black Mageweave Boots",
     "profession": "Tailoring",
-    "skill_req": 215,
-    "orange": 215,
-    "yellow": 225,
-    "green": 235,
-    "grey": 245,
+    "skill_req": 230,
+    "orange": 230,
+    "yellow": 245,
+    "green": 260,
+    "grey": 275,
     "quality": "uncommon",
     "reagents": [
       {
@@ -719,34 +773,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 47,
+    "ilvl": 46,
     "slot": "Feet",
-    "vendor_price": 1300
-  },
-  {
-    "id": 10011,
-    "name": "Black Mageweave Shoulders",
-    "profession": "Tailoring",
-    "skill_req": 225,
-    "orange": 225,
-    "yellow": 235,
-    "green": 245,
-    "grey": 255,
-    "quality": "uncommon",
-    "reagents": [
-      {
-        "item": "Bolt of Mageweave",
-        "count": 3
-      },
-      {
-        "item": "Heavy Silken Thread",
-        "count": 2
-      }
-    ],
-    "yield_count": 1,
-    "ilvl": 49,
-    "slot": "Shoulder",
-    "vendor_price": 1400
+    "vendor_price": 700
   },
   {
     "id": 14256,
@@ -770,29 +799,25 @@
     "vendor_price": 250
   },
   {
-    "id": 14046,
-    "name": "Runecloth Belt",
+    "id": 14342,
+    "name": "Mooncloth",
     "profession": "Tailoring",
-    "skill_req": 255,
-    "orange": 255,
+    "skill_req": 250,
+    "orange": 250,
     "yellow": 265,
     "green": 275,
     "grey": 285,
-    "quality": "uncommon",
+    "quality": "rare",
     "reagents": [
       {
-        "item": "Bolt of Runecloth",
-        "count": 3
-      },
-      {
-        "item": "Rune Thread",
-        "count": 1
+        "item": "Felcloth",
+        "count": 2
       }
     ],
     "yield_count": 1,
-    "ilvl": 51,
-    "slot": "Waist",
-    "vendor_price": 1750
+    "ilvl": 0,
+    "slot": "Trade Goods",
+    "vendor_price": 2000
   },
   {
     "id": 14000,
@@ -800,9 +825,9 @@
     "profession": "Tailoring",
     "skill_req": 260,
     "orange": 260,
-    "yellow": 270,
-    "green": 280,
-    "grey": 290,
+    "yellow": 275,
+    "green": 290,
+    "grey": 305,
     "quality": "common",
     "reagents": [
       {
@@ -821,22 +846,22 @@
     "yield_count": 1,
     "ilvl": 52,
     "slot": "Bag",
-    "vendor_price": 2000
+    "vendor_price": 1000
   },
   {
     "id": 14047,
     "name": "Runecloth Cloak",
     "profession": "Tailoring",
-    "skill_req": 270,
-    "orange": 270,
+    "skill_req": 265,
+    "orange": 265,
     "yellow": 280,
-    "green": 290,
-    "grey": 300,
+    "green": 295,
+    "grey": 310,
     "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Runecloth",
-        "count": 5
+        "count": 4
       },
       {
         "item": "Rune Thread",
@@ -846,7 +871,7 @@
     "yield_count": 1,
     "ilvl": 53,
     "slot": "Back",
-    "vendor_price": 2100
+    "vendor_price": 850
   },
   {
     "id": 14048,
@@ -864,14 +889,18 @@
         "count": 4
       },
       {
+        "item": "Rugged Leather",
+        "count": 4
+      },
+      {
         "item": "Rune Thread",
         "count": 1
       }
     ],
     "yield_count": 1,
-    "ilvl": 54,
+    "ilvl": 55,
     "slot": "Hands",
-    "vendor_price": 2200
+    "vendor_price": 950
   },
   {
     "id": 14049,
@@ -889,18 +918,18 @@
         "count": 4
       },
       {
-        "item": "Rune Thread",
-        "count": 1
+        "item": "Rugged Leather",
+        "count": 4
       },
       {
-        "item": "Rugged Leather",
-        "count": 2
+        "item": "Rune Thread",
+        "count": 1
       }
     ],
     "yield_count": 1,
     "ilvl": 56,
     "slot": "Feet",
-    "vendor_price": 2400
+    "vendor_price": 1050
   },
   {
     "id": 14050,
@@ -925,28 +954,7 @@
     "yield_count": 1,
     "ilvl": 57,
     "slot": "Legs",
-    "vendor_price": 2800
-  },
-  {
-    "id": 14342,
-    "name": "Mooncloth",
-    "profession": "Tailoring",
-    "skill_req": 250,
-    "orange": 250,
-    "yellow": 265,
-    "green": 275,
-    "grey": 285,
-    "quality": "rare",
-    "reagents": [
-      {
-        "item": "Felcloth",
-        "count": 2
-      }
-    ],
-    "yield_count": 1,
-    "ilvl": 55,
-    "slot": "Trade Goods",
-    "vendor_price": 5000
+    "vendor_price": 1200
   },
   {
     "id": 14156,
@@ -971,6 +979,6 @@
     "yield_count": 1,
     "ilvl": 60,
     "slot": "Bag",
-    "vendor_price": 10000
+    "vendor_price": 3000
   }
 ]
