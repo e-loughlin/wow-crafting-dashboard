@@ -1,0 +1,489 @@
+import json
+import os
+import math
+from typing import Any, Dict, List, Optional, Tuple
+
+class CraftingEngine:
+    def __init__(self, data_dir: Optional[str] = None):
+        if not data_dir:
+            data_dir = os.path.join(os.path.dirname(__file__), "data")
+        self.data_dir = data_dir
+        
+        self.tailoring_recipes: List[Dict[str, Any]] = []
+        self.enchanting_recipes: List[Dict[str, Any]] = []
+        self.disenchant_tables: Dict[str, Any] = {}
+        self.prices: Dict[str, Dict[str, Any]] = {}
+        
+        self.load_all_data()
+
+    def load_all_data(self) -> None:
+        tailor_path = os.path.join(self.data_dir, "recipes_tailoring.json")
+        enchant_path = os.path.join(self.data_dir, "recipes_enchanting.json")
+        de_path = os.path.join(self.data_dir, "disenchant_tables.json")
+        price_path = os.path.join(self.data_dir, "default_prices.json")
+        custom_price_path = os.path.join(self.data_dir, "custom_prices.json")
+
+        if os.path.exists(tailor_path):
+            with open(tailor_path, "r", encoding="utf-8") as f:
+                self.tailoring_recipes = json.load(f)
+
+        if os.path.exists(enchant_path):
+            with open(enchant_path, "r", encoding="utf-8") as f:
+                self.enchanting_recipes = json.load(f)
+
+        if os.path.exists(de_path):
+            with open(de_path, "r", encoding="utf-8") as f:
+                self.disenchant_tables = json.load(f)
+
+        if os.path.exists(price_path):
+            with open(price_path, "r", encoding="utf-8") as f:
+                pdata = json.load(f)
+                self.prices = pdata.get("items", {})
+
+        # Overlay custom user overrides or blizzard synced prices
+        if os.path.exists(custom_price_path):
+            try:
+                with open(custom_price_path, "r", encoding="utf-8") as f:
+                    custom = json.load(f)
+                    for k, v in custom.items():
+                        if k in self.prices:
+                            self.prices[k]["price"] = v.get("price", self.prices[k]["price"])
+                        else:
+                            self.prices[k] = v
+            except Exception:
+                pass
+
+    def get_price(self, item_name: str) -> int:
+        """Returns price in copper for a given item name."""
+        if item_name in self.prices:
+            return self.prices[item_name].get("price", 0)
+        return 0
+
+    def set_price(self, item_name: str, price_copper: int) -> None:
+        if item_name in self.prices:
+            self.prices[item_name]["price"] = price_copper
+        else:
+            self.prices[item_name] = {"price": price_copper, "category": "Custom"}
+        
+        custom_price_path = os.path.join(self.data_dir, "custom_prices.json")
+        with open(custom_price_path, "w", encoding="utf-8") as f:
+            json.dump(self.prices, f, indent=2)
+
+    def apply_blizzard_prices(self, blizz_summary: Dict[int, Dict[str, Any]]) -> int:
+        """Updates internal prices from Blizzard API item summary."""
+        updated = 0
+        for name, item_data in self.prices.items():
+            iid = item_data.get("id")
+            if iid and iid in blizz_summary:
+                blizz_info = blizz_summary[iid]
+                # Use conservative market price
+                new_price = blizz_info.get("market_price") or blizz_info.get("min_buyout")
+                if new_price and new_price > 0:
+                    item_data["price"] = new_price
+                    item_data["quantity"] = blizz_info.get("quantity", 0)
+                    updated += 1
+        
+        custom_price_path = os.path.join(self.data_dir, "custom_prices.json")
+        with open(custom_price_path, "w", encoding="utf-8") as f:
+            json.dump(self.prices, f, indent=2)
+        return updated
+
+    def calculate_disenchant_value(self, ilvl: int, quality: str = "uncommon", item_type: str = "armor") -> Dict[str, Any]:
+        """Calculates Expected Disenchant Value (EDV) and yields breakdown for an item."""
+        if quality not in ["uncommon", "rare"] or ilvl <= 0:
+            return {"edv": 0, "breakdown": []}
+
+        table_key = f"{quality}_{item_type}"
+        table = self.disenchant_tables.get(table_key, self.disenchant_tables.get("uncommon_armor", []))
+
+        matching_tier = None
+        for tier in table:
+            if tier["min_ilvl"] <= ilvl <= tier["max_ilvl"]:
+                matching_tier = tier
+                break
+
+        if not matching_tier:
+            if ilvl < 5:
+                matching_tier = table[0]
+            else:
+                matching_tier = table[-1]
+
+        total_edv = 0.0
+        breakdown = []
+
+        for yield_rule in matching_tier.get("yields", []):
+            reagent_name = yield_rule["item"]
+            chance = yield_rule["chance"]
+            avg_count = yield_rule["avg_count"]
+            reagent_price = self.get_price(reagent_name)
+            
+            exp_count = chance * avg_count
+            exp_val = exp_count * reagent_price
+            total_edv += exp_val
+
+            breakdown.append({
+                "item": reagent_name,
+                "chance": chance,
+                "avg_count": avg_count,
+                "expected_units": round(exp_count, 3),
+                "unit_price": reagent_price,
+                "expected_copper": int(exp_val)
+            })
+
+        return {
+            "edv": int(total_edv),
+            "breakdown": breakdown
+        }
+
+    def calculate_craft_cost(self, recipe: Dict[str, Any]) -> Tuple[int, List[Dict[str, Any]]]:
+        """Calculates total craft cost in copper, expanding bolts to raw cloth if cheaper."""
+        total_cost = 0
+        reagents_breakdown = []
+
+        for r in recipe.get("reagents", []):
+            item_name = r["item"]
+            count = r["count"]
+            unit_price = self.get_price(item_name)
+            
+            # Special check: If reagent is a Bolt of Cloth, compare direct bolt price vs crafting from raw cloth
+            if item_name.startswith("Bolt of ") and not item_name.endswith("Silk Cloth"):
+                cloth_name = item_name.replace("Bolt of ", "")
+                cloth_price = self.get_price(cloth_name)
+                # Bolts: Linen = 2 cloth, Wool = 3 cloth, Silk = 4 cloth, Mageweave = 4 cloth, Runecloth = 5 cloth
+                cloth_mult = 2
+                if "Wool" in item_name: cloth_mult = 3
+                elif "Silk" in item_name or "Mageweave" in item_name: cloth_mult = 4
+                elif "Runecloth" in item_name: cloth_mult = 5
+                
+                raw_craft_price = cloth_price * cloth_mult
+                if 0 < raw_craft_price < unit_price or unit_price == 0:
+                    unit_price = raw_craft_price
+
+            cost = count * unit_price
+            total_cost += cost
+            reagents_breakdown.append({
+                "item": item_name,
+                "count": count,
+                "unit_price": unit_price,
+                "total_copper": cost
+            })
+
+        return total_cost, reagents_breakdown
+
+    def get_disenchant_shuffles(self, max_skill: int = 300) -> List[Dict[str, Any]]:
+        """Finds all Tailoring recipes that can be disenchanted and calculates profitability."""
+        shuffles = []
+
+        for recipe in self.tailoring_recipes:
+            if recipe.get("quality") not in ["uncommon", "rare"] or recipe.get("ilvl", 0) <= 0:
+                continue
+            if recipe.get("skill_req", 0) > max_skill:
+                continue
+
+            craft_cost, reagents = self.calculate_craft_cost(recipe)
+            de_data = self.calculate_disenchant_value(recipe["ilvl"], recipe["quality"], "armor")
+            edv = de_data["edv"]
+
+            profit = edv - craft_cost
+            roi = (profit / max(1, craft_cost)) * 100.0 if craft_cost > 0 else 0.0
+
+            ah_price = self.get_price(recipe["name"])
+            vendor_price = recipe.get("vendor_price", 0)
+
+            best_action = "Disenchant"
+            best_val = edv
+            if ah_price * 0.95 > best_val:
+                best_action = "Sell on AH"
+                best_val = int(ah_price * 0.95)
+            if vendor_price > best_val:
+                best_action = "Vendor"
+                best_val = vendor_price
+
+            shuffles.append({
+                "recipe_id": recipe["id"],
+                "name": recipe["name"],
+                "skill_req": recipe["skill_req"],
+                "quality": recipe["quality"],
+                "ilvl": recipe["ilvl"],
+                "craft_cost": craft_cost,
+                "edv": edv,
+                "net_profit": profit,
+                "roi_pct": round(roi, 1),
+                "reagents": reagents,
+                "de_breakdown": de_data["breakdown"],
+                "ah_price": ah_price,
+                "vendor_price": vendor_price,
+                "best_action": best_action
+            })
+
+        shuffles.sort(key=lambda x: x["net_profit"], reverse=True)
+        return shuffles
+
+    def optimize_dual_leveling(
+        self,
+        tailor_start: int = 1,
+        tailor_target: int = 300,
+        enchant_start: int = 1,
+        enchant_target: int = 300,
+        policy: str = "balanced_profit",
+        ah_cut: float = 0.05
+    ) -> Dict[str, Any]:
+        """
+        Solves the dual-profession path:
+        1. Selects Tailoring craft progression from tailor_start to tailor_target.
+        2. Identifies all greens crafted and simulates disenchanting them into Enchanting dust/essence/shards.
+        3. Uses those materials to power Enchanting progression from enchant_start to enchant_target.
+        4. Calculates excess mats to sell or deficits to buy.
+        """
+        tailor_plan = []
+        current_tailor = tailor_start
+        total_tailor_cost = 0
+        tailored_greens = []
+        shopping_tailoring: Dict[str, int] = {}
+
+        # 1. Tailoring Path Planner
+        while current_tailor < tailor_target:
+            candidates = [
+                r for r in self.tailoring_recipes
+                if r["skill_req"] <= current_tailor < r.get("grey", r["skill_req"] + 40)
+            ]
+            if not candidates:
+                break
+
+            scored_candidates = []
+            for r in candidates:
+                cost, _ = self.calculate_craft_cost(r)
+                is_green = r.get("quality") in ["uncommon", "rare"]
+                edv = self.calculate_disenchant_value(r.get("ilvl", 0), r.get("quality", "common"), "armor")["edv"] if is_green else 0
+                ah_val = int(self.get_price(r["name"]) * (1.0 - ah_cut))
+                vendor_val = r.get("vendor_price", 0)
+
+                salvage_val = max(edv, ah_val, vendor_val)
+                net_cost = cost - salvage_val
+
+                # Skill-up probability
+                prob = 1.0
+                if current_tailor >= r.get("green", r["skill_req"] + 30):
+                    prob = 0.35
+                elif current_tailor >= r.get("yellow", r["skill_req"] + 15):
+                    prob = 0.70
+
+                expected_crafts_per_point = 1.0 / prob
+                eff_cost_per_point = net_cost * expected_crafts_per_point
+
+                # Preference bonus for disenchantable greens to fuel Enchanting
+                if policy in ["balanced_profit", "self_sustaining"] and is_green:
+                    eff_cost_per_point -= 200 # Encourage green crafts for Enchanting mats
+
+                scored_candidates.append({
+                    "recipe": r,
+                    "cost": cost,
+                    "salvage_val": salvage_val,
+                    "edv": edv,
+                    "eff_cost_per_point": eff_cost_per_point,
+                    "is_green": is_green,
+                    "prob": prob
+                })
+
+            scored_candidates.sort(key=lambda x: x["eff_cost_per_point"])
+            best = scored_candidates[0]
+            recipe = best["recipe"]
+
+            # Advance by skill step (batch of up to 10 points or until next threshold)
+            max_points = min(tailor_target - current_tailor, 10)
+            # Find how many points until next color change
+            next_breakpoint = recipe.get("yellow", current_tailor + 10)
+            if current_tailor < next_breakpoint:
+                points_to_do = min(max_points, next_breakpoint - current_tailor)
+            else:
+                next_breakpoint = recipe.get("green", current_tailor + 10)
+                if current_tailor < next_breakpoint:
+                    points_to_do = min(max_points, next_breakpoint - current_tailor)
+                else:
+                    points_to_do = min(max_points, recipe.get("grey", current_tailor + 10) - current_tailor)
+            
+            points_to_do = max(1, points_to_do)
+            crafts_needed = int(math.ceil(points_to_do / best["prob"]))
+
+            step_cost = best["cost"] * crafts_needed
+            total_tailor_cost += step_cost
+
+            # Tally reagents
+            for rg in recipe.get("reagents", []):
+                shopping_tailoring[rg["item"]] = shopping_tailoring.get(rg["item"], 0) + (rg["count"] * crafts_needed)
+
+            # Record green items created
+            if best["is_green"]:
+                tailored_greens.append({
+                    "name": recipe["name"],
+                    "ilvl": recipe.get("ilvl", 15),
+                    "quality": recipe.get("quality", "uncommon"),
+                    "count": crafts_needed
+                })
+
+            action_type = "Disenchant for Mats" if best["is_green"] else ("Vendor" if recipe.get("vendor_price", 0) > 0 else "Keep / Use")
+
+            tailor_plan.append({
+                "from_skill": current_tailor,
+                "to_skill": current_tailor + points_to_do,
+                "recipe_name": recipe["name"],
+                "crafts": crafts_needed,
+                "item_quality": recipe.get("quality", "common"),
+                "total_copper": step_cost,
+                "action": action_type,
+                "edv_each": best["edv"]
+            })
+
+            current_tailor += points_to_do
+
+        # 2. Simulate Disenchant Pool
+        enchanting_mat_pool: Dict[str, float] = {}
+        for tg in tailored_greens:
+            de_res = self.calculate_disenchant_value(tg["ilvl"], tg["quality"], "armor")
+            for yld in de_res["breakdown"]:
+                item_name = yld["item"]
+                expected_units = yld["expected_units"] * tg["count"]
+                enchanting_mat_pool[item_name] = enchanting_mat_pool.get(item_name, 0.0) + expected_units
+
+        # 3. Enchanting Path Planner
+        enchant_plan = []
+        current_enchant = enchant_start
+        total_enchant_extra_cost = 0
+        total_wand_ah_revenue = 0
+        shopping_enchanting: Dict[str, int] = {}
+
+        while current_enchant < enchant_target:
+            candidates = [
+                r for r in self.enchanting_recipes
+                if r["skill_req"] <= current_enchant < r.get("grey", r["skill_req"] + 40)
+            ]
+            if not candidates:
+                break
+
+            scored_enchants = []
+            for r in candidates:
+                # Calculate cost, prioritizing using reagents from our tailored disenchant pool
+                r_cost = 0
+                is_wand = r.get("type") == "Crafted Item"
+                ah_sale = int(self.get_price(r["name"]) * (1.0 - ah_cut)) if is_wand else 0
+
+                for rg in r.get("reagents", []):
+                    rg_name = rg["item"]
+                    rg_count = rg["count"]
+                    # If we have it in pool, effective cost is 0
+                    avail = enchanting_mat_pool.get(rg_name, 0)
+                    if avail >= rg_count:
+                        # Reagent is free from pool!
+                        pass
+                    else:
+                        r_cost += rg_count * self.get_price(rg_name)
+
+                net_r_cost = r_cost - ah_sale
+
+                prob = 1.0
+                if current_enchant >= r.get("green", r["skill_req"] + 30):
+                    prob = 0.35
+                elif current_enchant >= r.get("yellow", r["skill_req"] + 15):
+                    prob = 0.70
+
+                eff_cost_pt = net_r_cost / prob
+                if is_wand:
+                    eff_cost_pt -= 500  # Bonus preference for lucrative wands!
+
+                scored_enchants.append({
+                    "recipe": r,
+                    "cost": r_cost,
+                    "net_cost": net_r_cost,
+                    "ah_sale": ah_sale,
+                    "eff_cost_pt": eff_cost_pt,
+                    "prob": prob,
+                    "is_wand": is_wand
+                })
+
+            scored_enchants.sort(key=lambda x: x["eff_cost_pt"])
+            best_e = scored_enchants[0]
+            recipe_e = best_e["recipe"]
+
+            max_pts = min(enchant_target - current_enchant, 10)
+            next_bp = recipe_e.get("yellow", current_enchant + 10)
+            if current_enchant < next_bp:
+                pts_to_do = min(max_pts, next_bp - current_enchant)
+            else:
+                pts_to_do = min(max_pts, recipe_e.get("grey", current_enchant + 10) - current_enchant)
+            
+            pts_to_do = max(1, pts_to_do)
+            crafts_needed_e = int(math.ceil(pts_to_do / best_e["prob"]))
+
+            # Deduct used materials from pool or add to shopping list
+            step_extra_cost = 0
+            for rg in recipe_e.get("reagents", []):
+                rg_name = rg["item"]
+                needed_units = rg["count"] * crafts_needed_e
+                avail = enchanting_mat_pool.get(rg_name, 0.0)
+                if avail >= needed_units:
+                    enchanting_mat_pool[rg_name] -= needed_units
+                else:
+                    deficit = needed_units - avail
+                    enchanting_mat_pool[rg_name] = 0.0
+                    deficit_int = int(math.ceil(deficit))
+                    shopping_enchanting[rg_name] = shopping_enchanting.get(rg_name, 0) + deficit_int
+                    step_extra_cost += deficit_int * self.get_price(rg_name)
+
+            total_enchant_extra_cost += step_extra_cost
+
+            if best_e["is_wand"]:
+                total_wand_ah_revenue += best_e["ah_sale"] * crafts_needed_e
+
+            enchant_plan.append({
+                "from_skill": current_enchant,
+                "to_skill": current_enchant + pts_to_do,
+                "recipe_name": recipe_e["name"],
+                "crafts": crafts_needed_e,
+                "is_wand": best_e["is_wand"],
+                "extra_copper": step_extra_cost,
+                "ah_revenue": (best_e["ah_sale"] * crafts_needed_e) if best_e["is_wand"] else 0
+            })
+
+            current_enchant += pts_to_do
+
+        # 4. Sell Remaining Excess Enchanting Mats
+        excess_mats_revenue = 0
+        surplus_mats = []
+        for mat_name, count in enchanting_mat_pool.items():
+            if count >= 1.0:
+                int_count = int(math.floor(count))
+                mat_price = self.get_price(mat_name)
+                rev = int(int_count * mat_price * (1.0 - ah_cut))
+                excess_mats_revenue += rev
+                surplus_mats.append({
+                    "item": mat_name,
+                    "count": int_count,
+                    "unit_price": mat_price,
+                    "total_revenue": rev
+                })
+
+        # Financial Summary
+        total_expenses = total_tailor_cost + total_enchant_extra_cost
+        total_revenue = total_wand_ah_revenue + excess_mats_revenue
+        net_profit_loss = total_revenue - total_expenses
+
+        return {
+            "tailor_range": [tailor_start, tailor_target],
+            "enchant_range": [enchant_start, enchant_target],
+            "tailor_plan": tailor_plan,
+            "enchant_plan": enchant_plan,
+            "tailored_greens": tailored_greens,
+            "surplus_mats": surplus_mats,
+            "shopping_tailoring": shopping_tailoring,
+            "shopping_enchanting": shopping_enchanting,
+            "finances": {
+                "tailor_crafting_cost": total_tailor_cost,
+                "enchanting_deficit_cost": total_enchant_extra_cost,
+                "total_investment": total_expenses,
+                "wand_ah_revenue": total_wand_ah_revenue,
+                "surplus_mats_revenue": excess_mats_revenue,
+                "total_revenue": total_revenue,
+                "net_profit_loss": net_profit_loss,
+                "is_profitable": net_profit_loss > 0
+            }
+        }

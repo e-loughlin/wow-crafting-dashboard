@@ -1,0 +1,137 @@
+{
+  "uncommon_armor": [
+    {
+      "min_ilvl": 5,
+      "max_ilvl": 15,
+      "yields": [
+        { "item": "Strange Dust", "chance": 0.80, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Lesser Magic Essence", "chance": 0.20, "min_count": 1, "max_count": 2, "avg_count": 1.5 }
+      ]
+    },
+    {
+      "min_ilvl": 16,
+      "max_ilvl": 20,
+      "yields": [
+        { "item": "Strange Dust", "chance": 0.75, "min_count": 2, "max_count": 5, "avg_count": 3.5 },
+        { "item": "Greater Magic Essence", "chance": 0.20, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Small Glimmering Shard", "chance": 0.05, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 21,
+      "max_ilvl": 25,
+      "yields": [
+        { "item": "Strange Dust", "chance": 0.75, "min_count": 4, "max_count": 6, "avg_count": 5.0 },
+        { "item": "Lesser Astral Essence", "chance": 0.20, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Small Glimmering Shard", "chance": 0.05, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 26,
+      "max_ilvl": 30,
+      "yields": [
+        { "item": "Soul Dust", "chance": 0.75, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Greater Astral Essence", "chance": 0.20, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Large Glimmering Shard", "chance": 0.05, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 31,
+      "max_ilvl": 35,
+      "yields": [
+        { "item": "Soul Dust", "chance": 0.75, "min_count": 2, "max_count": 5, "avg_count": 3.5 },
+        { "item": "Lesser Mystic Essence", "chance": 0.20, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Small Glowing Shard", "chance": 0.05, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 36,
+      "max_ilvl": 40,
+      "yields": [
+        { "item": "Vision Dust", "chance": 0.75, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Greater Mystic Essence", "chance": 0.20, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Large Glowing Shard", "chance": 0.05, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 41,
+      "max_ilvl": 45,
+      "yields": [
+        { "item": "Vision Dust", "chance": 0.75, "min_count": 2, "max_count": 5, "avg_count": 3.5 },
+        { "item": "Lesser Nether Essence", "chance": 0.20, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Small Radiant Shard", "chance": 0.05, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 46,
+      "max_ilvl": 50,
+      "yields": [
+        { "item": "Dream Dust", "chance": 0.75, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Greater Nether Essence", "chance": 0.20, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Large Radiant Shard", "chance": 0.05, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 51,
+      "max_ilvl": 55,
+      "yields": [
+        { "item": "Dream Dust", "chance": 0.75, "min_count": 2, "max_count": 5, "avg_count": 3.5 },
+        { "item": "Lesser Eternal Essence", "chance": 0.20, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Small Brilliant Shard", "chance": 0.05, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 56,
+      "max_ilvl": 60,
+      "yields": [
+        { "item": "Illusion Dust", "chance": 0.75, "min_count": 2, "max_count": 5, "avg_count": 3.5 },
+        { "item": "Greater Eternal Essence", "chance": 0.20, "min_count": 1, "max_count": 2, "avg_count": 1.5 },
+        { "item": "Large Brilliant Shard", "chance": 0.05, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    }
+  ],
+  "rare_armor": [
+    {
+      "min_ilvl": 11,
+      "max_ilvl": 25,
+      "yields": [
+        { "item": "Small Glimmering Shard", "chance": 1.00, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 26,
+      "max_ilvl": 30,
+      "yields": [
+        { "item": "Large Glimmering Shard", "chance": 1.00, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 31,
+      "max_ilvl": 40,
+      "yields": [
+        { "item": "Small Glowing Shard", "chance": 1.00, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 41,
+      "max_ilvl": 45,
+      "yields": [
+        { "item": "Small Radiant Shard", "chance": 1.00, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 46,
+      "max_ilvl": 50,
+      "yields": [
+        { "item": "Large Radiant Shard", "chance": 1.00, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    },
+    {
+      "min_ilvl": 51,
+      "max_ilvl": 60,
+      "yields": [
+        { "item": "Small Brilliant Shard", "chance": 0.99, "min_count": 1, "max_count": 1, "avg_count": 1.0 }
+      ]
+    }
+  ]
+}

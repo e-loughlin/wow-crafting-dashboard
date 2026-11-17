@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WoW Forever — Tailoring & Enchanting Strategy Engine</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0b0d13;
+      color: #e2e8f0;
+    }
+    .font-warcraft {
+      font-family: 'Cinzel', serif;
+    }
+    .wow-gold { color: #facc15; }
+    .wow-silver { color: #cbd5e1; }
+    .wow-copper { color: #ea580c; }
+    
+    .quality-poor { color: #9d9d9d; }
+    .quality-common { color: #ffffff; }
+    .quality-uncommon { color: #1eff00; text-shadow: 0 0 8px rgba(30, 255, 0, 0.3); }
+    .quality-rare { color: #0070dd; text-shadow: 0 0 8px rgba(0, 112, 221, 0.3); }
+    .quality-epic { color: #a335ee; text-shadow: 0 0 8px rgba(163, 53, 238, 0.3); }
+
+    .glow-gold {
+      box-shadow: 0 0 20px rgba(234, 179, 8, 0.15);
+    }
+    .glow-cyan {
+      box-shadow: 0 0 20px rgba(6, 182, 212, 0.15);
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-[#0b0d13]">
+
+  <!-- Top Navigation Bar -->
+  <header class="border-b border-amber-900/40 bg-[#0f121d]/90 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center font-warcraft text-xl font-bold text-black shadow-lg">
+          ⚔️
+        </div>
+        <div>
+          <h1 class="text-lg font-bold font-warcraft tracking-wide text-amber-400">WoW Forever</h1>
+          <p class="text-xs text-slate-400">Tailoring & Enchanting Policy Optimizer</p>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="flex space-x-1 sm:space-x-2 bg-slate-900/80 p-1 rounded-xl border border-slate-800">
+        <button onclick="switchTab('planner')" id="tab-btn-planner" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-all bg-amber-500/20 text-amber-300 border border-amber-500/30">
+          Dual-Leveling Policy
+        </button>
+        <button onclick="switchTab('shuffles')" id="tab-btn-shuffles" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-400 hover:text-white transition-all">
+          Disenchant Shuffles
+        </button>
+        <button onclick="switchTab('market')" id="tab-btn-market" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-400 hover:text-white transition-all">
+          Market Prices & Blizzard API
+        </button>
+      </nav>
+
+      <!-- Status Pill -->
+      <div class="hidden md:flex items-center space-x-2 text-xs bg-slate-900 px-3 py-1.5 rounded-full border border-slate-800">
+        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span id="header-status-text" class="text-slate-300">Blizzard API Ready</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-1 w-full">
+
+    <!-- ========================================== -->
+    <!-- TAB 1: DUAL-LEVELING POLICY PLANNER       -->
+    <!-- ========================================== -->
+    <div id="tab-planner" class="space-y-6">
+      
+      <!-- Control Panel & Skill Configuration -->
+      <div class="bg-gradient-to-br from-slate-900 to-[#121624] border border-amber-900/30 rounded-2xl p-6 shadow-xl">
+        <div class="flex flex-col md:flex-row md:items-center justify-between pb-6 border-b border-slate-800 gap-4">
+          <div>
+            <h2 class="text-xl font-bold font-warcraft text-amber-300 flex items-center gap-2">
+              <span>🎯</span> Dual-Profession Progression Optimizer
+            </h2>
+            <p class="text-sm text-slate-400 mt-1">
+              Computes the most profitable pathway by channeling crafted tailoring greens directly into enchanting materials.
+            </p>
+          </div>
+
+          <!-- Policy Preset Selector -->
+          <div class="flex items-center gap-3">
+            <label class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Policy Objective:</label>
+            <select id="policy-select" onchange="runOptimization()" class="bg-slate-800 text-sm text-amber-200 border border-amber-900/50 rounded-lg px-3 py-2 font-medium focus:outline-none focus:border-amber-400">
+              <option value="balanced_profit">👑 Maximum Profit (DE Shuffle + AH Wands)</option>
+              <option value="self_sustaining">🔄 Self-Sustaining (Zero Mat Waste)</option>
+              <option value="cheapest_gold">🪙 Lowest Raw Gold Out-of-Pocket</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Sliders Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-6">
+          
+          <!-- Tailoring Bracket -->
+          <div class="bg-slate-950/60 p-5 rounded-xl border border-slate-800/80">
+            <div class="flex justify-between items-center mb-3">
+              <span class="font-semibold text-amber-400 flex items-center gap-2">
+                <span>🧵</span> Tailoring Level Bracket
+              </span>
+              <span class="text-sm font-mono bg-amber-500/10 text-amber-300 px-2 py-0.5 rounded border border-amber-500/20" id="tailor-range-label">1 → 150</span>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-4 mb-4">
+              <div>
+                <label class="text-xs text-slate-400">Current Level</label>
+                <input type="number" id="tailor-start" min="1" max="299" value="1" onchange="updateSliders()" class="w-full mt-1 bg-slate-900 border border-slate-700 rounded px-2.5 py-1 text-sm font-mono text-white">
+              </div>
+              <div>
+                <label class="text-xs text-slate-400">Target Level</label>
+                <input type="number" id="tailor-target" min="2" max="300" value="150" onchange="updateSliders()" class="w-full mt-1 bg-slate-900 border border-slate-700 rounded px-2.5 py-1 text-sm font-mono text-white">
+              </div>
+            </div>
+
+            <!-- Quick Bracket Buttons -->
+            <div class="flex flex-wrap gap-1.5 text-xs">
+              <button onclick="setTailorBracket(1, 75)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 rounded text-slate-300">1-75 (Apprentice)</button>
+              <button onclick="setTailorBracket(75, 150)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 rounded text-slate-300">75-150 (Journeyman)</button>
+              <button onclick="setTailorBracket(150, 225)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 rounded text-slate-300">150-225 (Expert)</button>
+              <button onclick="setTailorBracket(225, 300)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 rounded text-slate-300">225-300 (Artisan)</button>
+              <button onclick="setTailorBracket(1, 300)" class="px-2 py-1 bg-amber-950/80 text-amber-300 hover:bg-amber-900/80 rounded border border-amber-700/40">1-300 Full</button>
+            </div>
+          </div>
+
+          <!-- Enchanting Bracket -->
+          <div class="bg-slate-950/60 p-5 rounded-xl border border-slate-800/80">
+            <div class="flex justify-between items-center mb-3">
+              <span class="font-semibold text-cyan-400 flex items-center gap-2">
+                <span>✨</span> Enchanting Level Bracket
+              </span>
+              <span class="text-sm font-mono bg-cyan-500/10 text-cyan-300 px-2 py-0.5 rounded border border-cyan-500/20" id="enchant-range-label">1 → 150</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4 mb-4">
+              <div>
+                <label class="text-xs text-slate-400">Current Level</label>
+                <input type="number" id="enchant-start" min="1" max="299" value="1" onchange="updateSliders()" class="w-full mt-1 bg-slate-900 border border-slate-700 rounded px-2.5 py-1 text-sm font-mono text-white">
+              </div>
+              <div>
+                <label class="text-xs text-slate-400">Target Level</label>
+                <input type="number" id="enchant-target" min="2" max="300" value="150" onchange="updateSliders()" class="w-full mt-1 bg-slate-900 border border-slate-700 rounded px-2.5 py-1 text-sm font-mono text-white">
+              </div>
+            </div>
+
+            <!-- Quick Bracket Buttons -->
+            <div class="flex flex-wrap gap-1.5 text-xs">
+              <button onclick="setEnchantBracket(1, 75)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 rounded text-slate-300">1-75 (Apprentice)</button>
+              <button onclick="setEnchantBracket(75, 150)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 rounded text-slate-300">75-150 (Journeyman)</button>
+              <button onclick="setEnchantBracket(150, 225)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 rounded text-slate-300">150-225 (Expert)</button>
+              <button onclick="setEnchantBracket(225, 300)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 rounded text-slate-300">225-300 (Artisan)</button>
+              <button onclick="setEnchantBracket(1, 300)" class="px-2 py-1 bg-cyan-950/80 text-cyan-300 hover:bg-cyan-900/80 rounded border border-cyan-700/40">1-300 Full</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 flex justify-end">
+          <button onclick="runOptimization()" class="px-6 py-2.5 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold rounded-xl shadow-lg transition-transform active:scale-95 flex items-center gap-2">
+            <span>⚡ Recalculate Optimal Policy</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Financial Balance Card Metrics -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        
+        <!-- Total Investment -->
+        <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+          <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Total Material Cost</span>
+          <div id="stat-investment" class="text-xl font-bold font-mono mt-1 text-slate-200">0g 0s 0c</div>
+          <span class="text-xs text-slate-500 mt-1 block">Cloth, threads, dyes & vendor items</span>
+        </div>
+
+        <!-- Wand Sales & AH Revenue -->
+        <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+          <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Wand AH Revenue</span>
+          <div id="stat-wand-rev" class="text-xl font-bold font-mono mt-1 text-amber-400">0g 0s 0c</div>
+          <span class="text-xs text-slate-500 mt-1 block">Crafted wands sold on AH (less 5% cut)</span>
+        </div>
+
+        <!-- Surplus Reagents Revenue -->
+        <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+          <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Surplus Dust / Shards Sold</span>
+          <div id="stat-surplus-rev" class="text-xl font-bold font-mono mt-1 text-cyan-400">0g 0s 0c</div>
+          <span class="text-xs text-slate-500 mt-1 block">Excess enchanting mats liquidated</span>
+        </div>
+
+        <!-- Net Profit / Loss -->
+        <div id="stat-net-card" class="bg-gradient-to-br from-emerald-950/40 to-slate-900 border border-emerald-500/40 p-4 rounded-xl glow-gold">
+          <span class="text-xs uppercase tracking-wider text-emerald-400 font-bold">Net Bottom Line Profit</span>
+          <div id="stat-net" class="text-2xl font-black font-mono mt-1 text-emerald-400">+0g 0s 0c</div>
+          <span id="stat-net-sub" class="text-xs text-emerald-500/80 mt-1 block">Leveling completely paid for & profitable!</span>
+        </div>
+      </div>
+
+      <!-- Execution Plans (2 Columns: Tailoring Pipeline & Enchanting Pipeline) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        
+        <!-- Tailoring Progression Plan -->
+        <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 flex flex-col">
+          <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-4">
+            <h3 class="font-warcraft text-base font-bold text-amber-300 flex items-center gap-2">
+              <span>🧵</span> Tailoring Crafting Sequence
+            </h3>
+            <span class="text-xs bg-amber-500/10 text-amber-400 px-2 py-0.5 rounded border border-amber-500/20 font-mono" id="tailor-steps-count">0 Steps</span>
+          </div>
+
+          <div class="space-y-3 flex-1 overflow-y-auto max-h-[500px] pr-1" id="tailor-plan-list">
+            <!-- Dynamic tailor steps injected here -->
+          </div>
+        </div>
+
+        <!-- Enchanting Progression Plan -->
+        <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 flex flex-col">
+          <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-4">
+            <h3 class="font-warcraft text-base font-bold text-cyan-300 flex items-center gap-2">
+              <span>✨</span> Enchanting Leveling & Wand Sales
+            </h3>
+            <span class="text-xs bg-cyan-500/10 text-cyan-400 px-2 py-0.5 rounded border border-cyan-500/20 font-mono" id="enchant-steps-count">0 Steps</span>
+          </div>
+
+          <div class="space-y-3 flex-1 overflow-y-auto max-h-[500px] pr-1" id="enchant-plan-list">
+            <!-- Dynamic enchant steps injected here -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Shopping List & Disenchant Salvage Breakdown -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- Shopping List -->
+        <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5">
+          <h3 class="font-warcraft text-sm font-bold text-slate-300 mb-3 flex items-center gap-2">
+            <span>🛒</span> Materials Shopping List
+          </h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs text-left">
+              <thead>
+                <tr class="text-slate-500 border-b border-slate-800 pb-2">
+                  <th class="pb-2">Material</th>
+                  <th class="pb-2 text-right">Quantity</th>
+                  <th class="pb-2 text-right">Est. Cost</th>
+                </tr>
+              </thead>
+              <tbody id="shopping-list-body" class="divide-y divide-slate-800/50">
+                <!-- Shopping rows -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Surplus Reagents to Sell -->
+        <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5">
+          <h3 class="font-warcraft text-sm font-bold text-slate-300 mb-3 flex items-center gap-2">
+            <span>💎</span> Disenchanted Surplus to Liquidate
+          </h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs text-left">
+              <thead>
+                <tr class="text-slate-500 border-b border-slate-800 pb-2">
+                  <th class="pb-2">Reagent</th>
+                  <th class="pb-2 text-right">Surplus Units</th>
+                  <th class="pb-2 text-right">Est. AH Sale</th>
+                </tr>
+              </thead>
+              <tbody id="surplus-list-body" class="divide-y divide-slate-800/50">
+                <!-- Surplus rows -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ========================================== -->
+    <!-- TAB 2: DISENCHANT SHUFFLES ARBITRAGE      -->
+    <!-- ========================================== -->
+    <div id="tab-shuffles" class="hidden space-y-6">
+      
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <div class="flex flex-col sm:flex-row justify-between sm:items-center gap-4 pb-4 border-b border-slate-800">
+          <div>
+            <h2 class="text-xl font-bold font-warcraft text-amber-300 flex items-center gap-2">
+              <span>♻️</span> Disenchant Shuffle Arbitrage Matrix
+            </h2>
+            <p class="text-sm text-slate-400 mt-1">
+              Every green Tailoring recipe ranked by Expected Disenchant Value (EDV) vs. crafting cost.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <label class="text-xs text-slate-400">Max Skill Level:</label>
+            <select id="shuffle-skill-filter" onchange="loadShuffles()" class="bg-slate-800 text-sm text-white border border-slate-700 rounded-lg px-3 py-1.5 font-medium">
+              <option value="300">All (1 - 300)</option>
+              <option value="75">1 - 75 (Linen)</option>
+              <option value="150" selected>1 - 150 (Wool/Early Silk)</option>
+              <option value="225">1 - 225 (Silk/Mageweave)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Shuffles Table -->
+        <div class="overflow-x-auto mt-4">
+          <table class="w-full text-sm text-left">
+            <thead class="bg-slate-950/60 text-xs text-slate-400 uppercase tracking-wider">
+              <tr>
+                <th class="py-3 px-4">Recipe Item</th>
+                <th class="py-3 px-3">Req. Skill</th>
+                <th class="py-3 px-3">iLvl</th>
+                <th class="py-3 px-3 text-right">Craft Cost</th>
+                <th class="py-3 px-3 text-right">Disenchant Value (EDV)</th>
+                <th class="py-3 px-3 text-right">Profit / Craft</th>
+                <th class="py-3 px-3 text-right">ROI %</th>
+                <th class="py-3 px-4 text-center">Optimal Action</th>
+              </tr>
+            </thead>
+            <tbody id="shuffles-table-body" class="divide-y divide-slate-800">
+              <!-- Shuffle rows -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Batch Disenchant Calculator -->
+      <div class="bg-gradient-to-br from-slate-900 to-slate-950 border border-amber-900/30 rounded-2xl p-6">
+        <h3 class="font-warcraft text-base font-bold text-amber-300 mb-2">🧮 Interactive Batch Profit Calculator</h3>
+        <p class="text-xs text-slate-400 mb-4">Simulate crafting and disenchanting bulk stacks of any item:</p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-end">
+          <div>
+            <label class="text-xs text-slate-400 block mb-1">Select Craftable Green:</label>
+            <select id="batch-item-select" onchange="calculateBatchProfit()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white">
+              <!-- Options populated dynamically -->
+            </select>
+          </div>
+          <div>
+            <label class="text-xs text-slate-400 block mb-1">Number of Crafts:</label>
+            <input type="number" id="batch-count-input" value="100" min="1" max="10000" oninput="calculateBatchProfit()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm font-mono text-white">
+          </div>
+          <div class="bg-slate-950 p-3 rounded-xl border border-slate-800 text-center">
+            <span class="text-xs text-slate-400 block">Total Net Profit</span>
+            <div id="batch-profit-result" class="text-lg font-bold font-mono text-emerald-400">+0g 0s 0c</div>
+          </div>
+        </div>
+
+        <div id="batch-breakdown-details" class="mt-4 p-4 bg-slate-950/60 rounded-xl border border-slate-800/80 text-xs text-slate-300 hidden">
+          <!-- Expected Dust / Essence yield summary -->
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ========================================== -->
+    <!-- TAB 3: MARKET PRICES & BLIZZARD API       -->
+    <!-- ========================================== -->
+    <div id="tab-market" class="hidden space-y-6">
+      
+      <!-- Blizzard API Connection Card -->
+      <div class="bg-slate-900 border border-amber-900/30 rounded-2xl p-6">
+        <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+          <div>
+            <h2 class="text-xl font-bold font-warcraft text-amber-300 flex items-center gap-2">
+              <span>⚡</span> Blizzard Battle.net Official API Integration
+            </h2>
+            <p class="text-sm text-slate-400 mt-1">
+              Connect to Blizzard's official developer API (<a href="https://develop.battle.net/" target="_blank" class="text-amber-400 hover:underline">develop.battle.net</a>) to fetch live Auction House marketplace prices with zero account risk.
+            </p>
+          </div>
+          <button onclick="syncBlizzardAuctions()" id="btn-sync-blizzard" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-500 font-bold text-white rounded-xl shadow-lg transition-transform active:scale-95 flex items-center gap-2 text-sm">
+            <span>🔄</span> Sync Live Auctions Now
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
+          <div>
+            <label class="text-xs text-slate-400 block mb-1">Blizzard Client ID</label>
+            <input type="text" id="cfg-client-id" placeholder="Enter Client ID" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm font-mono text-white">
+          </div>
+          <div>
+            <label class="text-xs text-slate-400 block mb-1">Blizzard Client Secret</label>
+            <input type="password" id="cfg-client-secret" placeholder="Enter Client Secret" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm font-mono text-white">
+          </div>
+          <div>
+            <label class="text-xs text-slate-400 block mb-1">Region & Namespace</label>
+            <div class="grid grid-cols-2 gap-2">
+              <select id="cfg-region" class="bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white">
+                <option value="us">US</option>
+                <option value="eu">EU</option>
+                <option value="kr">KR</option>
+                <option value="tw">TW</option>
+              </select>
+              <input type="text" id="cfg-namespace" value="dynamic-forever-us" class="bg-slate-800 border border-slate-700 rounded-lg px-2 py-2 text-xs font-mono text-white">
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4 flex items-center justify-between text-xs">
+          <div class="text-slate-400">
+            Ruleset ID: <input type="number" id="cfg-ruleset-id" value="1" class="w-16 bg-slate-800 border border-slate-700 rounded px-1.5 py-0.5 text-center text-white">
+            &nbsp; | &nbsp;
+            House ID: <input type="number" id="cfg-house-id" value="110" class="w-16 bg-slate-800 border border-slate-700 rounded px-1.5 py-0.5 text-center text-white">
+          </div>
+          <button onclick="saveBlizzardConfig()" class="px-3 py-1 bg-slate-800 hover:bg-slate-700 rounded text-slate-200">Save Configuration</button>
+        </div>
+
+        <div id="sync-status-msg" class="mt-4 hidden p-3 rounded-lg text-xs font-mono"></div>
+      </div>
+
+      <!-- Addon SavedVariables File Dropzone -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <h3 class="font-warcraft text-sm font-bold text-slate-300 mb-2 flex items-center gap-2">
+          <span>📁</span> Alternative: In-Game Addon Dump (Auctionator / TSM SavedVariables)
+        </h3>
+        <p class="text-xs text-slate-400 mb-3">
+          Paste the contents of your <code class="text-amber-400">Auctionator.lua</code> or <code class="text-amber-400">TradeSkillMaster.lua</code> to import scanned market prices:
+        </p>
+        <textarea id="addon-lua-input" placeholder="Paste .lua SavedVariables content here..." class="w-full h-24 bg-slate-950 border border-slate-800 rounded-xl p-3 text-xs font-mono text-slate-300"></textarea>
+        <div class="mt-2 flex justify-between items-center">
+          <span id="lua-status" class="text-xs text-slate-400"></span>
+          <button onclick="importAddonLua()" class="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-xs font-medium rounded-lg text-white">Import Scanned Prices</button>
+        </div>
+      </div>
+
+      <!-- Live Price Editor Table -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <div class="flex flex-col sm:flex-row justify-between sm:items-center gap-4 pb-4 border-b border-slate-800">
+          <div>
+            <h3 class="font-warcraft text-base font-bold text-amber-300">Live Item Price Master Table</h3>
+            <p class="text-xs text-slate-400 mt-0.5">Edit any price directly in copper or gold to test scenario sensitivity.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <input type="text" id="price-search-input" placeholder="Search item..." oninput="filterPriceTable()" class="bg-slate-800 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white">
+            <button onclick="resetPrices()" class="px-3 py-1.5 bg-red-950/60 hover:bg-red-900/60 text-red-300 border border-red-800/40 rounded-lg text-xs font-medium">Reset Defaults</button>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto mt-4 max-h-[500px] overflow-y-auto">
+          <table class="w-full text-xs text-left">
+            <thead class="bg-slate-950/60 text-slate-400 uppercase tracking-wider sticky top-0">
+              <tr>
+                <th class="py-2.5 px-4">Item Name</th>
+                <th class="py-2.5 px-3">Category</th>
+                <th class="py-2.5 px-3">Source</th>
+                <th class="py-2.5 px-3 text-right">Price (Copper)</th>
+                <th class="py-2.5 px-4 text-right">Formatted (G / S / C)</th>
+                <th class="py-2.5 px-3 text-center">Action</th>
+              </tr>
+            </thead>
+            <tbody id="prices-table-body" class="divide-y divide-slate-800/50">
+              <!-- Price rows -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/60 bg-[#0f121d] py-4 text-center text-xs text-slate-500">
+    WoW Forever Tailoring & Enchanting Strategy Engine &bull; Official Blizzard API & Client Sandbox Safe
+  </footer>
+
+  <!-- Core JavaScript Logic -->
+  <script>
+    let marketPrices = {};
+    let allShuffles = [];
+
+    // Helper: Format copper to Gold, Silver, Copper
+    function formatMoney(copper) {
+      if (copper === undefined || copper === null || isNaN(copper)) return "0c";
+      const isNeg = copper < 0;
+      let absC = Math.abs(Math.round(copper));
+      const g = Math.floor(absC / 10000);
+      absC %= 10000;
+      const s = Math.floor(absC / 100);
+      const c = absC % 100;
+
+      let parts = [];
+      if (g > 0) parts.push(`<span class="wow-gold font-bold font-mono">${g}g</span>`);
+      if (s > 0 || g > 0) parts.push(`<span class="wow-silver font-bold font-mono">${s}s</span>`);
+      parts.push(`<span class="wow-copper font-bold font-mono">${c}c</span>`);
+
+      return (isNeg ? `<span class="text-rose-400 font-bold">-</span> ` : "") + parts.join(" ");
+    }
+
+    function switchTab(tabId) {
+      ["planner", "shuffles", "market"].forEach(t => {
+        document.getElementById(`tab-${t}`).classList.add("hidden");
+        const btn = document.getElementById(`tab-btn-${t}`);
+        btn.className = "px-3 py-1.5 rounded-lg text-sm font-medium text-slate-400 hover:text-white transition-all";
+      });
+
+      document.getElementById(`tab-${tabId}`).classList.remove("hidden");
+      const activeBtn = document.getElementById(`tab-btn-${tabId}`);
+      activeBtn.className = "px-3 py-1.5 rounded-lg text-sm font-medium transition-all bg-amber-500/20 text-amber-300 border border-amber-500/30";
+
+      if (tabId === 'shuffles') loadShuffles();
+      if (tabId === 'market') loadPrices();
+    }
+
+    function setTailorBracket(start, target) {
+      document.getElementById("tailor-start").value = start;
+      document.getElementById("tailor-target").value = target;
+      updateSliders();
+      runOptimization();
+    }
+
+    function setEnchantBracket(start, target) {
+      document.getElementById("enchant-start").value = start;
+      document.getElementById("enchant-target").value = target;
+      updateSliders();
+      runOptimization();
+    }
+
+    function updateSliders() {
+      const ts = document.getElementById("tailor-start").value;
+      const tt = document.getElementById("tailor-target").value;
+      const es = document.getElementById("enchant-start").value;
+      const et = document.getElementById("enchant-target").value;
+
+      document.getElementById("tailor-range-label").textContent = `${ts} → ${tt}`;
+      document.getElementById("enchant-range-label").textContent = `${es} → ${et}`;
+    }
+
+    // Optimization Call
+    async function runOptimization() {
+      const tailorStart = parseInt(document.getElementById("tailor-start").value) || 1;
+      const tailorTarget = parseInt(document.getElementById("tailor-target").value) || 150;
+      const enchantStart = parseInt(document.getElementById("enchant-start").value) || 1;
+      const enchantTarget = parseInt(document.getElementById("enchant-target").value) || 150;
+      const policy = document.getElementById("policy-select").value;
+
+      try {
+        const resp = await fetch("/api/optimize", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            tailor_start: tailorStart,
+            tailor_target: tailorTarget,
+            enchant_start: enchantStart,
+            enchant_target: enchantTarget,
+            policy: policy,
+            ah_cut: 0.05
+          })
+        });
+
+        const data = await resp.json();
+        renderOptimizationResults(data);
+      } catch (err) {
+        console.error("Optimization failed:", err);
+      }
+    }
+
+    function renderOptimizationResults(data) {
+      const f = data.finances;
+      document.getElementById("stat-investment").innerHTML = formatMoney(f.total_investment);
+      document.getElementById("stat-wand-rev").innerHTML = formatMoney(f.wand_ah_revenue);
+      document.getElementById("stat-surplus-rev").innerHTML = formatMoney(f.surplus_mats_revenue);
+      
+      const netElem = document.getElementById("stat-net");
+      const netCard = document.getElementById("stat-net-card");
+      const netSub = document.getElementById("stat-net-sub");
+
+      netElem.innerHTML = (f.net_profit_loss >= 0 ? "+" : "") + formatMoney(f.net_profit_loss);
+
+      if (f.net_profit_loss >= 0) {
+        netCard.className = "bg-gradient-to-br from-emerald-950/40 to-slate-900 border border-emerald-500/40 p-4 rounded-xl glow-gold";
+        netElem.className = "text-2xl font-black font-mono mt-1 text-emerald-400";
+        netSub.textContent = "Self-funding & profitable leveling loop!";
+      } else {
+        netCard.className = "bg-gradient-to-br from-rose-950/40 to-slate-900 border border-rose-500/40 p-4 rounded-xl";
+        netElem.className = "text-2xl font-black font-mono mt-1 text-rose-400";
+        netSub.textContent = "Net gold cost to reach target skill brackets";
+      }
+
+      // Render Tailoring Steps
+      const tList = document.getElementById("tailor-plan-list");
+      tList.innerHTML = "";
+      document.getElementById("tailor-steps-count").textContent = `${data.tailor_plan.length} Steps`;
+
+      data.tailor_plan.forEach(step => {
+        const qualityClass = step.item_quality === 'uncommon' ? 'quality-uncommon' : (step.item_quality === 'rare' ? 'quality-rare' : 'text-slate-200');
+        const badgeColor = step.action.includes('Disenchant') ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/30' : 'bg-slate-800 text-slate-400 border-slate-700';
+
+        const row = document.createElement("div");
+        row.className = "p-3 bg-slate-950/60 rounded-xl border border-slate-800/80 flex items-center justify-between text-xs";
+        row.innerHTML = `
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-mono text-amber-400 font-bold">${step.from_skill} → ${step.to_skill}</span>
+              <span class="font-semibold ${qualityClass}">${step.recipe_name}</span>
+            </div>
+            <div class="text-slate-400 text-[11px] mt-1">
+              Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span> &bull; Total: ${formatMoney(step.total_copper)}
+            </div>
+          </div>
+          <span class="px-2 py-0.5 rounded border text-[11px] font-medium ${badgeColor}">${step.action}</span>
+        `;
+        tList.appendChild(row);
+      });
+
+      // Render Enchanting Steps
+      const eList = document.getElementById("enchant-plan-list");
+      eList.innerHTML = "";
+      document.getElementById("enchant-steps-count").textContent = `${data.enchant_plan.length} Steps`;
+
+      data.enchant_plan.forEach(step => {
+        const isWand = step.is_wand;
+        const badge = isWand 
+          ? `<span class="px-2 py-0.5 rounded border text-[11px] font-medium bg-amber-500/10 text-amber-300 border-amber-500/30">Sell Wand on AH (+${formatMoney(step.ah_revenue)})</span>`
+          : `<span class="px-2 py-0.5 rounded border text-[11px] font-medium bg-cyan-500/10 text-cyan-400 border-cyan-500/30">Used Disenchant Mats</span>`;
+
+        const row = document.createElement("div");
+        row.className = "p-3 bg-slate-950/60 rounded-xl border border-slate-800/80 flex items-center justify-between text-xs";
+        row.innerHTML = `
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-mono text-cyan-400 font-bold">${step.from_skill} → ${step.to_skill}</span>
+              <span class="font-semibold text-white">${step.recipe_name}</span>
+            </div>
+            <div class="text-slate-400 text-[11px] mt-1">
+              Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span>
+              ${step.extra_copper > 0 ? `&bull; Extra AH Reagents: ${formatMoney(step.extra_copper)}` : `&bull; <span class="text-emerald-400 font-medium">100% Free from Tailor DE!</span>`}
+            </div>
+          </div>
+          ${badge}
+        `;
+        eList.appendChild(row);
+      });
+
+      // Render Shopping List
+      const sBody = document.getElementById("shopping-list-body");
+      sBody.innerHTML = "";
+      for (const [mat, count] of Object.entries(data.shopping_tailoring)) {
+        const uPrice = marketPrices[mat]?.price || 0;
+        const total = uPrice * count;
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td class="py-2 text-slate-300 font-medium">${mat}</td>
+          <td class="py-2 text-right font-mono font-bold text-white">${count}x</td>
+          <td class="py-2 text-right font-mono">${formatMoney(total)}</td>
+        `;
+        sBody.appendChild(tr);
+      }
+
+      // Render Surplus Mats
+      const surBody = document.getElementById("surplus-list-body");
+      surBody.innerHTML = "";
+      if (data.surplus_mats.length === 0) {
+        surBody.innerHTML = `<tr><td colspan="3" class="py-3 text-center text-slate-500">All disenchanted reagents consumed in enchanting skillups.</td></tr>`;
+      } else {
+        data.surplus_mats.forEach(sm => {
+          const tr = document.createElement("tr");
+          tr.innerHTML = `
+            <td class="py-2 text-cyan-300 font-medium">${sm.item}</td>
+            <td class="py-2 text-right font-mono font-bold text-white">+${sm.count}x</td>
+            <td class="py-2 text-right font-mono text-emerald-400">+${formatMoney(sm.total_revenue)}</td>
+          `;
+          surBody.appendChild(tr);
+        });
+      }
+    }
+
+    // Load Disenchant Shuffles
+    async function loadShuffles() {
+      const maxSkill = document.getElementById("shuffle-skill-filter").value;
+      const resp = await fetch(`/api/shuffles?max_skill=${maxSkill}`);
+      const data = await resp.json();
+      allShuffles = data.shuffles;
+
+      const tbody = document.getElementById("shuffles-table-body");
+      tbody.innerHTML = "";
+
+      const batchSelect = document.getElementById("batch-item-select");
+      batchSelect.innerHTML = "";
+
+      allShuffles.forEach(s => {
+        // Add to batch select
+        const opt = document.createElement("option");
+        opt.value = s.name;
+        opt.textContent = `${s.name} (Profit: ${(s.net_profit / 100).toFixed(1)}s)`;
+        batchSelect.appendChild(opt);
+
+        const isProfitable = s.net_profit > 0;
+        const tr = document.createElement("tr");
+        tr.className = "hover:bg-slate-800/40 transition-colors";
+        tr.innerHTML = `
+          <td class="py-2.5 px-4 font-semibold ${s.quality === 'uncommon' ? 'quality-uncommon' : 'quality-rare'}">${s.name}</td>
+          <td class="py-2.5 px-3 font-mono text-slate-400">${s.skill_req}</td>
+          <td class="py-2.5 px-3 font-mono text-slate-400">${s.ilvl}</td>
+          <td class="py-2.5 px-3 text-right font-mono">${formatMoney(s.craft_cost)}</td>
+          <td class="py-2.5 px-3 text-right font-mono text-cyan-300">${formatMoney(s.edv)}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-bold ${isProfitable ? 'text-emerald-400' : 'text-rose-400'}">${isProfitable ? '+' : ''}${formatMoney(s.net_profit)}</td>
+          <td class="py-2.5 px-3 text-right font-mono ${isProfitable ? 'text-emerald-400' : 'text-slate-500'}">${s.roi_pct}%</td>
+          <td class="py-2.5 px-4 text-center">
+            <span class="px-2 py-0.5 rounded text-xs font-semibold ${s.best_action === 'Disenchant' ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30' : 'bg-slate-800 text-slate-300'}">${s.best_action}</span>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      calculateBatchProfit();
+    }
+
+    function calculateBatchProfit() {
+      const selectedName = document.getElementById("batch-item-select").value;
+      const count = parseInt(document.getElementById("batch-count-input").value) || 100;
+      const item = allShuffles.find(s => s.name === selectedName);
+
+      if (!item) return;
+
+      const totalProfit = item.net_profit * count;
+      const totalCost = item.craft_cost * count;
+      const totalRev = item.edv * count;
+
+      const resElem = document.getElementById("batch-profit-result");
+      resElem.innerHTML = (totalProfit >= 0 ? "+" : "") + formatMoney(totalProfit);
+      resElem.className = `text-lg font-bold font-mono ${totalProfit >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+
+      const details = document.getElementById("batch-breakdown-details");
+      details.classList.remove("hidden");
+      
+      let breakdownHtml = item.de_breakdown.map(b => {
+        const estUnits = (b.expected_units * count).toFixed(1);
+        return `<div>&bull; <span class="text-cyan-300 font-medium">${b.item}</span>: ~${estUnits} units (${formatMoney(b.expected_copper * count)})</div>`;
+      }).join("");
+
+      details.innerHTML = `
+        <div class="font-bold text-amber-300 mb-1">Batch Simulation for ${count}x ${item.name}:</div>
+        <div class="grid grid-cols-2 gap-2 text-[11px] mb-2">
+          <div>Total Crafting Cost: <span class="font-mono text-white">${formatMoney(totalCost)}</span></div>
+          <div>Expected DE Revenue: <span class="font-mono text-emerald-400">${formatMoney(totalRev)}</span></div>
+        </div>
+        <div class="text-[11px] text-slate-400 mb-1 font-semibold">Expected Materials Yield:</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1 text-[11px]">
+          ${breakdownHtml}
+        </div>
+      `;
+    }
+
+    // Load Prices
+    async function loadPrices() {
+      const resp = await fetch("/api/prices");
+      const data = await resp.json();
+      marketPrices = data.items;
+      renderPricesTable(marketPrices);
+    }
+
+    function renderPricesTable(items) {
+      const tbody = document.getElementById("prices-table-body");
+      tbody.innerHTML = "";
+
+      for (const [name, info] of Object.entries(items)) {
+        const tr = document.createElement("tr");
+        tr.dataset.name = name.toLowerCase();
+        tr.className = "hover:bg-slate-800/40 transition-colors";
+        tr.innerHTML = `
+          <td class="py-2.5 px-4 font-semibold text-slate-200">${name}</td>
+          <td class="py-2.5 px-3 text-slate-400">${info.category || 'General'}</td>
+          <td class="py-2.5 px-3">${info.is_vendor ? '<span class="text-amber-400 text-[11px] font-medium">Vendor Fixed</span>' : '<span class="text-cyan-400 text-[11px]">Market/AH</span>'}</td>
+          <td class="py-2.5 px-3 text-right">
+            <input type="number" value="${info.price}" onchange="updatePrice('${name}', this.value)" class="w-24 bg-slate-950 border border-slate-700 rounded px-2 py-0.5 text-right font-mono text-xs text-white">
+          </td>
+          <td class="py-2.5 px-4 text-right font-mono">${formatMoney(info.price)}</td>
+          <td class="py-2.5 px-3 text-center">
+            <button onclick="updatePricePrompt('${name}', ${info.price})" class="text-amber-400 hover:text-amber-300 text-xs">Edit</button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      }
+    }
+
+    function filterPriceTable() {
+      const query = document.getElementById("price-search-input").value.toLowerCase();
+      const rows = document.getElementById("prices-table-body").children;
+      for (let r of rows) {
+        r.style.display = r.dataset.name.includes(query) ? "" : "none";
+      }
+    }
+
+    async function updatePrice(item, newPrice) {
+      await fetch("/api/prices/update", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ item: item, price: parseInt(newPrice) })
+      });
+      loadPrices();
+      runOptimization();
+    }
+
+    function updatePricePrompt(name, currentPrice) {
+      const userVal = prompt(`Enter new price in copper for ${name} (100c = 1s, 10000c = 1g):`, currentPrice);
+      if (userVal !== null) {
+        updatePrice(name, parseInt(userVal) || 0);
+      }
+    }
+
+    async function resetPrices() {
+      if (confirm("Reset all prices back to default WoW Forever market values?")) {
+        await fetch("/api/prices/reset", { method: "POST" });
+        loadPrices();
+        runOptimization();
+      }
+    }
+
+    // Blizzard API Integration
+    async function loadConfig() {
+      const resp = await fetch("/api/config");
+      const cfg = await resp.json();
+      if (cfg.client_id) document.getElementById("cfg-client-id").value = cfg.client_id;
+      if (cfg.region) document.getElementById("cfg-region").value = cfg.region;
+      if (cfg.namespace) document.getElementById("cfg-namespace").value = cfg.namespace;
+      if (cfg.ruleset_id) document.getElementById("cfg-ruleset-id").value = cfg.ruleset_id;
+      if (cfg.house_id) document.getElementById("cfg-house-id").value = cfg.house_id;
+    }
+
+    async function saveBlizzardConfig() {
+      const payload = {
+        client_id: document.getElementById("cfg-client-id").value.trim(),
+        client_secret: document.getElementById("cfg-client-secret").value.trim(),
+        region: document.getElementById("cfg-region").value,
+        namespace: document.getElementById("cfg-namespace").value.trim(),
+        ruleset_id: parseInt(document.getElementById("cfg-ruleset-id").value) || 1,
+        house_id: parseInt(document.getElementById("cfg-house-id").value) || 110
+      };
+
+      await fetch("/api/config", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      alert("Blizzard API configuration saved!");
+    }
+
+    async function syncBlizzardAuctions() {
+      const btn = document.getElementById("btn-sync-blizzard");
+      const statusMsg = document.getElementById("sync-status-msg");
+      btn.disabled = true;
+      btn.innerHTML = `<span>⏳</span> Syncing with Blizzard API...`;
+
+      statusMsg.className = "mt-4 p-3 rounded-lg text-xs font-mono bg-blue-950/60 border border-blue-500/30 text-blue-300 block";
+      statusMsg.textContent = "Connecting to Blizzard OAuth2 and querying WoW Forever auction endpoints...";
+
+      try {
+        const payload = {
+          client_id: document.getElementById("cfg-client-id").value.trim(),
+          client_secret: document.getElementById("cfg-client-secret").value.trim(),
+          region: document.getElementById("cfg-region").value,
+          namespace: document.getElementById("cfg-namespace").value.trim(),
+          ruleset_id: parseInt(document.getElementById("cfg-ruleset-id").value) || 1,
+          house_id: parseInt(document.getElementById("cfg-house-id").value) || 110
+        };
+
+        const resp = await fetch("/api/blizzard/sync", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        const res = await resp.json();
+        if (res.success) {
+          statusMsg.className = "mt-4 p-3 rounded-lg text-xs font-mono bg-emerald-950/60 border border-emerald-500/30 text-emerald-300 block";
+          statusMsg.textContent = `✓ ${res.message}`;
+          document.getElementById("header-status-text").textContent = `Blizzard Live (${res.updated_items} mats updated)`;
+          loadPrices();
+          runOptimization();
+        } else {
+          statusMsg.className = "mt-4 p-3 rounded-lg text-xs font-mono bg-rose-950/60 border border-rose-500/30 text-rose-300 block";
+          statusMsg.textContent = `✗ Sync failed: ${res.message || res.error}`;
+        }
+      } catch (err) {
+        statusMsg.className = "mt-4 p-3 rounded-lg text-xs font-mono bg-rose-950/60 border border-rose-500/30 text-rose-300 block";
+        statusMsg.textContent = `✗ Request failed: ${err.message}`;
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = `<span>🔄</span> Sync Live Auctions Now`;
+      }
+    }
+
+    async function importAddonLua() {
+      const content = document.getElementById("addon-lua-input").value;
+      const status = document.getElementById("lua-status");
+      if (!content.trim()) {
+        status.textContent = "Please paste Lua content first.";
+        return;
+      }
+
+      const resp = await fetch("/api/upload_lua", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ content })
+      });
+
+      const res = await resp.json();
+      status.textContent = `Extracted & updated ${res.extracted_items} item prices!`;
+      loadPrices();
+      runOptimization();
+    }
+
+    // Initialization
+    window.addEventListener("DOMContentLoaded", async () => {
+      await loadPrices();
+      await loadConfig();
+      await runOptimization();
+    });
+  </script>
+</body>
+</html>
