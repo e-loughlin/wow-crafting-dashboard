@@ -406,7 +406,7 @@
           </button>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mt-6">
           <div>
             <label class="text-xs text-slate-400 block mb-1">Blizzard Client ID</label>
             <input type="text" id="cfg-client-id" placeholder="Enter Client ID" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm font-mono text-white">
@@ -416,26 +416,43 @@
             <input type="password" id="cfg-client-secret" placeholder="Enter Client Secret" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm font-mono text-white">
           </div>
           <div>
-            <label class="text-xs text-slate-400 block mb-1">Region & Namespace</label>
-            <div class="grid grid-cols-2 gap-2">
-              <select id="cfg-region" class="bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white">
+            <label class="text-xs text-slate-400 block mb-1">Gameplay Ruleset (Server Type)</label>
+            <select id="cfg-ruleset-select" onchange="onRulesetSelectChange()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white font-medium">
+              <option value="2" selected>Normal (PvE) - Ruleset 2</option>
+              <option value="1">PvP - Ruleset 1</option>
+              <option value="3">Roleplay (RP) - Ruleset 3</option>
+              <option value="15">Roleplay PvP (RP-PvP) - Ruleset 15</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-xs text-slate-400 block mb-1">Faction & Server Cluster (Auction House)</label>
+            <select id="cfg-house-select" onchange="onHouseSelectChange()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white font-medium">
+              <option value="110">Alliance - US East / Layer 1 (House 110)</option>
+              <option value="111">Alliance - US West / Layer 2 (House 111)</option>
+              <option value="113">Horde - US East / Layer 1 (House 113)</option>
+              <option value="114">Horde - US West / Layer 2 (House 114)</option>
+              <option value="116">Blackwater / Neutral Booty Bay (House 116)</option>
+              <option value="123">Alliance - Alternate / Layer 3 (House 123)</option>
+              <option value="124">Horde - Alternate / Layer 3 (House 124)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="mt-4 flex flex-wrap items-center justify-between text-xs border-t border-slate-800/80 pt-3 gap-2">
+          <div class="flex items-center gap-3 text-slate-400 flex-wrap">
+            <span>Region: 
+              <select id="cfg-region" class="bg-slate-800 border border-slate-700 rounded px-2 py-0.5 text-white">
                 <option value="us">US</option>
                 <option value="eu">EU</option>
                 <option value="kr">KR</option>
                 <option value="tw">TW</option>
               </select>
-              <input type="text" id="cfg-namespace" value="dynamic-forever-us" class="bg-slate-800 border border-slate-700 rounded-lg px-2 py-2 text-xs font-mono text-white">
-            </div>
+            </span>
+            <span>Namespace: <input type="text" id="cfg-namespace" value="dynamic-forever-us" class="w-36 bg-slate-800 border border-slate-700 rounded px-2 py-0.5 text-xs font-mono text-white"></span>
+            <span>Raw Ruleset ID: <input type="number" id="cfg-ruleset-id" value="2" class="w-14 bg-slate-800 border border-slate-700 rounded px-1 py-0.5 text-center text-white font-mono" onchange="syncSelectsFromInputs()"></span>
+            <span>Raw House ID: <input type="number" id="cfg-house-id" value="110" class="w-16 bg-slate-800 border border-slate-700 rounded px-1 py-0.5 text-center text-white font-mono" onchange="syncSelectsFromInputs()"></span>
           </div>
-        </div>
-
-        <div class="mt-4 flex items-center justify-between text-xs">
-          <div class="text-slate-400">
-            Ruleset ID: <input type="number" id="cfg-ruleset-id" value="1" class="w-16 bg-slate-800 border border-slate-700 rounded px-1.5 py-0.5 text-center text-white">
-            &nbsp; | &nbsp;
-            House ID: <input type="number" id="cfg-house-id" value="110" class="w-16 bg-slate-800 border border-slate-700 rounded px-1.5 py-0.5 text-center text-white">
-          </div>
-          <button onclick="saveBlizzardConfig()" class="px-3 py-1 bg-slate-800 hover:bg-slate-700 rounded text-slate-200">Save Configuration</button>
+          <button onclick="saveBlizzardConfig()" class="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 rounded-lg text-slate-200 font-medium transition-colors">Save Configuration</button>
         </div>
 
         <div id="sync-status-msg" class="mt-4 hidden p-3 rounded-lg text-xs font-mono"></div>
@@ -968,15 +985,112 @@
       }
     }
 
+    // Ruleset and House selection logic
+    function onRulesetSelectChange() {
+      const rSelect = document.getElementById("cfg-ruleset-select");
+      const rId = parseInt(rSelect.value) || 2;
+      document.getElementById("cfg-ruleset-id").value = rId;
+      fetchRulesetHouses(rId);
+      updateHeaderStatus(rId, parseInt(document.getElementById("cfg-house-id").value) || 110);
+    }
+
+    function onHouseSelectChange() {
+      const hSelect = document.getElementById("cfg-house-select");
+      const hId = parseInt(hSelect.value) || 110;
+      document.getElementById("cfg-house-id").value = hId;
+      updateHeaderStatus(parseInt(document.getElementById("cfg-ruleset-id").value) || 2, hId);
+    }
+
+    function syncSelectsFromInputs() {
+      const rId = parseInt(document.getElementById("cfg-ruleset-id").value) || 2;
+      const hId = parseInt(document.getElementById("cfg-house-id").value) || 110;
+      
+      const rSelect = document.getElementById("cfg-ruleset-select");
+      for (let i = 0; i < rSelect.options.length; i++) {
+        if (parseInt(rSelect.options[i].value) === rId) {
+          rSelect.selectedIndex = i;
+          break;
+        }
+      }
+
+      const hSelect = document.getElementById("cfg-house-select");
+      let matched = false;
+      for (let i = 0; i < hSelect.options.length; i++) {
+        if (parseInt(hSelect.options[i].value) === hId) {
+          hSelect.selectedIndex = i;
+          matched = true;
+          break;
+        }
+      }
+      if (!matched && hId) {
+        const customOpt = document.createElement("option");
+        customOpt.value = hId;
+        customOpt.textContent = `Custom House (ID ${hId})`;
+        customOpt.selected = true;
+        hSelect.appendChild(customOpt);
+      }
+      updateHeaderStatus(rId, hId);
+    }
+
+    async function fetchRulesetHouses(rulesetId) {
+      try {
+        const resp = await fetch(`/api/blizzard/houses?ruleset_id=${rulesetId}`);
+        const data = await resp.json();
+        if (data.houses && data.houses.length > 0) {
+          const hSelect = document.getElementById("cfg-house-select");
+          const curVal = parseInt(document.getElementById("cfg-house-id").value);
+          hSelect.innerHTML = "";
+          data.houses.forEach(h => {
+            const opt = document.createElement("option");
+            opt.value = h.id;
+            opt.textContent = `${h.friendly || h.name} (House ${h.id})`;
+            if (h.id === curVal) opt.selected = true;
+            hSelect.appendChild(opt);
+          });
+          if (!hSelect.value && hSelect.options.length > 0) {
+            hSelect.selectedIndex = 0;
+            document.getElementById("cfg-house-id").value = hSelect.value;
+          }
+        }
+      } catch (e) {
+        console.warn("Could not load houses dynamically:", e);
+      }
+    }
+
+    function updateHeaderStatus(rulesetId, houseId) {
+      const rName = rulesetId === 1 ? "PvP" : (rulesetId === 2 ? "Normal (PvE)" : (rulesetId === 3 ? "Roleplay" : `Ruleset ${rulesetId}`));
+      let hName = `House ${houseId}`;
+      if (houseId === 110) hName = "Alliance East (110)";
+      else if (houseId === 111) hName = "Alliance West (111)";
+      else if (houseId === 113) hName = "Horde East (113)";
+      else if (houseId === 114) hName = "Horde West (114)";
+      else if (houseId === 116) hName = "Blackwater Neutral (116)";
+      else if (houseId === 123) hName = "Alliance Alt (123)";
+      else if (houseId === 124) hName = "Horde Alt (124)";
+      
+      const headerElem = document.getElementById("header-status-text");
+      if (headerElem) {
+        headerElem.textContent = `WoW Forever: ${rName} - ${hName}`;
+      }
+    }
+
     // Blizzard API Integration
     async function loadConfig() {
-      const resp = await fetch("/api/config");
-      const cfg = await resp.json();
-      if (cfg.client_id) document.getElementById("cfg-client-id").value = cfg.client_id;
-      if (cfg.region) document.getElementById("cfg-region").value = cfg.region;
-      if (cfg.namespace) document.getElementById("cfg-namespace").value = cfg.namespace;
-      if (cfg.ruleset_id) document.getElementById("cfg-ruleset-id").value = cfg.ruleset_id;
-      if (cfg.house_id) document.getElementById("cfg-house-id").value = cfg.house_id;
+      try {
+        const resp = await fetch("/api/config");
+        const cfg = await resp.json();
+        if (cfg.client_id) document.getElementById("cfg-client-id").value = cfg.client_id;
+        if (cfg.region) document.getElementById("cfg-region").value = cfg.region;
+        if (cfg.namespace) document.getElementById("cfg-namespace").value = cfg.namespace;
+        if (cfg.ruleset_id) document.getElementById("cfg-ruleset-id").value = cfg.ruleset_id;
+        if (cfg.house_id) document.getElementById("cfg-house-id").value = cfg.house_id;
+        syncSelectsFromInputs();
+        if (cfg.ruleset_id) {
+          fetchRulesetHouses(cfg.ruleset_id);
+        }
+      } catch (e) {
+        console.warn("Could not load configuration:", e);
+      }
     }
 
     async function saveBlizzardConfig() {
@@ -985,7 +1099,7 @@
         client_secret: document.getElementById("cfg-client-secret").value.trim(),
         region: document.getElementById("cfg-region").value,
         namespace: document.getElementById("cfg-namespace").value.trim(),
-        ruleset_id: parseInt(document.getElementById("cfg-ruleset-id").value) || 1,
+        ruleset_id: parseInt(document.getElementById("cfg-ruleset-id").value) || 2,
         house_id: parseInt(document.getElementById("cfg-house-id").value) || 110
       };
 
@@ -994,6 +1108,7 @@
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload)
       });
+      updateHeaderStatus(payload.ruleset_id, payload.house_id);
       alert("Blizzard API configuration saved!");
     }
 
@@ -1012,7 +1127,7 @@
           client_secret: document.getElementById("cfg-client-secret").value.trim(),
           region: document.getElementById("cfg-region").value,
           namespace: document.getElementById("cfg-namespace").value.trim(),
-          ruleset_id: parseInt(document.getElementById("cfg-ruleset-id").value) || 1,
+          ruleset_id: parseInt(document.getElementById("cfg-ruleset-id").value) || 2,
           house_id: parseInt(document.getElementById("cfg-house-id").value) || 110
         };
 
@@ -1024,6 +1139,10 @@
 
         const res = await resp.json();
         if (res.success) {
+          const updatedCount = res.updated_count !== undefined 
+            ? res.updated_count 
+            : (Array.isArray(res.updated_items) ? res.updated_items.length : (res.updated_items || 0));
+
           statusMsg.className = "mt-4 p-4 rounded-xl text-xs bg-slate-950 border border-emerald-500/40 text-slate-200 block shadow-xl";
           
           let itemsTableHtml = (res.updated_items || []).map(u => {
@@ -1048,9 +1167,9 @@
             <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-3">
               <div>
                 <span class="font-bold text-emerald-400 text-sm flex items-center gap-1.5">
-                  <span>✓</span> Blizzard Live Sync Complete (${res.updated_count} Items Updated)
+                  <span>✓</span> Blizzard Live Sync Complete (${updatedCount} Items Updated)
                 </span>
-                <span class="text-slate-400 text-[11px] block mt-0.5">Parsed ${res.total_ah_items.toLocaleString()} active marketplace auctions & commodities.</span>
+                <span class="text-slate-400 text-[11px] block mt-0.5">Parsed ${(res.total_ah_items || 0).toLocaleString()} active marketplace auctions & commodities.</span>
               </div>
               <span class="text-[11px] bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2.5 py-1 rounded-full font-mono font-bold">100% Live</span>
             </div>
@@ -1079,7 +1198,12 @@
             </div>
           `;
 
-          document.getElementById("header-status-text").textContent = `Blizzard Live (${res.updated_count} items live)`;
+          const rId = payload.ruleset_id;
+          const hId = payload.house_id;
+          const rName = rId === 1 ? "PvP" : (rId === 2 ? "Normal" : (rId === 3 ? "Roleplay" : `Ruleset ${rId}`));
+          const hName = hId === 110 ? "Alliance East" : (hId === 111 ? "Alliance West" : (hId === 113 ? "Horde East" : (hId === 114 ? "Horde West" : (hId === 116 ? "Blackwater" : `House ${hId}`))));
+
+          document.getElementById("header-status-text").textContent = `Blizzard Live: ${rName} - ${hName} (${updatedCount} items live)`;
           loadPrices();
           runOptimization();
           loadCatalog();
@@ -1095,6 +1219,7 @@
         btn.innerHTML = `<span>🔄</span> Sync Live Auctions Now`;
       }
     }
+
 
     async function importAddonLua() {
       const content = document.getElementById("addon-lua-input").value;

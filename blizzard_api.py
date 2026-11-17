@@ -12,7 +12,7 @@ from typing import Any, Dict, List, Optional
 logger = logging.getLogger("BlizzardAPI")
 
 class BlizzardClient:
-    def __init__(self, client_id: str = "", client_secret: str = "", region: str = "us", namespace: str = "dynamic-forever-us", ruleset_id: int = 1, house_id: int = 110):
+    def __init__(self, client_id: str = "", client_secret: str = "", region: str = "us", namespace: str = "dynamic-forever-us", ruleset_id: int = 2, house_id: int = 110):
         self.client_id = client_id.strip()
         self.client_secret = client_secret.strip()
         self.region = region.lower().strip()
@@ -34,8 +34,8 @@ class BlizzardClient:
                     self.client_secret = data.get("client_secret", self.client_secret)
                     self.region = data.get("region", self.region)
                     self.namespace = data.get("namespace", self.namespace)
-                    self.ruleset_id = data.get("ruleset_id", self.ruleset_id)
-                    self.house_id = data.get("house_id", self.house_id)
+                    self.ruleset_id = int(data.get("ruleset_id", self.ruleset_id))
+                    self.house_id = int(data.get("house_id", self.house_id))
             except Exception as e:
                 logger.warning(f"Could not load config: {e}")
 
@@ -58,6 +58,70 @@ class BlizzardClient:
                 "ruleset_id": self.ruleset_id,
                 "house_id": self.house_id
             }, f, indent=2)
+
+    def get_rulesets(self) -> List[Dict[str, Any]]:
+        return [
+            {"id": 2, "name": "Normal (PvE)", "description": "Standard PvE regional ruleset"},
+            {"id": 1, "name": "PvP", "description": "Open world PvP ruleset"},
+            {"id": 3, "name": "Roleplay (RP)", "description": "Roleplaying PvE ruleset"},
+            {"id": 15, "name": "Roleplay PvP (RP-PvP)", "description": "Roleplaying PvP ruleset"}
+        ]
+
+    def get_ruleset_houses(self, ruleset_id: Optional[int] = None) -> List[Dict[str, Any]]:
+        rid = ruleset_id if ruleset_id is not None else self.ruleset_id
+        token = self.get_token()
+        base_host = f"https://{self.region}.api.blizzard.com"
+        headers = {
+            "Authorization": f"Bearer {token}",
+            "Battlenet-Namespace": self.namespace
+        }
+        url = f"{base_host}/data/wow/ruleset/{rid}/auctions/?namespace={self.namespace}&locale=en_US"
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                raw_houses = data.get("auctions", [])
+                houses = []
+                for h in raw_houses:
+                    h_id = h.get("id")
+                    h_name = h.get("name", "Auction House")
+                    friendly = h_name
+                    if h_id == 110:
+                        friendly = "Alliance (East / Layer 1)"
+                    elif h_id == 111:
+                        friendly = "Alliance (West / Layer 2)"
+                    elif h_id == 112:
+                        friendly = "Alliance (Layer 3)"
+                    elif h_id == 113:
+                        friendly = "Horde (East / Layer 1)"
+                    elif h_id == 114:
+                        friendly = "Horde (West / Layer 2)"
+                    elif h_id == 115:
+                        friendly = "Horde (Layer 3)"
+                    elif h_id == 116:
+                        friendly = "Blackwater / Neutral (Booty Bay)"
+                    elif h_id == 123:
+                        friendly = "Alliance (Layer 3 / Alternate)"
+                    elif h_id == 124:
+                        friendly = "Horde (Layer 3 / Alternate)"
+
+                    houses.append({
+                        "id": h_id,
+                        "raw_name": h_name,
+                        "name": f"{h_name} - {friendly}" if friendly != h_name else h_name,
+                        "friendly": friendly
+                    })
+                return houses
+        except Exception as e:
+            logger.warning(f"Could not fetch houses for ruleset {rid}: {e}")
+            return [
+                {"id": 110, "name": "Alliance Auction House - East / Layer 1 (110)", "friendly": "Alliance East (110)"},
+                {"id": 111, "name": "Alliance Auction House - West / Layer 2 (111)", "friendly": "Alliance West (111)"},
+                {"id": 113, "name": "Horde Auction House - East / Layer 1 (113)", "friendly": "Horde East (113)"},
+                {"id": 114, "name": "Horde Auction House - West / Layer 2 (114)", "friendly": "Horde West (114)"},
+                {"id": 116, "name": "Blackwater Neutral Auction House (116)", "friendly": "Blackwater (116)"}
+            ]
+
 
     def get_token(self, force_refresh: bool = False) -> str:
         if not self.client_id or not self.client_secret:

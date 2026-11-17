@@ -23,6 +23,12 @@ class DashboardRequestHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=WEB_DIR, **kwargs)
 
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-cache, no-store, must-revalidate")
+        self.send_header("Pragma", "no-cache")
+        self.send_header("Expires", "0")
+        super().end_headers()
+
     def do_GET(self):
         parsed = urllib.parse.urlparse(self.path)
         path = parsed.path
@@ -57,6 +63,7 @@ class DashboardRequestHandler(SimpleHTTPRequestHandler):
         self.send_header("Access-Control-Allow-Headers", "Content-Type")
         self.end_headers()
         self.wfile.write(body)
+
 
     def do_OPTIONS(self):
         self.send_response(200)
@@ -101,6 +108,23 @@ class DashboardRequestHandler(SimpleHTTPRequestHandler):
                 "count": len(catalog),
                 "items": catalog
             })
+        elif path == "/api/blizzard/rulesets":
+            self.send_json({
+                "rulesets": blizzard_client.get_rulesets()
+            })
+        elif path == "/api/blizzard/houses":
+            raw_rid = query.get("ruleset_id", [None])[0]
+            ruleset_id = None
+            if raw_rid:
+                try:
+                    ruleset_id = int(raw_rid)
+                except ValueError:
+                    ruleset_id = None
+            houses = blizzard_client.get_ruleset_houses(ruleset_id)
+            self.send_json({
+                "ruleset_id": ruleset_id or blizzard_client.ruleset_id,
+                "houses": houses
+            })
         else:
             self.send_json({"error": "Endpoint not found"}, status=404)
 
@@ -119,6 +143,7 @@ class DashboardRequestHandler(SimpleHTTPRequestHandler):
                 self.send_json({
                     "success": True,
                     "updated_count": sync_report["updated_count"],
+                    "updated_items_count": sync_report["updated_count"],
                     "updated_items": sync_report["updated_items"],
                     "vendor_items": sync_report["vendor_items"],
                     "unlisted_items": sync_report["unlisted_items"],
