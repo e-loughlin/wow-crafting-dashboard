@@ -427,14 +427,34 @@
           <div>
             <label class="text-xs text-slate-400 block mb-1">Faction & Server Cluster (Auction House)</label>
             <select id="cfg-house-select" onchange="onHouseSelectChange()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white font-medium">
+              <option value="111" selected>Alliance - US West / Layer 2 (House 111)</option>
               <option value="110">Alliance - US East / Layer 1 (House 110)</option>
-              <option value="111">Alliance - US West / Layer 2 (House 111)</option>
-              <option value="113">Horde - US East / Layer 1 (House 113)</option>
               <option value="114">Horde - US West / Layer 2 (House 114)</option>
+              <option value="113">Horde - US East / Layer 1 (House 113)</option>
               <option value="116">Blackwater / Neutral Booty Bay (House 116)</option>
               <option value="123">Alliance - Alternate / Layer 3 (House 123)</option>
               <option value="124">Horde - Alternate / Layer 3 (House 124)</option>
             </select>
+          </div>
+        </div>
+
+        <!-- Realm & Layer Matcher: Compare Live Cluster Prices -->
+        <div class="mt-4 p-4 bg-slate-950/70 border border-slate-800 rounded-xl">
+          <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 mb-3">
+            <div>
+              <span class="text-xs font-bold text-amber-300 flex items-center gap-1.5">
+                <span>🔎</span> Realm & Layer Matcher: Compare Live Cluster Prices
+              </span>
+              <p class="text-[11px] text-slate-400 mt-0.5">
+                Check what Mooncloth (or Linen) costs on your in-game Auction House, then click <strong>"Select & Sync"</strong> on the matching row below to lock your dashboard to your exact server:
+              </p>
+            </div>
+            <button onclick="loadClusterComparison()" id="btn-refresh-clusters" class="px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs rounded border border-slate-700 flex items-center gap-1 transition-colors whitespace-nowrap">
+              <span>🔄</span> Refresh Clusters
+            </button>
+          </div>
+          <div id="cluster-compare-box">
+            <!-- Dynamically populated comparison table -->
           </div>
         </div>
 
@@ -1074,6 +1094,81 @@
       }
     }
 
+    // Cluster comparison / in-game matcher logic
+    async function loadClusterComparison() {
+      const box = document.getElementById("cluster-compare-box");
+      const btn = document.getElementById("btn-refresh-clusters");
+      if (!box) return;
+      if (btn) btn.innerHTML = "<span>⏳</span> Scanning Clusters...";
+      box.innerHTML = `<div class="text-xs font-mono text-slate-400 py-2">Querying live commodities across US West & US East clusters...</div>`;
+
+      try {
+        const rid = parseInt(document.getElementById("cfg-ruleset-id").value) || 2;
+        const resp = await fetch(`/api/blizzard/compare-clusters?ruleset_id=${rid}`);
+        const data = await resp.json();
+        const clusters = data.clusters || [];
+        const curHouse = parseInt(document.getElementById("cfg-house-id").value);
+
+        let rowsHtml = clusters.map(c => {
+          const isSelected = c.house_id === curHouse;
+          const mcPrice = c.mooncloth_copper ? formatMoney(c.mooncloth_copper) : '<span class="text-slate-500">None</span>';
+          const linenPrice = c.linen_cloth_copper ? formatMoney(c.linen_cloth_copper) : '<span class="text-slate-500">-</span>';
+          const silkPrice = c.silk_cloth_copper ? formatMoney(c.silk_cloth_copper) : '<span class="text-slate-500">-</span>';
+
+          return `
+            <tr class="border-b border-slate-800/60 ${isSelected ? 'bg-amber-950/20' : 'hover:bg-slate-900/50'}">
+              <td class="py-2.5 px-3 font-semibold text-white flex items-center gap-2">
+                ${isSelected ? '<span class="text-amber-400 font-bold">●</span>' : '<span class="text-slate-600">○</span>'}
+                ${c.name}
+              </td>
+              <td class="py-2.5 px-2 font-mono font-bold">${mcPrice}</td>
+              <td class="py-2.5 px-2 text-slate-400 font-mono">${linenPrice}</td>
+              <td class="py-2.5 px-2 text-slate-400 font-mono">${silkPrice}</td>
+              <td class="py-2.5 px-2 text-right font-mono text-slate-400">${c.total_commodities.toLocaleString()} items</td>
+              <td class="py-2.5 px-3 text-right">
+                ${isSelected 
+                  ? '<span class="text-[11px] font-bold text-emerald-400 px-2.5 py-1 bg-emerald-950/60 border border-emerald-500/30 rounded">Active</span>'
+                  : `<button onclick="selectAndSyncHouse(${c.house_id})" class="text-[11px] px-3 py-1 bg-blue-600 hover:bg-blue-500 text-white font-medium rounded shadow transition-colors">Select & Sync</button>`
+                }
+              </td>
+            </tr>
+          `;
+        }).join("");
+
+        box.innerHTML = `
+          <div class="overflow-x-auto border border-slate-800 rounded-lg mt-1">
+            <table class="w-full text-xs text-left">
+              <thead class="bg-slate-900/90 text-slate-400 uppercase tracking-wider text-[10px]">
+                <tr>
+                  <th class="py-2 px-3">Cluster / Realm Layer</th>
+                  <th class="py-2 px-2">Mooncloth Min</th>
+                  <th class="py-2 px-2">Linen Cloth</th>
+                  <th class="py-2 px-2">Silk Cloth</th>
+                  <th class="py-2 px-2 text-right">Active Listings</th>
+                  <th class="py-2 px-3 text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-800/40">
+                ${rowsHtml}
+              </tbody>
+            </table>
+          </div>
+        `;
+      } catch (err) {
+        box.innerHTML = `<div class="text-xs text-rose-400 py-1">Error comparing clusters: ${err.message}</div>`;
+      } finally {
+        if (btn) btn.innerHTML = "<span>🔄</span> Refresh Clusters";
+      }
+    }
+
+    async function selectAndSyncHouse(houseId) {
+      document.getElementById("cfg-house-id").value = houseId;
+      syncSelectsFromInputs();
+      await saveBlizzardConfig();
+      await syncBlizzardAuctions();
+      loadClusterComparison();
+    }
+
     // Blizzard API Integration
     async function loadConfig() {
       try {
@@ -1088,6 +1183,7 @@
         if (cfg.ruleset_id) {
           fetchRulesetHouses(cfg.ruleset_id);
         }
+        loadClusterComparison();
       } catch (e) {
         console.warn("Could not load configuration:", e);
       }

@@ -125,6 +125,19 @@ class DashboardRequestHandler(SimpleHTTPRequestHandler):
                 "ruleset_id": ruleset_id or blizzard_client.ruleset_id,
                 "houses": houses
             })
+        elif path == "/api/blizzard/compare-clusters":
+            raw_rid = query.get("ruleset_id", [None])[0]
+            ruleset_id = None
+            if raw_rid:
+                try:
+                    ruleset_id = int(raw_rid)
+                except ValueError:
+                    ruleset_id = None
+            comparison = blizzard_client.compare_clusters(ruleset_id)
+            self.send_json({
+                "ruleset_id": ruleset_id or blizzard_client.ruleset_id,
+                "clusters": comparison
+            })
         else:
             self.send_json({"error": "Endpoint not found"}, status=404)
 
@@ -134,14 +147,18 @@ class DashboardRequestHandler(SimpleHTTPRequestHandler):
             self.send_json({"success": True, "message": "Configuration saved"})
         elif path == "/api/blizzard/sync":
             try:
-                # Save config if passed in payload
-                if payload.get("client_id") and payload.get("client_secret"):
+                if payload:
                     blizzard_client.save_config(payload)
-                raw_auctions = blizzard_client.fetch_auctions_raw()
+                ruleset_id = int(payload.get("ruleset_id") or blizzard_client.ruleset_id)
+                house_id = int(payload.get("house_id") or blizzard_client.house_id)
+                logger.info(f"Executing sync for ruleset {ruleset_id}, house {house_id}")
+                raw_auctions = blizzard_client.fetch_auctions_raw(ruleset_id=ruleset_id, house_id=house_id)
                 summary = blizzard_client.process_auctions(raw_auctions)
                 sync_report = engine.apply_blizzard_prices(summary)
                 self.send_json({
                     "success": True,
+                    "ruleset_id": ruleset_id,
+                    "house_id": house_id,
                     "updated_count": sync_report["updated_count"],
                     "updated_items_count": sync_report["updated_count"],
                     "updated_items": sync_report["updated_items"],

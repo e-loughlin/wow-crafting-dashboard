@@ -40,14 +40,24 @@ class BlizzardClient:
                 logger.warning(f"Could not load config: {e}")
 
     def save_config(self, config_data: Dict[str, Any]) -> None:
-        self.client_id = config_data.get("client_id", self.client_id)
-        self.client_secret = config_data.get("client_secret", self.client_secret)
-        self.region = config_data.get("region", self.region)
-        self.namespace = config_data.get("namespace", self.namespace)
-        if "ruleset_id" in config_data:
-            self.ruleset_id = int(config_data["ruleset_id"])
-        if "house_id" in config_data:
-            self.house_id = int(config_data["house_id"])
+        if config_data.get("client_id"):
+            self.client_id = config_data["client_id"].strip()
+        if config_data.get("client_secret"):
+            self.client_secret = config_data["client_secret"].strip()
+        if config_data.get("region"):
+            self.region = config_data["region"].strip().lower()
+        if config_data.get("namespace"):
+            self.namespace = config_data["namespace"].strip()
+        if "ruleset_id" in config_data and config_data["ruleset_id"] is not None:
+            try:
+                self.ruleset_id = int(config_data["ruleset_id"])
+            except ValueError:
+                pass
+        if "house_id" in config_data and config_data["house_id"] is not None:
+            try:
+                self.house_id = int(config_data["house_id"])
+            except ValueError:
+                pass
         
         with open(self.config_file, "w", encoding="utf-8") as f:
             json.dump({
@@ -152,8 +162,10 @@ class BlizzardClient:
             err_body = e.read().decode("utf-8", errors="ignore")
             raise RuntimeError(f"Authentication failed: HTTP {e.code} - {err_body}")
 
-    def fetch_auctions_raw(self) -> Dict[str, Any]:
+    def fetch_auctions_raw(self, ruleset_id: Optional[int] = None, house_id: Optional[int] = None) -> Dict[str, Any]:
         """Fetch both general equipment auctions and trade commodities for WoW Forever."""
+        rid = ruleset_id if ruleset_id is not None else self.ruleset_id
+        hid = house_id if house_id is not None else self.house_id
         token = self.get_token()
         base_host = f"https://{self.region}.api.blizzard.com"
         headers = {
@@ -165,7 +177,7 @@ class BlizzardClient:
         errors = []
 
         # 1. Fetch Commodities (Cloth, Dust, Essences, Shards, Trade Goods)
-        com_url = f"{base_host}/data/wow/ruleset/{self.ruleset_id}/auctions/{self.house_id}/commodities?namespace={self.namespace}&locale=en_US"
+        com_url = f"{base_host}/data/wow/ruleset/{rid}/auctions/{hid}/commodities?namespace={self.namespace}&locale=en_US"
         try:
             logger.info(f"Fetching commodities from: {com_url}")
             req = urllib.request.Request(com_url, headers=headers, method="GET")
@@ -173,15 +185,15 @@ class BlizzardClient:
                 data = json.loads(resp.read().decode("utf-8"))
                 com_aucs = data.get("auctions", [])
                 all_auctions.extend(com_aucs)
-                logger.info(f"Loaded {len(com_aucs)} commodity listings.")
+                logger.info(f"Loaded {len(com_aucs)} commodity listings from House {hid}.")
         except Exception as e:
             logger.warning(f"Could not fetch commodities: {e}")
             errors.append(f"Commodities: {e}")
 
         # 2. Fetch General Auctions (Armor, Weapons, Bags, Wands, Gear)
         gen_urls = [
-            f"{base_host}/data/wow/ruleset/{self.ruleset_id}/auctions/{self.house_id}?namespace={self.namespace}&locale=en_US",
-            f"{base_host}/data/wow/connected-realm/{self.ruleset_id}/auctions?namespace={self.namespace}&locale=en_US"
+            f"{base_host}/data/wow/ruleset/{rid}/auctions/{hid}?namespace={self.namespace}&locale=en_US",
+            f"{base_host}/data/wow/connected-realm/{rid}/auctions?namespace={self.namespace}&locale=en_US"
         ]
         for url in gen_urls:
             try:
@@ -191,7 +203,7 @@ class BlizzardClient:
                     data = json.loads(resp.read().decode("utf-8"))
                     gen_aucs = data.get("auctions", [])
                     all_auctions.extend(gen_aucs)
-                    logger.info(f"Loaded {len(gen_aucs)} general auction listings.")
+                    logger.info(f"Loaded {len(gen_aucs)} general auction listings from House {hid}.")
                     break
             except Exception as e:
                 logger.warning(f"Error fetching from {url}: {e}")
@@ -200,8 +212,71 @@ class BlizzardClient:
         if not all_auctions:
             raise RuntimeError(f"Could not fetch auctions from Blizzard API. Errors: {'; '.join(errors)}")
 
-        logger.info(f"Total combined auctions loaded: {len(all_auctions)}")
+        logger.info(f"Total combined auctions loaded for House {hid}: {len(all_auctions)}")
         return {"auctions": all_auctions}
+
+    def compare_clusters(self, ruleset_id: Optional[int] = None) -> List[Dict[str, Any]]:
+        """Quickly compares the 4 major faction & server clusters for auto-detection."""
+        rid = ruleset_id if ruleset_id is not None else self.ruleset_id
+        token = self.get_token()
+        base_host = f"https://{self.region}.api.blizzard.com"
+        headers = {
+            "Authorization": f"Bearer {token}",
+            "Battlenet-Namespace": self.namespace
+        }
+
+        target_houses = [
+            {"id": 111, "name": "Alliance - US West (House 111)", "faction": "Alliance", "layer": "West (Layer 2)"},
+            {"id": 110, "name": "Alliance - US East (House 110)", "faction": "Alliance", "layer": "East (Layer 1)"},
+            {"id": 114, "name": "Horde - US West (House 114)", "faction": "Horde", "layer": "West (Layer 2)"},
+            {"id": 113, "name": "Horde - US East (House 113)", "faction": "Horde", "layer": "East (Layer 1)"},
+        ]
+
+        benchmark_items = {
+            14342: "mooncloth",
+            2589: "linen_cloth",
+            4306: "silk_cloth",
+            10940: "strange_dust"
+        }
+
+        results = []
+        for h in target_houses:
+            hid = h["id"]
+            u = f"{base_host}/data/wow/ruleset/{rid}/auctions/{hid}/commodities?namespace={self.namespace}&locale=en_US"
+            row = {
+                "house_id": hid,
+                "name": h["name"],
+                "faction": h["faction"],
+                "layer": h["layer"],
+                "mooncloth_copper": None,
+                "linen_cloth_copper": None,
+                "silk_cloth_copper": None,
+                "strange_dust_copper": None,
+                "total_commodities": 0
+            }
+            try:
+                req = urllib.request.Request(u, headers=headers)
+                with urllib.request.urlopen(req, timeout=12) as resp:
+                    d = json.loads(resp.read().decode("utf-8"))
+                    aucs = d.get("auctions", [])
+                    row["total_commodities"] = len(aucs)
+                    item_mins: Dict[str, int] = {}
+                    for a in aucs:
+                        i_id = a.get("item", {}).get("id")
+                        if i_id in benchmark_items:
+                            key = benchmark_items[i_id]
+                            price = a.get("unit_price", 0)
+                            if key not in item_mins or price < item_mins[key]:
+                                item_mins[key] = price
+                    
+                    row["mooncloth_copper"] = item_mins.get("mooncloth")
+                    row["linen_cloth_copper"] = item_mins.get("linen_cloth")
+                    row["silk_cloth_copper"] = item_mins.get("silk_cloth")
+                    row["strange_dust_copper"] = item_mins.get("strange_dust")
+            except Exception as e:
+                logger.warning(f"Cluster compare failed for house {hid}: {e}")
+            results.append(row)
+        return results
 
     def process_auctions(self, raw_data: Dict[str, Any]) -> Dict[int, Dict[str, Any]]:
         """Processes raw Blizzard auction array into item summary dictionary."""
