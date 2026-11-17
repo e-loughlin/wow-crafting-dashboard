@@ -131,12 +131,6 @@
     "is_vendor": true,
     "category": "Vendor Reagent"
   },
-  "Green Dye": {
-    "id": 2324,
-    "price": 100,
-    "is_vendor": true,
-    "category": "Vendor Reagent"
-  },
   "Simple Wood": {
     "id": 4470,
     "price": 38,
@@ -386,13 +380,6 @@
     "category": "Bag",
     "quantity": 123
   },
-  "Green Woolen Bag": {
-    "id": 4241,
-    "price": 2100,
-    "is_vendor": false,
-    "category": "Bag",
-    "quantity": 15
-  },
   "Small Silk Pack": {
     "id": 4315,
     "price": 3380,
@@ -540,5 +527,18 @@
     "price": 11000,
     "is_vendor": false,
     "category": "Crafted Armor"
+  },
+  "Green Dye": {
+    "id": 2324,
+    "price": 100,
+    "is_vendor": true,
+    "category": "Vendor Reagent"
+  },
+  "Green Woolen Bag": {
+    "id": 4241,
+    "price": 2144,
+    "is_vendor": false,
+    "category": "Bag",
+    "quantity": 319
   }
 }

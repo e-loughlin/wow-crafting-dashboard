@@ -268,12 +268,18 @@
           </h3>
           <p class="text-[11px] text-slate-400 mb-3">Raw farmable cloth & vendor items (zero pre-made bolts required).</p>
           <div class="overflow-x-auto">
-            <table class="w-full text-xs text-left">
+            <table id="shopping-table" class="w-full text-xs text-left">
               <thead>
                 <tr class="text-slate-500 border-b border-slate-800 pb-2">
-                  <th class="pb-2">Material</th>
-                  <th class="pb-2 text-right">Qty</th>
-                  <th class="pb-2 text-right">Est. Cost</th>
+                  <th onclick="sortTableByColumn(this, 'text')" class="pb-2 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Material <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
+                  <th onclick="sortTableByColumn(this, 'number')" class="pb-2 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Qty <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
+                  <th onclick="sortTableByColumn(this, 'currency')" class="pb-2 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Est. Cost <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
                 </tr>
               </thead>
               <tbody id="shopping-list-body" class="divide-y divide-slate-800/50">
@@ -290,13 +296,21 @@
           </h3>
           <p class="text-[11px] text-slate-400 mb-3">Crafted early for skillups, stashed in bags, and reused at 0c cost.</p>
           <div class="overflow-x-auto">
-            <table class="w-full text-xs text-left">
+            <table id="accrued-table" class="w-full text-xs text-left">
               <thead>
                 <tr class="text-slate-500 border-b border-slate-800 pb-2">
-                  <th class="pb-2">Bolt Type</th>
-                  <th class="pb-2 text-center">Crafted</th>
-                  <th class="pb-2 text-center">Reused</th>
-                  <th class="pb-2 text-right">Surplus</th>
+                  <th onclick="sortTableByColumn(this, 'text')" class="pb-2 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Bolt Type <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
+                  <th onclick="sortTableByColumn(this, 'number')" class="pb-2 text-center cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Crafted <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
+                  <th onclick="sortTableByColumn(this, 'number')" class="pb-2 text-center cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Reused <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
+                  <th onclick="sortTableByColumn(this, 'number')" class="pb-2 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Surplus <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
                 </tr>
               </thead>
               <tbody id="accrued-list-body" class="divide-y divide-slate-800/50">
@@ -313,12 +327,18 @@
           </h3>
           <p class="text-[11px] text-slate-400 mb-3">Excess disenchanted dust/shards and unused bolts to sell on AH.</p>
           <div class="overflow-x-auto">
-            <table class="w-full text-xs text-left">
+            <table id="surplus-table" class="w-full text-xs text-left">
               <thead>
                 <tr class="text-slate-500 border-b border-slate-800 pb-2">
-                  <th class="pb-2">Reagent</th>
-                  <th class="pb-2 text-right">Surplus</th>
-                  <th class="pb-2 text-right">Est. AH Sale</th>
+                  <th onclick="sortTableByColumn(this, 'text')" class="pb-2 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Reagent <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
+                  <th onclick="sortTableByColumn(this, 'number')" class="pb-2 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Surplus <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
+                  <th onclick="sortTableByColumn(this, 'currency')" class="pb-2 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Est. AH Sale <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
                 </tr>
               </thead>
               <tbody id="surplus-list-body" class="divide-y divide-slate-800/50">
@@ -361,17 +381,33 @@
 
         <!-- Shuffles Table -->
         <div class="overflow-x-auto mt-4">
-          <table class="w-full text-sm text-left">
+          <table id="shuffles-table" class="w-full text-sm text-left">
             <thead class="bg-slate-950/60 text-xs text-slate-400 uppercase tracking-wider">
               <tr>
-                <th class="py-3 px-4">Recipe Item</th>
-                <th class="py-3 px-3">Req. Skill</th>
-                <th class="py-3 px-3">iLvl</th>
-                <th class="py-3 px-3 text-right">Craft Cost</th>
-                <th class="py-3 px-3 text-right">Disenchant Value (EDV)</th>
-                <th class="py-3 px-3 text-right">Profit / Craft</th>
-                <th class="py-3 px-3 text-right">ROI %</th>
-                <th class="py-3 px-4 text-center">Optimal Action</th>
+                <th data-col="name" onclick="sortShufflesBy('name', 'text')" class="py-3 px-4 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Recipe Item <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="skill_req" onclick="sortShufflesBy('skill_req', 'number')" class="py-3 px-3 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Req. Skill <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="ilvl" onclick="sortShufflesBy('ilvl', 'number')" class="py-3 px-3 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  iLvl <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="craft_cost" onclick="sortShufflesBy('craft_cost', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Craft Cost <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="edv" onclick="sortShufflesBy('edv', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Disenchant Value (EDV) <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="net_profit" onclick="sortShufflesBy('net_profit', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Profit / Craft <span class="sort-icon text-amber-400 font-bold ml-0.5 text-[10px]">▼</span>
+                </th>
+                <th data-col="roi_pct" onclick="sortShufflesBy('roi_pct', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  ROI % <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="best_action" onclick="sortShufflesBy('best_action', 'text')" class="py-3 px-4 text-center cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Optimal Action <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
               </tr>
             </thead>
             <tbody id="shuffles-table-body" class="divide-y divide-slate-800">
@@ -532,14 +568,24 @@
         </div>
 
         <div class="overflow-x-auto mt-4 max-h-[500px] overflow-y-auto">
-          <table class="w-full text-xs text-left">
+          <table id="prices-table" class="w-full text-xs text-left">
             <thead class="bg-slate-950/60 text-slate-400 uppercase tracking-wider sticky top-0">
               <tr>
-                <th class="py-2.5 px-4">Item Name</th>
-                <th class="py-2.5 px-3">Category</th>
-                <th class="py-2.5 px-3">Source</th>
-                <th class="py-2.5 px-3 text-right">Price (Copper)</th>
-                <th class="py-2.5 px-4 text-right">Formatted (G / S / C)</th>
+                <th data-col="name" onclick="sortPricesBy('name', 'text')" class="py-2.5 px-4 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Item Name <span class="sort-icon text-amber-400 font-bold ml-0.5 text-[10px]">▲</span>
+                </th>
+                <th data-col="category" onclick="sortPricesBy('category', 'text')" class="py-2.5 px-3 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Category <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="source" onclick="sortPricesBy('source', 'text')" class="py-2.5 px-3 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Source <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="price" onclick="sortPricesBy('price', 'number')" class="py-2.5 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Price (Copper) <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="price" onclick="sortPricesBy('price', 'number')" class="py-2.5 px-4 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Formatted (G / S / C) <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
                 <th class="py-2.5 px-3 text-center">Action</th>
               </tr>
             </thead>
@@ -634,7 +680,7 @@
           </div>
           <div>
             <label class="text-xs text-slate-400 block mb-1">Sort By</label>
-            <select id="cat-sort-by" onchange="filterCatalogTable()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white">
+            <select id="cat-sort-by" onchange="onCatDropdownChange()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white">
               <option value="profit_ah">Net AH Profit (High → Low)</option>
               <option value="roi">ROI % (High → Low)</option>
               <option value="savings">Craft vs. Buy Savings</option>
@@ -647,18 +693,36 @@
 
         <!-- Catalog Table -->
         <div class="overflow-x-auto mt-6">
-          <table class="w-full text-xs text-left">
+          <table id="catalog-table" class="w-full text-xs text-left">
             <thead class="bg-slate-950/80 text-slate-400 uppercase tracking-wider sticky top-0 border-b border-slate-800">
               <tr>
-                <th class="py-3 px-3">Item / Blueprint</th>
-                <th class="py-3 px-2">Prof</th>
-                <th class="py-3 px-2">Skill</th>
-                <th class="py-3 px-3 text-right">Cost to Make</th>
-                <th class="py-3 px-3 text-right">AH Buyout</th>
-                <th class="py-3 px-3 text-right">DE Value (EDV)</th>
-                <th class="py-3 px-3 text-right">Profit to Make & Sell</th>
-                <th class="py-3 px-3 text-right">Craft Savings</th>
-                <th class="py-3 px-3 text-center">Recommendation</th>
+                <th data-col="name" onclick="sortCatalogBy('name', 'text')" class="py-3 px-3 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Item / Blueprint <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="profession" onclick="sortCatalogBy('profession', 'text')" class="py-3 px-2 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Prof <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="skill_req" onclick="sortCatalogBy('skill_req', 'number')" class="py-3 px-2 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Skill <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="craft_cost" onclick="sortCatalogBy('craft_cost', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Cost to Make <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="ah_buyout" onclick="sortCatalogBy('ah_buyout', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  AH Buyout <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="edv" onclick="sortCatalogBy('edv', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  DE Value (EDV) <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="net_ah_profit" onclick="sortCatalogBy('net_ah_profit', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Profit to Make &amp; Sell <span class="sort-icon text-amber-400 font-bold ml-0.5 text-[10px]">▼</span>
+                </th>
+                <th data-col="craft_vs_buy_savings" onclick="sortCatalogBy('craft_vs_buy_savings', 'number')" class="py-3 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Craft Savings <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th data-col="recommendation" onclick="sortCatalogBy('recommendation', 'text')" class="py-3 px-3 text-center cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Recommendation <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
                 <th class="py-3 px-2 text-center">Recipe</th>
               </tr>
             </thead>
@@ -1108,26 +1172,154 @@
       }
     }
 
+    // Generic DOM-based column sorting for static / summary tables
+    function sortTableByColumn(th, type = 'text') {
+      const table = th.closest("table");
+      if (!table) return;
+      const tbody = table.querySelector("tbody");
+      if (!tbody) return;
+
+      const headerRow = th.parentElement;
+      const colIndex = Array.from(headerRow.children).indexOf(th);
+      if (colIndex === -1) return;
+
+      const currentDir = th.getAttribute("data-sort-dir") || "none";
+      const newDir = currentDir === "asc" ? "desc" : "asc";
+
+      // Reset sibling headers
+      headerRow.querySelectorAll("th").forEach(h => {
+        h.removeAttribute("data-sort-dir");
+        const icon = h.querySelector(".sort-icon");
+        if (icon) {
+          icon.textContent = "↕";
+          icon.className = "sort-icon text-slate-600 font-normal ml-0.5 text-[10px]";
+        }
+      });
+
+      th.setAttribute("data-sort-dir", newDir);
+      const activeIcon = th.querySelector(".sort-icon");
+      if (activeIcon) {
+        activeIcon.textContent = newDir === "asc" ? "▲" : "▼";
+        activeIcon.className = "sort-icon text-amber-400 font-bold ml-0.5 text-[10px]";
+      }
+
+      const rows = Array.from(tbody.querySelectorAll("tr"));
+      if (rows.length <= 1 && rows[0]?.querySelector("[colspan]")) return;
+
+      function parseMoneyValue(str) {
+        if (!str) return 0;
+        let val = 0;
+        const gMatch = str.match(/([+-]?\d+(?:\.\d+)?)\s*g/i);
+        const sMatch = str.match(/([+-]?\d+(?:\.\d+)?)\s*s/i);
+        const cMatch = str.match(/([+-]?\d+(?:\.\d+)?)\s*c/i);
+        if (gMatch || sMatch || cMatch) {
+          if (gMatch) val += parseFloat(gMatch[1]) * 10000;
+          if (sMatch) val += parseFloat(sMatch[1]) * 100;
+          if (cMatch) val += parseFloat(cMatch[1]);
+          if (str.includes("-") && val > 0) val = -val;
+          return val;
+        }
+        const clean = str.replace(/[^0-9.-]/g, "");
+        return parseFloat(clean) || 0;
+      }
+
+      rows.sort((rowA, rowB) => {
+        const cellA = rowA.children[colIndex];
+        const cellB = rowB.children[colIndex];
+        if (!cellA || !cellB) return 0;
+        const textA = cellA.textContent.trim();
+        const textB = cellB.textContent.trim();
+
+        if (type === "currency") {
+          const valA = parseMoneyValue(textA);
+          const valB = parseMoneyValue(textB);
+          return newDir === "asc" ? valA - valB : valB - valA;
+        } else if (type === "number") {
+          const valA = parseFloat(textA.replace(/[^0-9.-]/g, "")) || 0;
+          const valB = parseFloat(textB.replace(/[^0-9.-]/g, "")) || 0;
+          return newDir === "asc" ? valA - valB : valB - valA;
+        } else {
+          return newDir === "asc" ? textA.localeCompare(textB) : textB.localeCompare(textA);
+        }
+      });
+
+      rows.forEach(r => tbody.appendChild(r));
+    }
+
     // Load Disenchant Shuffles
+    let shufflesSortCol = "net_profit";
+    let shufflesSortDir = "desc";
+
     async function loadShuffles() {
       const maxSkill = document.getElementById("shuffle-skill-filter").value;
       const resp = await fetch(`/api/shuffles?max_skill=${maxSkill}`);
       const data = await resp.json();
       allShuffles = data.shuffles;
 
-      const tbody = document.getElementById("shuffles-table-body");
-      tbody.innerHTML = "";
-
       const batchSelect = document.getElementById("batch-item-select");
+      const currentSelected = batchSelect.value;
       batchSelect.innerHTML = "";
 
       allShuffles.forEach(s => {
-        // Add to batch select
         const opt = document.createElement("option");
         opt.value = s.name;
         opt.textContent = `${s.name} (Profit: ${(s.net_profit / 100).toFixed(1)}s)`;
         batchSelect.appendChild(opt);
+      });
+      if (currentSelected && allShuffles.some(s => s.name === currentSelected)) {
+        batchSelect.value = currentSelected;
+      }
 
+      renderShufflesTable();
+    }
+
+    function sortShufflesBy(colKey, type) {
+      if (shufflesSortCol === colKey) {
+        shufflesSortDir = shufflesSortDir === "asc" ? "desc" : "asc";
+      } else {
+        shufflesSortCol = colKey;
+        shufflesSortDir = (type === "text") ? "asc" : "desc";
+      }
+      updateShufflesHeaderIcons();
+      renderShufflesTable();
+    }
+
+    function updateShufflesHeaderIcons() {
+      document.querySelectorAll("#shuffles-table th[data-col]").forEach(th => {
+        const col = th.getAttribute("data-col");
+        const icon = th.querySelector(".sort-icon");
+        if (!icon) return;
+        if (col === shufflesSortCol) {
+          icon.textContent = shufflesSortDir === "asc" ? "▲" : "▼";
+          icon.className = "sort-icon text-amber-400 font-bold ml-0.5 text-[10px]";
+        } else {
+          icon.textContent = "↕";
+          icon.className = "sort-icon text-slate-600 font-normal ml-0.5 text-[10px]";
+        }
+      });
+    }
+
+    function renderShufflesTable() {
+      if (!allShuffles) return;
+
+      const sorted = [...allShuffles].sort((a, b) => {
+        let valA = a[shufflesSortCol];
+        let valB = b[shufflesSortCol];
+        if (typeof valA === "string") {
+          valA = valA.toLowerCase();
+          valB = (valB || "").toLowerCase();
+          return shufflesSortDir === "asc" ? valA.localeCompare(valB) : valB.localeCompare(valA);
+        } else {
+          valA = Number(valA) || 0;
+          valB = Number(valB) || 0;
+          return shufflesSortDir === "asc" ? valA - valB : valB - valA;
+        }
+      });
+
+      const tbody = document.getElementById("shuffles-table-body");
+      tbody.innerHTML = "";
+
+      sorted.forEach(s => {
         const isProfitable = s.net_profit > 0;
         const tr = document.createElement("tr");
         tr.className = "hover:bg-slate-800/40 transition-colors";
@@ -1186,6 +1378,9 @@
     }
 
     // Load Prices
+    let pricesSortCol = "name";
+    let pricesSortDir = "asc";
+
     async function loadPrices() {
       const resp = await fetch("/api/prices");
       const data = await resp.json();
@@ -1193,24 +1388,81 @@
       renderPricesTable(marketPrices);
     }
 
+    function sortPricesBy(colKey, type) {
+      if (pricesSortCol === colKey) {
+        pricesSortDir = pricesSortDir === "asc" ? "desc" : "asc";
+      } else {
+        pricesSortCol = colKey;
+        pricesSortDir = (type === "text") ? "asc" : "desc";
+      }
+      updatePricesHeaderIcons();
+      renderPricesTable(marketPrices);
+    }
+
+    function updatePricesHeaderIcons() {
+      document.querySelectorAll("#prices-table th[data-col]").forEach(th => {
+        const col = th.getAttribute("data-col");
+        const icon = th.querySelector(".sort-icon");
+        if (!icon) return;
+        if (col === pricesSortCol) {
+          icon.textContent = pricesSortDir === "asc" ? "▲" : "▼";
+          icon.className = "sort-icon text-amber-400 font-bold ml-0.5 text-[10px]";
+        } else {
+          icon.textContent = "↕";
+          icon.className = "sort-icon text-slate-600 font-normal ml-0.5 text-[10px]";
+        }
+      });
+    }
+
     function renderPricesTable(items) {
       const tbody = document.getElementById("prices-table-body");
       tbody.innerHTML = "";
+      if (!items) return;
 
-      for (const [name, info] of Object.entries(items)) {
+      let list = Object.entries(items).map(([name, info]) => ({
+        name,
+        category: info.category || 'General',
+        source: info.is_vendor ? 'Vendor Fixed' : 'Market/AH',
+        is_vendor: !!info.is_vendor,
+        price: info.price || 0,
+        id: info.id
+      }));
+
+      list.sort((a, b) => {
+        let valA = a[pricesSortCol];
+        let valB = b[pricesSortCol];
+        if (typeof valA === "string") {
+          valA = valA.toLowerCase();
+          valB = (valB || "").toLowerCase();
+          return pricesSortDir === "asc" ? valA.localeCompare(valB) : valB.localeCompare(valA);
+        } else {
+          valA = Number(valA) || 0;
+          valB = Number(valB) || 0;
+          return pricesSortDir === "asc" ? valA - valB : valB - valA;
+        }
+      });
+
+      const query = (document.getElementById("price-search-input").value || "").toLowerCase().trim();
+
+      for (const item of list) {
+        const name = item.name;
+        const info = items[name] || {};
         const tr = document.createElement("tr");
         tr.dataset.name = name.toLowerCase();
         tr.className = "hover:bg-slate-800/40 transition-colors";
+        if (query && !tr.dataset.name.includes(query)) {
+          tr.style.display = "none";
+        }
         tr.innerHTML = `
           <td class="py-2.5 px-4 font-semibold text-slate-200">${name}</td>
-          <td class="py-2.5 px-3 text-slate-400">${info.category || 'General'}</td>
-          <td class="py-2.5 px-3">${info.is_vendor ? '<span class="text-amber-400 text-[11px] font-medium">Vendor Fixed</span>' : '<span class="text-cyan-400 text-[11px]">Market/AH</span>'}</td>
+          <td class="py-2.5 px-3 text-slate-400">${item.category}</td>
+          <td class="py-2.5 px-3">${item.is_vendor ? '<span class="text-amber-400 text-[11px] font-medium">Vendor Fixed</span>' : '<span class="text-cyan-400 text-[11px]">Market/AH</span>'}</td>
           <td class="py-2.5 px-3 text-right">
-            <input type="number" value="${info.price}" onchange="updatePrice('${name}', this.value)" class="w-24 bg-slate-950 border border-slate-700 rounded px-2 py-0.5 text-right font-mono text-xs text-white">
+            <input type="number" value="${item.price}" onchange="updatePrice('${name}', this.value)" class="w-24 bg-slate-950 border border-slate-700 rounded px-2 py-0.5 text-right font-mono text-xs text-white">
           </td>
-          <td class="py-2.5 px-4 text-right font-mono">${formatMoney(info.price)}</td>
+          <td class="py-2.5 px-4 text-right font-mono">${formatMoney(item.price)}</td>
           <td class="py-2.5 px-3 text-center">
-            <button onclick="updatePricePrompt('${name}', ${info.price})" class="text-amber-400 hover:text-amber-300 text-xs">Edit</button>
+            <button onclick="updatePricePrompt('${name}', ${item.price})" class="text-amber-400 hover:text-amber-300 text-xs">Edit</button>
           </td>
         `;
         tbody.appendChild(tr);
@@ -1385,11 +1637,21 @@
             <table class="w-full text-xs text-left">
               <thead class="bg-slate-900/90 text-slate-400 uppercase tracking-wider text-[10px]">
                 <tr>
-                  <th class="py-2 px-3">Cluster / Realm Layer</th>
-                  <th class="py-2 px-2">Mooncloth Min</th>
-                  <th class="py-2 px-2">Linen Cloth</th>
-                  <th class="py-2 px-2">Silk Cloth</th>
-                  <th class="py-2 px-2 text-right">Active Listings</th>
+                  <th onclick="sortTableByColumn(this, 'text')" class="py-2 px-3 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Cluster / Realm Layer <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
+                  <th onclick="sortTableByColumn(this, 'currency')" class="py-2 px-2 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Mooncloth Min <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
+                  <th onclick="sortTableByColumn(this, 'currency')" class="py-2 px-2 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Linen Cloth <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
+                  <th onclick="sortTableByColumn(this, 'currency')" class="py-2 px-2 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Silk Cloth <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
+                  <th onclick="sortTableByColumn(this, 'number')" class="py-2 px-2 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                    Active Listings <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                  </th>
                   <th class="py-2 px-3 text-right">Action</th>
                 </tr>
               </thead>
@@ -1519,12 +1781,24 @@
               <table class="w-full text-left text-xs">
                 <thead class="bg-slate-900 text-slate-400 sticky top-0 uppercase tracking-wider text-[10px]">
                   <tr>
-                    <th class="py-2 px-3">Item Name</th>
-                    <th class="py-2 px-2">Category</th>
-                    <th class="py-2 px-2 text-right">Live AH Quantity</th>
-                    <th class="py-2 px-3 text-right">Previous Price</th>
-                    <th class="py-2 px-3 text-right">New Market Price</th>
-                    <th class="py-2 px-3 text-right">Difference</th>
+                    <th onclick="sortTableByColumn(this, 'text')" class="py-2 px-3 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                      Item Name <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                    </th>
+                    <th onclick="sortTableByColumn(this, 'text')" class="py-2 px-2 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                      Category <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                    </th>
+                    <th onclick="sortTableByColumn(this, 'number')" class="py-2 px-2 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                      Live AH Quantity <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                    </th>
+                    <th onclick="sortTableByColumn(this, 'currency')" class="py-2 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                      Previous Price <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                    </th>
+                    <th onclick="sortTableByColumn(this, 'currency')" class="py-2 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                      New Market Price <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                    </th>
+                    <th onclick="sortTableByColumn(this, 'currency')" class="py-2 px-3 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                      Difference <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                    </th>
                   </tr>
                 </thead>
                 <tbody class="divide-y divide-slate-800/40">
@@ -1585,6 +1859,79 @@
     // ==========================================
     // CRAFT VS. BUY CATALOG & ECONOMICS EXPLORER
     // ==========================================
+    let catalogSortCol = "net_ah_profit";
+    let catalogSortDir = "desc";
+
+    function sortCatalogBy(colKey, type) {
+      if (catalogSortCol === colKey) {
+        catalogSortDir = catalogSortDir === "asc" ? "desc" : "asc";
+      } else {
+        catalogSortCol = colKey;
+        catalogSortDir = (type === "text") ? "asc" : "desc";
+      }
+      updateCatalogHeaderIcons();
+      syncCatDropdownFromSort();
+      filterCatalogTable();
+    }
+
+    function updateCatalogHeaderIcons() {
+      document.querySelectorAll("#catalog-table th[data-col]").forEach(th => {
+        const col = th.getAttribute("data-col");
+        const icon = th.querySelector(".sort-icon");
+        if (!icon) return;
+        if (col === catalogSortCol) {
+          icon.textContent = catalogSortDir === "asc" ? "▲" : "▼";
+          icon.className = "sort-icon text-amber-400 font-bold ml-0.5 text-[10px]";
+        } else {
+          icon.textContent = "↕";
+          icon.className = "sort-icon text-slate-600 font-normal ml-0.5 text-[10px]";
+        }
+      });
+    }
+
+    function onCatDropdownChange() {
+      const sortBy = document.getElementById("cat-sort-by").value;
+      if (sortBy === "profit_ah") {
+        catalogSortCol = "net_ah_profit";
+        catalogSortDir = "desc";
+      } else if (sortBy === "roi") {
+        catalogSortCol = "roi_pct";
+        catalogSortDir = "desc";
+      } else if (sortBy === "savings") {
+        catalogSortCol = "craft_vs_buy_savings";
+        catalogSortDir = "desc";
+      } else if (sortBy === "de_value") {
+        catalogSortCol = "edv";
+        catalogSortDir = "desc";
+      } else if (sortBy === "craft_cost_asc") {
+        catalogSortCol = "craft_cost";
+        catalogSortDir = "asc";
+      } else if (sortBy === "skill") {
+        catalogSortCol = "skill_req";
+        catalogSortDir = "asc";
+      }
+      updateCatalogHeaderIcons();
+      filterCatalogTable();
+    }
+
+    function syncCatDropdownFromSort() {
+      const dropdown = document.getElementById("cat-sort-by");
+      if (!dropdown) return;
+      if (catalogSortCol === "net_ah_profit" && catalogSortDir === "desc") {
+        dropdown.value = "profit_ah";
+      } else if (catalogSortCol === "roi_pct" && catalogSortDir === "desc") {
+        dropdown.value = "roi";
+      } else if (catalogSortCol === "craft_vs_buy_savings" && catalogSortDir === "desc") {
+        dropdown.value = "savings";
+      } else if (catalogSortCol === "edv" && catalogSortDir === "desc") {
+        dropdown.value = "de_value";
+      } else if (catalogSortCol === "craft_cost" && catalogSortDir === "asc") {
+        dropdown.value = "craft_cost_asc";
+      } else if (catalogSortCol === "skill_req" && catalogSortDir === "asc") {
+        dropdown.value = "skill";
+      }
+    }
+
     async function loadCatalog() {
       try {
         const resp = await fetch("/api/catalog");
@@ -1622,7 +1969,6 @@
       const prof = document.getElementById("cat-filter-profession").value;
       const cat = document.getElementById("cat-filter-category").value;
       const onlyProfitable = document.getElementById("cat-filter-profitable").checked;
-      const sortBy = document.getElementById("cat-sort-by").value;
 
       let filtered = allCatalog.filter(item => {
         if (search && !item.name.toLowerCase().includes(search)) return false;
@@ -1636,15 +1982,19 @@
         return true;
       });
 
-      // Sorting
+      // Type-aware sorting
       filtered.sort((a, b) => {
-        if (sortBy === "profit_ah") return b.net_ah_profit - a.net_ah_profit;
-        if (sortBy === "roi") return b.roi_pct - a.roi_pct;
-        if (sortBy === "savings") return b.craft_vs_buy_savings - a.craft_vs_buy_savings;
-        if (sortBy === "de_value") return b.edv - a.edv;
-        if (sortBy === "craft_cost_asc") return a.craft_cost - b.craft_cost;
-        if (sortBy === "skill") return a.skill_req - b.skill_req;
-        return 0;
+        let valA = a[catalogSortCol];
+        let valB = b[catalogSortCol];
+        if (typeof valA === "string") {
+          valA = (valA || "").toLowerCase();
+          valB = (valB || "").toLowerCase();
+          return catalogSortDir === "asc" ? valA.localeCompare(valB) : valB.localeCompare(valA);
+        } else {
+          valA = Number(valA) || 0;
+          valB = Number(valB) || 0;
+          return catalogSortDir === "asc" ? valA - valB : valB - valA;
+        }
       });
 
       renderCatalogTable(filtered);
