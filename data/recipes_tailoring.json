@@ -10,7 +10,10 @@
     "grey": 50,
     "quality": "common",
     "reagents": [
-      { "item": "Linen Cloth", "count": 2 }
+      {
+        "item": "Linen Cloth",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 0,
@@ -28,8 +31,14 @@
     "grey": 45,
     "quality": "common",
     "reagents": [
-      { "item": "Bolt of Linen Cloth", "count": 1 },
-      { "item": "Coarse Thread", "count": 1 }
+      {
+        "item": "Bolt of Linen Cloth",
+        "count": 1
+      },
+      {
+        "item": "Coarse Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 3,
@@ -47,8 +56,14 @@
     "grey": 50,
     "quality": "common",
     "reagents": [
-      { "item": "Bolt of Linen Cloth", "count": 1 },
-      { "item": "Coarse Thread", "count": 1 }
+      {
+        "item": "Bolt of Linen Cloth",
+        "count": 1
+      },
+      {
+        "item": "Coarse Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 6,
@@ -66,8 +81,14 @@
     "grey": 65,
     "quality": "common",
     "reagents": [
-      { "item": "Bolt of Linen Cloth", "count": 2 },
-      { "item": "Coarse Thread", "count": 1 }
+      {
+        "item": "Bolt of Linen Cloth",
+        "count": 2
+      },
+      {
+        "item": "Coarse Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 10,
@@ -85,9 +106,18 @@
     "grey": 70,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Linen Cloth", "count": 2 },
-      { "item": "Coarse Thread", "count": 1 },
-      { "item": "Light Leather", "count": 1 }
+      {
+        "item": "Bolt of Linen Cloth",
+        "count": 2
+      },
+      {
+        "item": "Coarse Thread",
+        "count": 1
+      },
+      {
+        "item": "Light Leather",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 14,
@@ -105,32 +135,19 @@
     "grey": 70,
     "quality": "common",
     "reagents": [
-      { "item": "Bolt of Linen Cloth", "count": 3 },
-      { "item": "Coarse Thread", "count": 1 }
+      {
+        "item": "Bolt of Linen Cloth",
+        "count": 3
+      },
+      {
+        "item": "Coarse Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 10,
     "slot": "Bag",
     "vendor_price": 50
-  },
-  {
-    "id": 90001,
-    "name": "Camp Spirit Banner",
-    "profession": "Tailoring",
-    "skill_req": 45,
-    "orange": 45,
-    "yellow": 55,
-    "green": 65,
-    "grey": 75,
-    "quality": "uncommon",
-    "reagents": [
-      { "item": "Bolt of Linen Cloth", "count": 2 },
-      { "item": "Coarse Thread", "count": 1 }
-    ],
-    "yield_count": 1,
-    "ilvl": 14,
-    "slot": "Campsite Utility",
-    "vendor_price": 75
   },
   {
     "id": 2972,
@@ -143,9 +160,18 @@
     "grey": 80,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Linen Cloth", "count": 3 },
-      { "item": "Red Dye", "count": 1 },
-      { "item": "Coarse Thread", "count": 1 }
+      {
+        "item": "Bolt of Linen Cloth",
+        "count": 3
+      },
+      {
+        "item": "Red Dye",
+        "count": 1
+      },
+      {
+        "item": "Coarse Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 15,
@@ -163,33 +189,19 @@
     "grey": 80,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Linen Cloth", "count": 2 },
-      { "item": "Coarse Thread", "count": 3 }
+      {
+        "item": "Bolt of Linen Cloth",
+        "count": 2
+      },
+      {
+        "item": "Coarse Thread",
+        "count": 3
+      }
     ],
     "yield_count": 1,
     "ilvl": 15,
     "slot": "Back",
     "vendor_price": 80
-  },
-  {
-    "id": 90002,
-    "name": "Tailored Campsite Bedroll",
-    "profession": "Tailoring",
-    "skill_req": 65,
-    "orange": 65,
-    "yellow": 75,
-    "green": 80,
-    "grey": 85,
-    "quality": "uncommon",
-    "reagents": [
-      { "item": "Bolt of Linen Cloth", "count": 3 },
-      { "item": "Light Leather", "count": 1 },
-      { "item": "Coarse Thread", "count": 1 }
-    ],
-    "yield_count": 1,
-    "ilvl": 16,
-    "slot": "Campsite Utility",
-    "vendor_price": 120
   },
   {
     "id": 2975,
@@ -202,7 +214,10 @@
     "grey": 105,
     "quality": "common",
     "reagents": [
-      { "item": "Wool Cloth", "count": 3 }
+      {
+        "item": "Wool Cloth",
+        "count": 3
+      }
     ],
     "yield_count": 1,
     "ilvl": 0,
@@ -220,8 +235,14 @@
     "grey": 115,
     "quality": "common",
     "reagents": [
-      { "item": "Bolt of Woolen Cloth", "count": 3 },
-      { "item": "Fine Thread", "count": 1 }
+      {
+        "item": "Bolt of Woolen Cloth",
+        "count": 3
+      },
+      {
+        "item": "Fine Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 15,
@@ -239,33 +260,19 @@
     "grey": 120,
     "quality": "common",
     "reagents": [
-      { "item": "Bolt of Woolen Cloth", "count": 3 },
-      { "item": "Fine Thread", "count": 1 }
+      {
+        "item": "Bolt of Woolen Cloth",
+        "count": 3
+      },
+      {
+        "item": "Fine Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 17,
     "slot": "Feet",
     "vendor_price": 95
-  },
-  {
-    "id": 90003,
-    "name": "Faction Campsite Pennant",
-    "profession": "Tailoring",
-    "skill_req": 90,
-    "orange": 90,
-    "yellow": 105,
-    "green": 115,
-    "grey": 125,
-    "quality": "uncommon",
-    "reagents": [
-      { "item": "Bolt of Woolen Cloth", "count": 2 },
-      { "item": "Fine Thread", "count": 1 },
-      { "item": "Red Dye", "count": 1 }
-    ],
-    "yield_count": 1,
-    "ilvl": 20,
-    "slot": "Campsite Utility",
-    "vendor_price": 160
   },
   {
     "id": 2978,
@@ -278,8 +285,14 @@
     "grey": 130,
     "quality": "common",
     "reagents": [
-      { "item": "Bolt of Woolen Cloth", "count": 1 },
-      { "item": "Fine Thread", "count": 1 }
+      {
+        "item": "Bolt of Woolen Cloth",
+        "count": 1
+      },
+      {
+        "item": "Fine Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 19,
@@ -297,9 +310,18 @@
     "grey": 135,
     "quality": "common",
     "reagents": [
-      { "item": "Bolt of Woolen Cloth", "count": 4 },
-      { "item": "Gray Dye", "count": 1 },
-      { "item": "Fine Thread", "count": 1 }
+      {
+        "item": "Bolt of Woolen Cloth",
+        "count": 4
+      },
+      {
+        "item": "Gray Dye",
+        "count": 1
+      },
+      {
+        "item": "Fine Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 21,
@@ -317,8 +339,14 @@
     "grey": 145,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Woolen Cloth", "count": 3 },
-      { "item": "Fine Thread", "count": 2 }
+      {
+        "item": "Bolt of Woolen Cloth",
+        "count": 3
+      },
+      {
+        "item": "Fine Thread",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 22,
@@ -336,7 +364,10 @@
     "grey": 145,
     "quality": "common",
     "reagents": [
-      { "item": "Silk Cloth", "count": 4 }
+      {
+        "item": "Silk Cloth",
+        "count": 4
+      }
     ],
     "yield_count": 1,
     "ilvl": 0,
@@ -354,8 +385,14 @@
     "grey": 165,
     "quality": "common",
     "reagents": [
-      { "item": "Bolt of Silk Cloth", "count": 4 },
-      { "item": "Heavy Silken Thread", "count": 1 }
+      {
+        "item": "Bolt of Silk Cloth",
+        "count": 4
+      },
+      {
+        "item": "Heavy Silken Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 25,
@@ -373,9 +410,18 @@
     "grey": 175,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Silk Cloth", "count": 2 },
-      { "item": "Blue Dye", "count": 2 },
-      { "item": "Fine Thread", "count": 1 }
+      {
+        "item": "Bolt of Silk Cloth",
+        "count": 2
+      },
+      {
+        "item": "Blue Dye",
+        "count": 2
+      },
+      {
+        "item": "Fine Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 29,
@@ -393,8 +439,14 @@
     "grey": 190,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Silk Cloth", "count": 3 },
-      { "item": "Fine Thread", "count": 2 }
+      {
+        "item": "Bolt of Silk Cloth",
+        "count": 3
+      },
+      {
+        "item": "Fine Thread",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 34,
@@ -412,34 +464,23 @@
     "grey": 195,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Silk Cloth", "count": 3 },
-      { "item": "Blue Dye", "count": 2 },
-      { "item": "Fine Thread", "count": 1 }
+      {
+        "item": "Bolt of Silk Cloth",
+        "count": 3
+      },
+      {
+        "item": "Blue Dye",
+        "count": 2
+      },
+      {
+        "item": "Fine Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 35,
     "slot": "Back",
     "vendor_price": 450
-  },
-  {
-    "id": 90004,
-    "name": "Silk Camping Canopy",
-    "profession": "Tailoring",
-    "skill_req": 165,
-    "orange": 165,
-    "yellow": 175,
-    "green": 185,
-    "grey": 195,
-    "quality": "uncommon",
-    "reagents": [
-      { "item": "Bolt of Silk Cloth", "count": 3 },
-      { "item": "Silken Thread", "count": 2 },
-      { "item": "Blue Dye", "count": 1 }
-    ],
-    "yield_count": 1,
-    "ilvl": 36,
-    "slot": "Campsite Utility",
-    "vendor_price": 600
   },
   {
     "id": 10214,
@@ -452,7 +493,10 @@
     "grey": 185,
     "quality": "common",
     "reagents": [
-      { "item": "Mageweave Cloth", "count": 4 }
+      {
+        "item": "Mageweave Cloth",
+        "count": 4
+      }
     ],
     "yield_count": 1,
     "ilvl": 0,
@@ -470,9 +514,18 @@
     "grey": 205,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Silk Cloth", "count": 4 },
-      { "item": "Red Dye", "count": 2 },
-      { "item": "Fine Thread", "count": 2 }
+      {
+        "item": "Bolt of Silk Cloth",
+        "count": 4
+      },
+      {
+        "item": "Red Dye",
+        "count": 2
+      },
+      {
+        "item": "Fine Thread",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 38,
@@ -490,9 +543,18 @@
     "grey": 215,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Silk Cloth", "count": 4 },
-      { "item": "Red Dye", "count": 2 },
-      { "item": "Silken Thread", "count": 2 }
+      {
+        "item": "Bolt of Silk Cloth",
+        "count": 4
+      },
+      {
+        "item": "Red Dye",
+        "count": 2
+      },
+      {
+        "item": "Silken Thread",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 41,
@@ -510,9 +572,18 @@
     "grey": 225,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Silk Cloth", "count": 5 },
-      { "item": "Red Dye", "count": 2 },
-      { "item": "Silken Thread", "count": 2 }
+      {
+        "item": "Bolt of Silk Cloth",
+        "count": 5
+      },
+      {
+        "item": "Red Dye",
+        "count": 2
+      },
+      {
+        "item": "Silken Thread",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 43,
@@ -530,9 +601,18 @@
     "grey": 235,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Mageweave", "count": 4 },
-      { "item": "Red Dye", "count": 2 },
-      { "item": "Silken Thread", "count": 2 }
+      {
+        "item": "Bolt of Mageweave",
+        "count": 4
+      },
+      {
+        "item": "Red Dye",
+        "count": 2
+      },
+      {
+        "item": "Silken Thread",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 44,
@@ -550,8 +630,14 @@
     "grey": 245,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Mageweave", "count": 3 },
-      { "item": "Heavy Silken Thread", "count": 2 }
+      {
+        "item": "Bolt of Mageweave",
+        "count": 3
+      },
+      {
+        "item": "Heavy Silken Thread",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 46,
@@ -569,8 +655,14 @@
     "grey": 235,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Mageweave", "count": 4 },
-      { "item": "Heavy Silken Thread", "count": 2 }
+      {
+        "item": "Bolt of Mageweave",
+        "count": 4
+      },
+      {
+        "item": "Heavy Silken Thread",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 46,
@@ -588,9 +680,18 @@
     "grey": 245,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Mageweave", "count": 3 },
-      { "item": "Heavy Silken Thread", "count": 2 },
-      { "item": "Thick Leather", "count": 2 }
+      {
+        "item": "Bolt of Mageweave",
+        "count": 3
+      },
+      {
+        "item": "Heavy Silken Thread",
+        "count": 2
+      },
+      {
+        "item": "Thick Leather",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 47,
@@ -608,32 +709,19 @@
     "grey": 255,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Mageweave", "count": 3 },
-      { "item": "Heavy Silken Thread", "count": 2 }
+      {
+        "item": "Bolt of Mageweave",
+        "count": 3
+      },
+      {
+        "item": "Heavy Silken Thread",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 49,
     "slot": "Shoulder",
     "vendor_price": 1400
-  },
-  {
-    "id": 90005,
-    "name": "Mageweave Camp Pavilion",
-    "profession": "Tailoring",
-    "skill_req": 235,
-    "orange": 235,
-    "yellow": 245,
-    "green": 255,
-    "grey": 265,
-    "quality": "uncommon",
-    "reagents": [
-      { "item": "Bolt of Mageweave", "count": 4 },
-      { "item": "Heavy Silken Thread", "count": 2 }
-    ],
-    "yield_count": 1,
-    "ilvl": 48,
-    "slot": "Campsite Utility",
-    "vendor_price": 1500
   },
   {
     "id": 14256,
@@ -646,7 +734,10 @@
     "grey": 260,
     "quality": "common",
     "reagents": [
-      { "item": "Runecloth", "count": 5 }
+      {
+        "item": "Runecloth",
+        "count": 5
+      }
     ],
     "yield_count": 1,
     "ilvl": 0,
@@ -664,8 +755,14 @@
     "grey": 285,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Runecloth", "count": 3 },
-      { "item": "Rune Thread", "count": 1 }
+      {
+        "item": "Bolt of Runecloth",
+        "count": 3
+      },
+      {
+        "item": "Rune Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 51,
@@ -683,9 +780,18 @@
     "grey": 290,
     "quality": "common",
     "reagents": [
-      { "item": "Bolt of Runecloth", "count": 5 },
-      { "item": "Rugged Leather", "count": 2 },
-      { "item": "Rune Thread", "count": 1 }
+      {
+        "item": "Bolt of Runecloth",
+        "count": 5
+      },
+      {
+        "item": "Rugged Leather",
+        "count": 2
+      },
+      {
+        "item": "Rune Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 52,
@@ -703,8 +809,14 @@
     "grey": 300,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Runecloth", "count": 5 },
-      { "item": "Rune Thread", "count": 1 }
+      {
+        "item": "Bolt of Runecloth",
+        "count": 5
+      },
+      {
+        "item": "Rune Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 53,
@@ -722,8 +834,14 @@
     "grey": 305,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Runecloth", "count": 4 },
-      { "item": "Rune Thread", "count": 1 }
+      {
+        "item": "Bolt of Runecloth",
+        "count": 4
+      },
+      {
+        "item": "Rune Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 54,
@@ -741,9 +859,18 @@
     "grey": 310,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Runecloth", "count": 4 },
-      { "item": "Rune Thread", "count": 1 },
-      { "item": "Rugged Leather", "count": 2 }
+      {
+        "item": "Bolt of Runecloth",
+        "count": 4
+      },
+      {
+        "item": "Rune Thread",
+        "count": 1
+      },
+      {
+        "item": "Rugged Leather",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 56,
@@ -761,8 +888,14 @@
     "grey": 315,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Bolt of Runecloth", "count": 6 },
-      { "item": "Rune Thread", "count": 1 }
+      {
+        "item": "Bolt of Runecloth",
+        "count": 6
+      },
+      {
+        "item": "Rune Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 57,
@@ -780,7 +913,10 @@
     "grey": 285,
     "quality": "rare",
     "reagents": [
-      { "item": "Felcloth", "count": 2 }
+      {
+        "item": "Felcloth",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "ilvl": 55,
@@ -798,8 +934,14 @@
     "grey": 315,
     "quality": "rare",
     "reagents": [
-      { "item": "Mooncloth", "count": 4 },
-      { "item": "Rune Thread", "count": 1 }
+      {
+        "item": "Mooncloth",
+        "count": 4
+      },
+      {
+        "item": "Rune Thread",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "ilvl": 60,

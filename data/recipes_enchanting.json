@@ -10,7 +10,10 @@
     "grey": 40,
     "quality": "common",
     "reagents": [
-      { "item": "Strange Dust", "count": 1 }
+      {
+        "item": "Strange Dust",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "slot": "Chest",
@@ -27,8 +30,14 @@
     "grey": 75,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Simple Wood", "count": 1 },
-      { "item": "Lesser Magic Essence", "count": 1 }
+      {
+        "item": "Simple Wood",
+        "count": 1
+      },
+      {
+        "item": "Lesser Magic Essence",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "slot": "Ranged (Wand)",
@@ -47,49 +56,17 @@
     "grey": 50,
     "quality": "common",
     "reagents": [
-      { "item": "Lesser Magic Essence", "count": 1 },
-      { "item": "Strange Dust", "count": 1 }
+      {
+        "item": "Lesser Magic Essence",
+        "count": 1
+      },
+      {
+        "item": "Strange Dust",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 91001,
-    "name": "Enchanted Wooden Staff",
-    "profession": "Enchanting",
-    "skill_req": 35,
-    "orange": 35,
-    "yellow": 50,
-    "green": 65,
-    "grey": 75,
-    "quality": "uncommon",
-    "reagents": [
-      { "item": "Simple Wood", "count": 2 },
-      { "item": "Lesser Magic Essence", "count": 2 },
-      { "item": "Strange Dust", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Two-Hand (Staff)",
-    "type": "Crafted Item",
-    "ilvl": 18,
-    "vendor_price": 180
-  },
-  {
-    "id": 91002,
-    "name": "Enchant Neck - Minor Health",
-    "profession": "Enchanting",
-    "skill_req": 45,
-    "orange": 45,
-    "yellow": 55,
-    "green": 65,
-    "grey": 75,
-    "quality": "common",
-    "reagents": [
-      { "item": "Strange Dust", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Neck",
     "type": "Enchant"
   },
   {
@@ -103,7 +80,10 @@
     "grey": 85,
     "quality": "common",
     "reagents": [
-      { "item": "Strange Dust", "count": 3 }
+      {
+        "item": "Strange Dust",
+        "count": 3
+      }
     ],
     "yield_count": 1,
     "slot": "Bracer",
@@ -120,8 +100,14 @@
     "grey": 110,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Simple Wood", "count": 1 },
-      { "item": "Greater Magic Essence", "count": 1 }
+      {
+        "item": "Simple Wood",
+        "count": 1
+      },
+      {
+        "item": "Greater Magic Essence",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "slot": "Ranged (Wand)",
@@ -140,28 +126,13 @@
     "grey": 115,
     "quality": "common",
     "reagents": [
-      { "item": "Strange Dust", "count": 2 }
+      {
+        "item": "Strange Dust",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "slot": "Bracer",
-    "type": "Enchant"
-  },
-  {
-    "id": 91003,
-    "name": "Enchant Off-Hand - Minor Intellect",
-    "profession": "Enchanting",
-    "skill_req": 85,
-    "orange": 85,
-    "yellow": 95,
-    "green": 105,
-    "grey": 115,
-    "quality": "common",
-    "reagents": [
-      { "item": "Strange Dust", "count": 2 },
-      { "item": "Greater Magic Essence", "count": 1 }
-    ],
-    "yield_count": 1,
-    "slot": "Off-Hand",
     "type": "Enchant"
   },
   {
@@ -175,7 +146,10 @@
     "grey": 135,
     "quality": "common",
     "reagents": [
-      { "item": "Soul Dust", "count": 2 }
+      {
+        "item": "Soul Dust",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "slot": "Bracer",
@@ -192,36 +166,24 @@
     "grey": 150,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Star Wood", "count": 1 },
-      { "item": "Lesser Astral Essence", "count": 1 },
-      { "item": "Soul Dust", "count": 1 }
+      {
+        "item": "Star Wood",
+        "count": 1
+      },
+      {
+        "item": "Lesser Astral Essence",
+        "count": 1
+      },
+      {
+        "item": "Soul Dust",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "slot": "Ranged (Wand)",
     "type": "Crafted Item",
     "ilvl": 30,
     "vendor_price": 350
-  },
-  {
-    "id": 91004,
-    "name": "Mystic Idol of Focus",
-    "profession": "Enchanting",
-    "skill_req": 135,
-    "orange": 135,
-    "yellow": 145,
-    "green": 155,
-    "grey": 165,
-    "quality": "uncommon",
-    "reagents": [
-      { "item": "Star Wood", "count": 1 },
-      { "item": "Soul Dust", "count": 3 },
-      { "item": "Lesser Astral Essence", "count": 1 }
-    ],
-    "yield_count": 1,
-    "slot": "Relic",
-    "type": "Crafted Item",
-    "ilvl": 32,
-    "vendor_price": 450
   },
   {
     "id": 13501,
@@ -234,7 +196,10 @@
     "grey": 175,
     "quality": "common",
     "reagents": [
-      { "item": "Soul Dust", "count": 2 }
+      {
+        "item": "Soul Dust",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "slot": "Bracer",
@@ -251,9 +216,18 @@
     "grey": 190,
     "quality": "uncommon",
     "reagents": [
-      { "item": "Star Wood", "count": 1 },
-      { "item": "Greater Astral Essence", "count": 1 },
-      { "item": "Soul Dust", "count": 1 }
+      {
+        "item": "Star Wood",
+        "count": 1
+      },
+      {
+        "item": "Greater Astral Essence",
+        "count": 1
+      },
+      {
+        "item": "Soul Dust",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "slot": "Ranged (Wand)",
@@ -272,7 +246,10 @@
     "grey": 200,
     "quality": "common",
     "reagents": [
-      { "item": "Vision Dust", "count": 2 }
+      {
+        "item": "Vision Dust",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "slot": "Bracer",
@@ -289,32 +266,14 @@
     "grey": 210,
     "quality": "common",
     "reagents": [
-      { "item": "Vision Dust", "count": 2 }
+      {
+        "item": "Vision Dust",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "slot": "Bracer",
     "type": "Enchant"
-  },
-  {
-    "id": 91005,
-    "name": "Runic Shimmering Cane",
-    "profession": "Enchanting",
-    "skill_req": 185,
-    "orange": 185,
-    "yellow": 195,
-    "green": 205,
-    "grey": 215,
-    "quality": "uncommon",
-    "reagents": [
-      { "item": "Star Wood", "count": 2 },
-      { "item": "Vision Dust", "count": 4 },
-      { "item": "Greater Mystic Essence", "count": 1 }
-    ],
-    "yield_count": 1,
-    "slot": "Two-Hand (Staff)",
-    "type": "Crafted Item",
-    "ilvl": 42,
-    "vendor_price": 1200
   },
   {
     "id": 13644,
@@ -327,7 +286,10 @@
     "grey": 235,
     "quality": "common",
     "reagents": [
-      { "item": "Vision Dust", "count": 4 }
+      {
+        "item": "Vision Dust",
+        "count": 4
+      }
     ],
     "yield_count": 1,
     "slot": "Bracer",
@@ -344,9 +306,18 @@
     "grey": 255,
     "quality": "rare",
     "reagents": [
-      { "item": "Small Radiant Shard", "count": 1 },
-      { "item": "Aquamarine", "count": 1 },
-      { "item": "Lesser Nether Essence", "count": 1 }
+      {
+        "item": "Small Radiant Shard",
+        "count": 1
+      },
+      {
+        "item": "Aquamarine",
+        "count": 1
+      },
+      {
+        "item": "Lesser Nether Essence",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "slot": "Boots",
@@ -363,8 +334,14 @@
     "grey": 255,
     "quality": "common",
     "reagents": [
-      { "item": "Dream Dust", "count": 2 },
-      { "item": "Greater Nether Essence", "count": 1 }
+      {
+        "item": "Dream Dust",
+        "count": 2
+      },
+      {
+        "item": "Greater Nether Essence",
+        "count": 1
+      }
     ],
     "yield_count": 1,
     "slot": "Bracer",
@@ -381,28 +358,13 @@
     "grey": 260,
     "quality": "common",
     "reagents": [
-      { "item": "Vision Dust", "count": 3 }
+      {
+        "item": "Vision Dust",
+        "count": 3
+      }
     ],
     "yield_count": 1,
     "slot": "Chest",
-    "type": "Enchant"
-  },
-  {
-    "id": 91006,
-    "name": "Enchant Off-Hand - Spell Power",
-    "profession": "Enchanting",
-    "skill_req": 240,
-    "orange": 240,
-    "yellow": 250,
-    "green": 260,
-    "grey": 270,
-    "quality": "rare",
-    "reagents": [
-      { "item": "Dream Dust", "count": 4 },
-      { "item": "Greater Nether Essence", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Off-Hand",
     "type": "Enchant"
   },
   {
@@ -416,7 +378,10 @@
     "grey": 275,
     "quality": "common",
     "reagents": [
-      { "item": "Dream Dust", "count": 3 }
+      {
+        "item": "Dream Dust",
+        "count": 3
+      }
     ],
     "yield_count": 1,
     "slot": "Chest",
@@ -433,7 +398,10 @@
     "grey": 285,
     "quality": "common",
     "reagents": [
-      { "item": "Lesser Eternal Essence", "count": 3 }
+      {
+        "item": "Lesser Eternal Essence",
+        "count": 3
+      }
     ],
     "yield_count": 1,
     "slot": "Bracer",
@@ -450,34 +418,22 @@
     "grey": 305,
     "quality": "rare",
     "reagents": [
-      { "item": "Large Radiant Shard", "count": 3 },
-      { "item": "Dream Dust", "count": 3 },
-      { "item": "Greater Eternal Essence", "count": 2 }
+      {
+        "item": "Large Radiant Shard",
+        "count": 3
+      },
+      {
+        "item": "Dream Dust",
+        "count": 3
+      },
+      {
+        "item": "Greater Eternal Essence",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "slot": "Chest",
     "type": "Enchant"
-  },
-  {
-    "id": 91007,
-    "name": "Brilliant Arcane Staff",
-    "profession": "Enchanting",
-    "skill_req": 285,
-    "orange": 285,
-    "yellow": 295,
-    "green": 305,
-    "grey": 315,
-    "quality": "rare",
-    "reagents": [
-      { "item": "Large Brilliant Shard", "count": 2 },
-      { "item": "Greater Eternal Essence", "count": 4 },
-      { "item": "Star Wood", "count": 2 }
-    ],
-    "yield_count": 1,
-    "slot": "Two-Hand (Staff)",
-    "type": "Crafted Item",
-    "ilvl": 58,
-    "vendor_price": 5000
   },
   {
     "id": 20025,
@@ -490,8 +446,14 @@
     "grey": 310,
     "quality": "rare",
     "reagents": [
-      { "item": "Illusion Dust", "count": 4 },
-      { "item": "Greater Eternal Essence", "count": 2 }
+      {
+        "item": "Illusion Dust",
+        "count": 4
+      },
+      {
+        "item": "Greater Eternal Essence",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "slot": "Bracer",
@@ -508,8 +470,14 @@
     "grey": 315,
     "quality": "rare",
     "reagents": [
-      { "item": "Large Brilliant Shard", "count": 4 },
-      { "item": "Righteous Orb", "count": 2 }
+      {
+        "item": "Large Brilliant Shard",
+        "count": 4
+      },
+      {
+        "item": "Righteous Orb",
+        "count": 2
+      }
     ],
     "yield_count": 1,
     "slot": "Weapon",
