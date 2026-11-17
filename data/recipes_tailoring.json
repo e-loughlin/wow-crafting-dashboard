@@ -358,6 +358,36 @@
     "vendor_price": 100
   },
   {
+    "id": 4241,
+    "name": "Green Woolen Bag",
+    "profession": "Tailoring",
+    "skill_req": 95,
+    "orange": 95,
+    "yellow": 115,
+    "green": 125,
+    "grey": 135,
+    "quality": "common",
+    "recipe_type": "World Drop / Vendor Pattern",
+    "reagents": [
+      {
+        "item": "Bolt of Woolen Cloth",
+        "count": 4
+      },
+      {
+        "item": "Green Dye",
+        "count": 1
+      },
+      {
+        "item": "Fine Thread",
+        "count": 1
+      }
+    ],
+    "yield_count": 1,
+    "ilvl": 15,
+    "slot": "Bag",
+    "vendor_price": 100
+  },
+  {
     "id": 2981,
     "name": "Gray Woolen Robe",
     "profession": "Tailoring",
