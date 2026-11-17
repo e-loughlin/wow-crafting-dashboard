@@ -94,6 +94,13 @@ class DashboardRequestHandler(SimpleHTTPRequestHandler):
                 "count": len(shuffles),
                 "shuffles": shuffles
             })
+        elif path == "/api/catalog":
+            ah_cut = float(query.get("ah_cut", [0.05])[0])
+            catalog = engine.get_crafting_catalog(ah_cut=ah_cut)
+            self.send_json({
+                "count": len(catalog),
+                "items": catalog
+            })
         else:
             self.send_json({"error": "Endpoint not found"}, status=404)
 

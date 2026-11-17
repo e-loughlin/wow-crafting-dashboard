@@ -219,6 +219,74 @@ class CraftingEngine:
         shuffles.sort(key=lambda x: x["net_profit"], reverse=True)
         return shuffles
 
+    def get_crafting_catalog(self, ah_cut: float = 0.05) -> List[Dict[str, Any]]:
+        """
+        Returns full economics for every recipe across Tailoring and Enchanting:
+        - Cost to create (price to make)
+        - Cost to buy on AH (lowest buyout)
+        - Expected Disenchant Value (EDV)
+        - Vendor sell price
+        - Net profit / benefit to create then sell on AH
+        - Net savings to craft vs. buy
+        - Reagents needed with individual item prices
+        """
+        catalog = []
+        all_recipes = [("Tailoring", r) for r in self.tailoring_recipes] + [("Enchanting", r) for r in self.enchanting_recipes]
+
+        for prof, recipe in all_recipes:
+            craft_cost, reagents = self.calculate_craft_cost(recipe)
+            ah_buyout = self.get_price(recipe["name"])
+            vendor_price = recipe.get("vendor_price", 0)
+
+            is_green = recipe.get("quality") in ["uncommon", "rare"]
+            de_data = self.calculate_disenchant_value(recipe.get("ilvl", 0), recipe.get("quality", "common"), "armor") if is_green else {"edv": 0, "breakdown": []}
+            edv = de_data.get("edv", 0)
+
+            net_ah_profit = int((ah_buyout * (1.0 - ah_cut)) - craft_cost) if ah_buyout > 0 else -craft_cost
+            net_de_profit = int(edv - craft_cost) if edv > 0 else 0
+            craft_vs_buy_savings = int(ah_buyout - craft_cost) if ah_buyout > 0 else 0
+
+            # Determine best strategy recommendation
+            recommendation = "Craft For Skill"
+            if net_ah_profit > 0 and net_ah_profit >= net_de_profit:
+                recommendation = "Craft & Sell on AH"
+            elif net_de_profit > 0 and net_de_profit > net_ah_profit:
+                recommendation = "Craft & Disenchant"
+            elif ah_buyout > 0 and craft_cost < ah_buyout:
+                recommendation = "Craft to Save Gold"
+            elif ah_buyout > 0 and craft_cost > ah_buyout:
+                recommendation = "Cheaper on AH (Buy)"
+
+            roi_pct = round((net_ah_profit / max(1, craft_cost)) * 100.0, 1) if ah_buyout > 0 and craft_cost > 0 else 0.0
+
+            catalog.append({
+                "recipe_id": recipe.get("id"),
+                "name": recipe["name"],
+                "profession": prof,
+                "skill_req": recipe["skill_req"],
+                "orange": recipe.get("orange", recipe["skill_req"]),
+                "yellow": recipe.get("yellow", recipe["skill_req"] + 15),
+                "green": recipe.get("green", recipe["skill_req"] + 25),
+                "grey": recipe.get("grey", recipe["skill_req"] + 35),
+                "quality": recipe.get("quality", "common"),
+                "slot": recipe.get("slot", recipe.get("type", "General")),
+                "ilvl": recipe.get("ilvl", 0),
+                "reagents": reagents,
+                "craft_cost": craft_cost,
+                "ah_buyout": ah_buyout,
+                "vendor_price": vendor_price,
+                "edv": edv,
+                "de_breakdown": de_data.get("breakdown", []),
+                "net_ah_profit": net_ah_profit,
+                "net_de_profit": net_de_profit,
+                "craft_vs_buy_savings": craft_vs_buy_savings,
+                "roi_pct": roi_pct,
+                "recommendation": recommendation
+            })
+
+        catalog.sort(key=lambda x: max(x["net_ah_profit"], x["net_de_profit"]), reverse=True)
+        return catalog
+
     def get_skillup_probability(self, recipe: Dict[str, Any], current_skill: int) -> float:
         """Returns the authentic WoW skill-up probability (0.0 to 1.0) based on orange/yellow/green/grey thresholds."""
         orange = recipe.get("orange", recipe["skill_req"])

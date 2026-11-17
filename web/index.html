@@ -73,6 +73,9 @@
         <button onclick="switchTab('planner')" id="tab-btn-planner" class="px-3 py-1.5 rounded-lg text-sm font-medium transition-all bg-amber-500/20 text-amber-300 border border-amber-500/30">
           Dual-Leveling Policy
         </button>
+        <button onclick="switchTab('catalog')" id="tab-btn-catalog" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-400 hover:text-white transition-all">
+          Craft vs. Buy Explorer
+        </button>
         <button onclick="switchTab('shuffles')" id="tab-btn-shuffles" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-400 hover:text-white transition-all">
           Disenchant Shuffles
         </button>
@@ -487,6 +490,129 @@
 
     </div>
 
+    <!-- ========================================== -->
+    <!-- TAB: CRAFT VS. BUY RECIPE CATALOG         -->
+    <!-- ========================================== -->
+    <div id="tab-catalog" class="hidden space-y-6">
+      
+      <!-- Top Metrics Overview -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+          <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Total Tracked Recipes</span>
+          <div id="cat-stat-total" class="text-xl font-bold font-mono mt-1 text-slate-200">0</div>
+          <span class="text-xs text-slate-500 mt-1 block">Tailoring & Enchanting blueprints</span>
+        </div>
+        <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+          <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Profitable to Craft & Sell</span>
+          <div id="cat-stat-profitable-ah" class="text-xl font-bold font-mono mt-1 text-emerald-400">0</div>
+          <span class="text-xs text-slate-500 mt-1 block">AH Buyout &gt; Craft Cost (after 5% cut)</span>
+        </div>
+        <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+          <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Profitable DE Shuffles</span>
+          <div id="cat-stat-profitable-de" class="text-xl font-bold font-mono mt-1 text-cyan-400">0</div>
+          <span class="text-xs text-slate-500 mt-1 block">Expected Disenchant Value &gt; Craft Cost</span>
+        </div>
+        <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+          <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Top Profit Margin</span>
+          <div id="cat-stat-top-item" class="text-sm font-bold font-mono mt-1 text-amber-400 truncate">-</div>
+          <span id="cat-stat-top-profit" class="text-xs text-emerald-400 font-mono mt-1 block">+0g 0s 0c</span>
+        </div>
+      </div>
+
+      <!-- Controls & Filter Card -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <div class="flex flex-col md:flex-row justify-between md:items-center gap-4 pb-4 border-b border-slate-800">
+          <div>
+            <h2 class="text-xl font-bold font-warcraft text-amber-300 flex items-center gap-2">
+              <span>📖</span> Recipe Crafting & Market Economics Explorer
+            </h2>
+            <p class="text-sm text-slate-400 mt-1">
+              Comprehensive economic view: cost to create, price to buy on the AH, disenchant value, and profit margins.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <label class="flex items-center gap-2 text-xs text-slate-300 bg-slate-950 px-3 py-2 rounded-lg border border-slate-800 cursor-pointer hover:bg-slate-800 transition-colors">
+              <input type="checkbox" id="cat-filter-profitable" onchange="filterCatalogTable()" class="rounded bg-slate-900 border-slate-700 text-amber-500 focus:ring-0">
+              <span class="font-medium text-emerald-400">Only Show Profitable Items</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Filter Row -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 mt-4">
+          <div>
+            <label class="text-xs text-slate-400 block mb-1">Search Recipe / Item</label>
+            <input type="text" id="cat-search-input" placeholder="Search by name..." oninput="filterCatalogTable()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white">
+          </div>
+          <div>
+            <label class="text-xs text-slate-400 block mb-1">Profession</label>
+            <select id="cat-filter-profession" onchange="filterCatalogTable()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white">
+              <option value="all">All Professions</option>
+              <option value="Tailoring">Tailoring</option>
+              <option value="Enchanting">Enchanting</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-xs text-slate-400 block mb-1">Item Category / Slot</label>
+            <select id="cat-filter-category" onchange="filterCatalogTable()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white">
+              <option value="all">All Categories</option>
+              <option value="Bag">Bags</option>
+              <option value="Chest">Chest / Robes</option>
+              <option value="Head">Head / Hoods</option>
+              <option value="Legs">Legs / Pants</option>
+              <option value="Feet">Boots / Feet</option>
+              <option value="Hands">Gloves / Hands</option>
+              <option value="Shoulder">Shoulders</option>
+              <option value="Back">Cloaks / Back</option>
+              <option value="Wand">Wands</option>
+              <option value="Staff">Staves & Weapons</option>
+              <option value="Relic">Relics & Idols</option>
+              <option value="Campsite">Campsite Utility</option>
+              <option value="Enchant">Enchants</option>
+              <option value="Trade Goods">Bolts & Cloth</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-xs text-slate-400 block mb-1">Sort By</label>
+            <select id="cat-sort-by" onchange="filterCatalogTable()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white">
+              <option value="profit_ah">Net AH Profit (High → Low)</option>
+              <option value="roi">ROI % (High → Low)</option>
+              <option value="savings">Craft vs. Buy Savings</option>
+              <option value="de_value">Disenchant Value (EDV)</option>
+              <option value="craft_cost_asc">Cost to Make (Low → High)</option>
+              <option value="skill">Skill Requirement</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Catalog Table -->
+        <div class="overflow-x-auto mt-6">
+          <table class="w-full text-xs text-left">
+            <thead class="bg-slate-950/80 text-slate-400 uppercase tracking-wider sticky top-0 border-b border-slate-800">
+              <tr>
+                <th class="py-3 px-3">Item / Blueprint</th>
+                <th class="py-3 px-2">Prof</th>
+                <th class="py-3 px-2">Skill</th>
+                <th class="py-3 px-3 text-right">Cost to Make</th>
+                <th class="py-3 px-3 text-right">AH Buyout</th>
+                <th class="py-3 px-3 text-right">DE Value (EDV)</th>
+                <th class="py-3 px-3 text-right">Profit to Make & Sell</th>
+                <th class="py-3 px-3 text-right">Craft Savings</th>
+                <th class="py-3 px-3 text-center">Recommendation</th>
+                <th class="py-3 px-2 text-center">Recipe</th>
+              </tr>
+            </thead>
+            <tbody id="catalog-table-body" class="divide-y divide-slate-800/60">
+              <!-- Catalog rows dynamically populated -->
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+
+    </div>
+
   </main>
 
   <!-- Footer -->
@@ -517,17 +643,22 @@
       return (isNeg ? `<span class="text-rose-400 font-bold">-</span> ` : "") + parts.join(" ");
     }
 
+    let allCatalog = [];
+
     function switchTab(tabId) {
-      ["planner", "shuffles", "market"].forEach(t => {
-        document.getElementById(`tab-${t}`).classList.add("hidden");
+      ["planner", "catalog", "shuffles", "market"].forEach(t => {
+        const el = document.getElementById(`tab-${t}`);
+        if (el) el.classList.add("hidden");
         const btn = document.getElementById(`tab-btn-${t}`);
-        btn.className = "px-3 py-1.5 rounded-lg text-sm font-medium text-slate-400 hover:text-white transition-all";
+        if (btn) btn.className = "px-3 py-1.5 rounded-lg text-sm font-medium text-slate-400 hover:text-white transition-all";
       });
 
-      document.getElementById(`tab-${tabId}`).classList.remove("hidden");
+      const activeTab = document.getElementById(`tab-${tabId}`);
+      if (activeTab) activeTab.classList.remove("hidden");
       const activeBtn = document.getElementById(`tab-btn-${tabId}`);
-      activeBtn.className = "px-3 py-1.5 rounded-lg text-sm font-medium transition-all bg-amber-500/20 text-amber-300 border border-amber-500/30";
+      if (activeBtn) activeBtn.className = "px-3 py-1.5 rounded-lg text-sm font-medium transition-all bg-amber-500/20 text-amber-300 border border-amber-500/30";
 
+      if (tabId === 'catalog') loadCatalog();
       if (tabId === 'shuffles') loadShuffles();
       if (tabId === 'market') loadPrices();
     }
@@ -931,11 +1062,259 @@
       runOptimization();
     }
 
+    // ==========================================
+    // CRAFT VS. BUY CATALOG & ECONOMICS EXPLORER
+    // ==========================================
+    async function loadCatalog() {
+      try {
+        const resp = await fetch("/api/catalog");
+        const data = await resp.json();
+        allCatalog = data.items;
+        updateCatalogStats(allCatalog);
+        filterCatalogTable();
+      } catch (err) {
+        console.error("Failed to load catalog:", err);
+      }
+    }
+
+    function updateCatalogStats(items) {
+      document.getElementById("cat-stat-total").textContent = items.length;
+      const profitableAH = items.filter(i => i.net_ah_profit > 0);
+      const profitableDE = items.filter(i => i.net_de_profit > 0);
+
+      document.getElementById("cat-stat-profitable-ah").textContent = profitableAH.length;
+      document.getElementById("cat-stat-profitable-de").textContent = profitableDE.length;
+
+      if (items.length > 0) {
+        const topItem = [...items].sort((a, b) => b.net_ah_profit - a.net_ah_profit)[0];
+        if (topItem && topItem.net_ah_profit > 0) {
+          document.getElementById("cat-stat-top-item").textContent = `${topItem.name} (${topItem.profession})`;
+          document.getElementById("cat-stat-top-profit").innerHTML = `+${formatMoney(topItem.net_ah_profit)} / craft`;
+        } else {
+          document.getElementById("cat-stat-top-item").textContent = "None profitable";
+          document.getElementById("cat-stat-top-profit").textContent = "-";
+        }
+      }
+    }
+
+    function filterCatalogTable() {
+      const search = (document.getElementById("cat-search-input").value || "").toLowerCase().trim();
+      const prof = document.getElementById("cat-filter-profession").value;
+      const cat = document.getElementById("cat-filter-category").value;
+      const onlyProfitable = document.getElementById("cat-filter-profitable").checked;
+      const sortBy = document.getElementById("cat-sort-by").value;
+
+      let filtered = allCatalog.filter(item => {
+        if (search && !item.name.toLowerCase().includes(search)) return false;
+        if (prof !== "all" && item.profession !== prof) return false;
+        if (cat !== "all") {
+          const itemSlot = (item.slot || "").toLowerCase();
+          const targetCat = cat.toLowerCase();
+          if (!itemSlot.includes(targetCat)) return false;
+        }
+        if (onlyProfitable && item.net_ah_profit <= 0 && item.net_de_profit <= 0) return false;
+        return true;
+      });
+
+      // Sorting
+      filtered.sort((a, b) => {
+        if (sortBy === "profit_ah") return b.net_ah_profit - a.net_ah_profit;
+        if (sortBy === "roi") return b.roi_pct - a.roi_pct;
+        if (sortBy === "savings") return b.craft_vs_buy_savings - a.craft_vs_buy_savings;
+        if (sortBy === "de_value") return b.edv - a.edv;
+        if (sortBy === "craft_cost_asc") return a.craft_cost - b.craft_cost;
+        if (sortBy === "skill") return a.skill_req - b.skill_req;
+        return 0;
+      });
+
+      renderCatalogTable(filtered);
+    }
+
+    function renderCatalogTable(items) {
+      const tbody = document.getElementById("catalog-table-body");
+      tbody.innerHTML = "";
+
+      if (items.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="10" class="py-8 text-center text-slate-500 font-medium">No recipes match the selected filters.</td></tr>`;
+        return;
+      }
+
+      items.forEach((item, idx) => {
+        const qualityClass = item.quality === 'uncommon' ? 'quality-uncommon' : (item.quality === 'rare' ? 'quality-rare' : (item.quality === 'epic' ? 'quality-epic' : 'text-slate-200'));
+        const rowId = `cat-row-${idx}`;
+        const drawerId = `cat-drawer-${idx}`;
+
+        let recBadgeClass = "bg-slate-800 text-slate-400 border border-slate-700";
+        if (item.recommendation === "Craft & Sell on AH") {
+          recBadgeClass = "bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 font-semibold";
+        } else if (item.recommendation === "Craft & Disenchant") {
+          recBadgeClass = "bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 font-semibold";
+        } else if (item.recommendation === "Craft to Save Gold") {
+          recBadgeClass = "bg-amber-500/10 text-amber-300 border border-amber-500/30";
+        } else if (item.recommendation === "Cheaper on AH (Buy)") {
+          recBadgeClass = "bg-rose-500/10 text-rose-400 border border-rose-500/30";
+        }
+
+        const isAhProfit = item.net_ah_profit > 0;
+        const isSavings = item.craft_vs_buy_savings > 0;
+
+        const tr = document.createElement("tr");
+        tr.id = rowId;
+        tr.className = "hover:bg-slate-800/40 transition-colors cursor-pointer";
+        tr.onclick = (e) => {
+          if (e.target.tagName !== "BUTTON") toggleRecipeDrawer(drawerId);
+        };
+
+        tr.innerHTML = `
+          <td class="py-3 px-3">
+            <div class="flex items-center gap-2">
+              <span id="${drawerId}-arrow" class="text-slate-500 text-[10px] transform transition-transform">▶</span>
+              <div>
+                <span class="font-semibold ${qualityClass}">${item.name}</span>
+                <span class="text-[10px] text-slate-500 block">${item.slot} ${item.ilvl > 0 ? `&bull; iLvl ${item.ilvl}` : ''}</span>
+              </div>
+            </div>
+          </td>
+          <td class="py-3 px-2">
+            <span class="px-1.5 py-0.5 rounded text-[10px] font-medium ${item.profession === 'Tailoring' ? 'bg-amber-500/10 text-amber-400 border border-amber-500/20' : 'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20'}">
+              ${item.profession === 'Tailoring' ? 'Tailor' : 'Enchant'}
+            </span>
+          </td>
+          <td class="py-3 px-2 font-mono text-slate-300">${item.skill_req}</td>
+          <td class="py-3 px-3 text-right font-mono">${formatMoney(item.craft_cost)}</td>
+          <td class="py-3 px-3 text-right font-mono text-slate-300">${item.ah_buyout > 0 ? formatMoney(item.ah_buyout) : '<span class="text-slate-600">-</span>'}</td>
+          <td class="py-3 px-3 text-right font-mono text-cyan-300">${item.edv > 0 ? formatMoney(item.edv) : '<span class="text-slate-600">-</span>'}</td>
+          <td class="py-3 px-3 text-right font-mono font-bold ${isAhProfit ? 'text-emerald-400' : 'text-slate-500'}">
+            ${item.ah_buyout > 0 ? (isAhProfit ? '+' : '') + formatMoney(item.net_ah_profit) : '<span class="text-slate-600">-</span>'}
+            ${item.ah_buyout > 0 && isAhProfit ? `<span class="text-[10px] block font-normal text-emerald-500/90">${item.roi_pct}% ROI</span>` : ''}
+          </td>
+          <td class="py-3 px-3 text-right font-mono ${isSavings ? 'text-emerald-400' : 'text-rose-400'}">
+            ${item.ah_buyout > 0 ? (isSavings ? 'Save ' + formatMoney(item.craft_vs_buy_savings) : 'Over ' + formatMoney(Math.abs(item.craft_vs_buy_savings))) : '<span class="text-slate-600">-</span>'}
+          </td>
+          <td class="py-3 px-3 text-center">
+            <span class="px-2 py-0.5 rounded text-[11px] inline-block ${recBadgeClass}">${item.recommendation}</span>
+          </td>
+          <td class="py-3 px-2 text-center">
+            <button onclick="event.stopPropagation(); toggleRecipeDrawer('${drawerId}')" class="text-amber-400 hover:text-amber-300 text-xs font-mono px-2 py-0.5 bg-slate-900 border border-slate-700 rounded">
+              Details
+            </button>
+          </td>
+        `;
+
+        // Drawer row
+        const drawerTr = document.createElement("tr");
+        drawerTr.id = drawerId;
+        drawerTr.className = "hidden bg-slate-950/80 border-b border-slate-800";
+
+        let reagentsHtml = item.reagents.map(r => `
+          <div class="flex justify-between items-center py-1 border-b border-slate-900 text-xs">
+            <span class="text-slate-300 font-medium">${r.count}x ${r.item}</span>
+            <div class="text-right font-mono">
+              <span class="text-slate-400">@ ${formatMoney(r.unit_price)}</span>
+              <span class="text-white ml-2">= ${formatMoney(r.total_copper)}</span>
+            </div>
+          </div>
+        `).join("");
+
+        let deHtml = "";
+        if (item.de_breakdown && item.de_breakdown.length > 0) {
+          deHtml = `
+            <div class="mt-3 pt-3 border-t border-slate-800">
+              <span class="text-xs font-bold text-cyan-400 block mb-1">Disenchant Yield Distributions:</span>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1 text-[11px]">
+                ${item.de_breakdown.map(b => `<div>&bull; <span class="text-cyan-300">${b.item}</span>: ${(b.chance * 100).toFixed(0)}% chance (~${b.expected_units} units, ${formatMoney(b.expected_copper)})</div>`).join("")}
+              </div>
+            </div>
+          `;
+        }
+
+        drawerTr.innerHTML = `
+          <td colspan="10" class="p-4">
+            <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4">
+              <div class="flex flex-col sm:flex-row justify-between sm:items-center pb-3 border-b border-slate-800 gap-2">
+                <div>
+                  <h4 class="font-bold text-sm text-amber-300 flex items-center gap-2">
+                    <span>📜</span> ${item.name} Blueprint Breakdown
+                  </h4>
+                  <p class="text-xs text-slate-400 mt-0.5">
+                    Requires ${item.profession} (${item.skill_req}) &bull; Difficulty: 
+                    <span class="text-amber-500 font-bold">Orange ${item.orange}</span> &bull; 
+                    <span class="text-yellow-400">Yellow ${item.yellow}</span> &bull; 
+                    <span class="text-green-400">Green ${item.green}</span> &bull; 
+                    <span class="text-slate-400">Grey ${item.grey}</span>
+                  </p>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="text-xs text-slate-400">Vendor Sell Price: <span class="font-mono text-white">${formatMoney(item.vendor_price)}</span></span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-3">
+                <div>
+                  <span class="text-xs font-bold text-slate-300 block mb-1">Reagents & Material Cost Breakdown:</span>
+                  <div class="bg-slate-950 p-2.5 rounded-lg border border-slate-800">
+                    ${reagentsHtml}
+                    <div class="flex justify-between items-center pt-2 mt-1 border-t border-slate-800 font-bold text-xs">
+                      <span class="text-amber-400">Total Crafting Cost:</span>
+                      <span class="font-mono text-emerald-400">${formatMoney(item.craft_cost)}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <span class="text-xs font-bold text-slate-300 block mb-1">Economic Arbitrage Comparison:</span>
+                  <div class="bg-slate-950 p-2.5 rounded-lg border border-slate-800 space-y-1.5 text-xs font-mono">
+                    <div class="flex justify-between">
+                      <span class="text-slate-400">Cost to Make:</span>
+                      <span class="text-white">${formatMoney(item.craft_cost)}</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-slate-400">Cost to Buy on AH:</span>
+                      <span class="text-white">${item.ah_buyout > 0 ? formatMoney(item.ah_buyout) : 'No AH Listings'}</span>
+                    </div>
+                    <div class="flex justify-between border-t border-slate-900 pt-1">
+                      <span class="text-slate-400">Gross Sale on AH:</span>
+                      <span class="text-white">${item.ah_buyout > 0 ? formatMoney(item.ah_buyout) : '0c'}</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-slate-400">AH Cut (5%):</span>
+                      <span class="text-rose-400">-${item.ah_buyout > 0 ? formatMoney(item.ah_buyout * 0.05) : '0c'}</span>
+                    </div>
+                    <div class="flex justify-between border-t border-slate-800 pt-1 font-bold">
+                      <span class="text-amber-300">Net Profit to Craft & Sell:</span>
+                      <span class="${isAhProfit ? 'text-emerald-400' : 'text-slate-500'}">${item.ah_buyout > 0 ? (isAhProfit ? '+' : '') + formatMoney(item.net_ah_profit) : '-'}</span>
+                    </div>
+                  </div>
+
+                  ${deHtml}
+                </div>
+              </div>
+
+            </div>
+          </td>
+        `;
+
+        tbody.appendChild(tr);
+        tbody.appendChild(drawerTr);
+      });
+    }
+
+    function toggleRecipeDrawer(drawerId) {
+      const drawer = document.getElementById(drawerId);
+      const arrow = document.getElementById(`${drawerId}-arrow`);
+      if (drawer) {
+        const isHidden = drawer.classList.contains("hidden");
+        drawer.classList.toggle("hidden");
+        if (arrow) arrow.textContent = isHidden ? "▼" : "▶";
+      }
+    }
+
     // Initialization
     window.addEventListener("DOMContentLoaded", async () => {
       await loadPrices();
       await loadConfig();
       await runOptimization();
+      await loadCatalog();
     });
   </script>
 </body>
