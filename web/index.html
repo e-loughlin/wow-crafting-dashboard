@@ -811,6 +811,41 @@
           badgeColor = 'bg-amber-500/10 text-amber-300 border-amber-500/30';
         }
 
+        // Financial calculations for stage
+        const costVal = step.total_copper || 0;
+        const earnVal = step.estimated_earnings || 0;
+        const netVal = step.net_copper !== undefined ? step.net_copper : (earnVal - costVal);
+        const netClass = netVal >= 0 ? 'text-emerald-400 font-bold' : 'text-rose-400 font-bold';
+        const netPrefix = netVal > 0 ? '+' : '';
+
+        const financesBarHtml = `
+          <div class="mt-2.5 flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800/80 text-[11px]">
+            <div class="flex items-center gap-1.5 bg-slate-900/90 px-2 py-1 rounded border border-slate-800">
+              <span class="text-slate-400">Cost:</span>
+              <span class="font-mono font-bold text-rose-300">${costVal > 0 ? formatMoney(costVal) : '0c'}</span>
+            </div>
+            <div class="flex items-center gap-1.5 bg-slate-900/90 px-2 py-1 rounded border border-slate-800">
+              <span class="text-slate-400">Earn:</span>
+              <span class="font-mono font-bold text-emerald-300">${earnVal > 0 ? '+' + formatMoney(earnVal) : '0c'}</span>
+              ${step.earnings_type && step.earnings_type !== 'None' ? `<span class="text-[9px] uppercase px-1 py-0.2 rounded bg-slate-800 text-slate-400 font-semibold">${step.earnings_type}</span>` : ''}
+            </div>
+            <div class="flex items-center gap-1.5 bg-slate-900/90 px-2 py-1 rounded border border-slate-800 ml-auto">
+              <span class="text-slate-400">Net:</span>
+              <span class="font-mono ${netClass}">${netPrefix}${formatMoney(netVal)}</span>
+            </div>
+          </div>
+        `;
+
+        let returnDescHtml = '';
+        if (step.earnings_desc) {
+          const icon = step.earnings_type === 'AH Sale' ? '💰' : (step.earnings_type === 'Disenchant Value' ? '🔮' : (step.earnings_type === 'Reagent Stash' ? '📦' : '🏷️'));
+          returnDescHtml = `
+            <div class="text-[11px] text-emerald-400/90 mt-1 flex items-center gap-1.5 bg-emerald-950/20 border border-emerald-800/30 px-2 py-0.5 rounded">
+              <span>${icon}</span> <span><strong>Return:</strong> ${step.earnings_desc}</span>
+            </div>
+          `;
+        }
+
         // Reagents from bags
         let bagsListHtml = '';
         if (step.consumed_from_inventory && step.consumed_from_inventory.length > 0) {
@@ -826,7 +861,7 @@
         let noteHtml = '';
         if (step.action.includes('Stash')) {
           noteHtml = `<div class="text-amber-400/90 text-[11px] mt-1 flex items-center gap-1"><span>✨</span> ${step.note || 'Stashed in bags to supply upcoming recipes'}</div>`;
-        } else if (step.note && !step.action.includes('Disenchant')) {
+        } else if (step.note && !step.action.includes('Disenchant') && !step.action.includes('AH')) {
           noteHtml = `<div class="text-slate-500 text-[11px] mt-1">${step.note}</div>`;
         }
 
@@ -858,7 +893,7 @@
             <div class="mt-2.5 pt-2 border-t border-slate-800/80">
               <div class="text-[10px] font-semibold uppercase tracking-wider text-amber-400/90 mb-1.5 flex items-center justify-between">
                 <span class="flex items-center gap-1"><span>🛒</span> Buy for this stage (${step.bought_from_vendor_or_ah.length} item${step.bought_from_vendor_or_ah.length > 1 ? 's' : ''}):</span>
-                <span class="font-mono font-normal text-slate-400">Stage Cost: ${formatMoney(step.total_copper)}</span>
+                <span class="font-mono font-normal text-slate-400">Cost: ${formatMoney(costVal)}</span>
               </div>
               <div class="space-y-1">
                 ${itemsHtml}
@@ -888,6 +923,8 @@
             </div>
             <span class="px-2 py-0.5 rounded border text-[11px] font-medium whitespace-nowrap ml-2 ${badgeColor}">${step.action}</span>
           </div>
+          ${financesBarHtml}
+          ${returnDescHtml}
           ${bagsListHtml}
           ${noteHtml}
           ${buyListHtml}
@@ -903,8 +940,43 @@
       data.enchant_plan.forEach(step => {
         const isWand = step.is_wand;
         const badge = isWand 
-          ? `<span class="px-2 py-0.5 rounded border text-[11px] font-medium bg-amber-500/10 text-amber-300 border-amber-500/30">Sell Wand on AH (+${formatMoney(step.ah_revenue)})</span>`
+          ? `<span class="px-2 py-0.5 rounded border text-[11px] font-medium bg-amber-500/10 text-amber-300 border-amber-500/30">Sell Wand on AH (+${formatMoney(step.ah_revenue || step.estimated_earnings || 0)})</span>`
           : `<span class="px-2 py-0.5 rounded border text-[11px] font-medium bg-cyan-500/10 text-cyan-400 border-cyan-500/30">Used Disenchant Mats</span>`;
+
+        // Financial calculations for enchanting stage
+        const costValE = step.extra_copper || step.total_copper || 0;
+        const earnValE = step.estimated_earnings || (isWand ? step.ah_revenue : 0) || 0;
+        const netValE = step.net_copper !== undefined ? step.net_copper : (earnValE - costValE);
+        const netClassE = netValE >= 0 ? 'text-emerald-400 font-bold' : 'text-rose-400 font-bold';
+        const netPrefixE = netValE > 0 ? '+' : '';
+
+        const financesBarHtmlE = `
+          <div class="mt-2.5 flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800/80 text-[11px]">
+            <div class="flex items-center gap-1.5 bg-slate-900/90 px-2 py-1 rounded border border-slate-800">
+              <span class="text-slate-400">Cost:</span>
+              <span class="font-mono font-bold text-rose-300">${costValE > 0 ? formatMoney(costValE) : '0c'}</span>
+            </div>
+            <div class="flex items-center gap-1.5 bg-slate-900/90 px-2 py-1 rounded border border-slate-800">
+              <span class="text-slate-400">Earn:</span>
+              <span class="font-mono font-bold text-emerald-300">${earnValE > 0 ? '+' + formatMoney(earnValE) : '0c'}</span>
+              ${step.earnings_type && step.earnings_type !== 'None' ? `<span class="text-[9px] uppercase px-1 py-0.2 rounded bg-slate-800 text-slate-400 font-semibold">${step.earnings_type}</span>` : ''}
+            </div>
+            <div class="flex items-center gap-1.5 bg-slate-900/90 px-2 py-1 rounded border border-slate-800 ml-auto">
+              <span class="text-slate-400">Net:</span>
+              <span class="font-mono ${netClassE}">${netPrefixE}${formatMoney(netValE)}</span>
+            </div>
+          </div>
+        `;
+
+        let returnDescHtmlE = '';
+        if (step.earnings_desc) {
+          const icon = isWand ? '💰' : '🔮';
+          returnDescHtmlE = `
+            <div class="text-[11px] text-emerald-400/90 mt-1 flex items-center gap-1.5 bg-emerald-950/20 border border-emerald-800/30 px-2 py-0.5 rounded">
+              <span>${icon}</span> <span><strong>Return:</strong> ${step.earnings_desc}</span>
+            </div>
+          `;
+        }
 
         // Materials from pool
         let poolListHtml = '';
@@ -943,7 +1015,7 @@
             <div class="mt-2.5 pt-2 border-t border-slate-800/80">
               <div class="text-[10px] font-semibold uppercase tracking-wider text-cyan-400/90 mb-1.5 flex items-center justify-between">
                 <span class="flex items-center gap-1"><span>🛒</span> Buy for this stage:</span>
-                <span class="font-mono font-normal text-slate-400">Extra AH Cost: ${formatMoney(step.extra_copper)}</span>
+                <span class="font-mono font-normal text-slate-400">Extra AH Cost: ${formatMoney(costValE)}</span>
               </div>
               <div class="space-y-1">
                 ${itemsHtml}
@@ -973,6 +1045,8 @@
             </div>
             ${badge}
           </div>
+          ${financesBarHtmlE}
+          ${returnDescHtmlE}
           ${poolListHtml}
           ${buyListHtmlE}
         `;

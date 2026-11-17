@@ -127,7 +127,22 @@ class CraftingEngine:
                         p_map[it] = copy.deepcopy(p)
                 curr["consumed_from_pool"] = list(p_map.values())
 
-                # Update note with merged counts
+                # Merge financials
+                curr["estimated_earnings"] = curr.get("estimated_earnings", 0) + s.get("estimated_earnings", 0)
+                stage_cost = curr.get("total_copper", curr.get("extra_copper", 0))
+                curr["net_copper"] = curr["estimated_earnings"] - stage_cost
+
+                # Update notes and descriptions with merged counts
+                e_type = curr.get("earnings_type", "")
+                if e_type == "AH Sale":
+                    curr["earnings_desc"] = f"Sell on AH for ~{CraftingEngine.format_money_simple(curr['estimated_earnings'])}"
+                elif e_type == "Vendor Sale":
+                    curr["earnings_desc"] = f"Vendor all {curr['crafts']}x for {CraftingEngine.format_money_simple(curr['estimated_earnings'])}"
+                elif e_type == "Disenchant Value":
+                    curr["earnings_desc"] = f"Disenchant all {curr['crafts']}x for ~{CraftingEngine.format_money_simple(curr['estimated_earnings'])} in materials"
+                elif e_type == "Reagent Stash":
+                    curr["earnings_desc"] = f"Stashed {curr['crafts']}x in bags for upcoming recipes"
+
                 if curr.get("action") == "Stash in Bags (Crafted Reagent)":
                     curr["note"] = f"Kept {curr['crafts']}x in bags for upcoming recipes"
                 elif curr.get("action") == "Disenchant for Mats":
@@ -613,12 +628,30 @@ class CraftingEngine:
 
             # Check if this recipe produces intermediate reagents (bolts)
             is_bolt = recipe["name"] in bolt_to_cloth
+            item_ah_price = self.get_price(recipe["name"])
+            vendor_unit = recipe.get("vendor_price", 0)
+            est_earnings = 0
+            earnings_type = "None"
+            earnings_desc = ""
+
             if is_bolt:
                 units_produced = crafts_needed * recipe.get("yield_count", 1)
                 reagent_inventory[recipe["name"]] = reagent_inventory.get(recipe["name"], 0) + units_produced
                 total_reagents_crafted[recipe["name"]] = total_reagents_crafted.get(recipe["name"], 0) + units_produced
                 action_type = "Stash in Bags (Crafted Reagent)"
+                stashed_val = units_produced * item_ah_price
+                est_earnings = 0
+                earnings_type = "Reagent Stash"
+                earnings_desc = f"Stashed {units_produced}x in bags (Material value: ~{self.format_money_simple(stashed_val)})"
                 note = f"Kept {units_produced}x in bags for upcoming recipes"
+            elif recipe["name"] in ["Linen Bag", "Woolen Bag", "Small Silk Pack", "Runecloth Bag", "Mooncloth Bag", "Mooncloth"] and item_ah_price > vendor_unit:
+                unit_ah_net = int(item_ah_price * (1.0 - ah_cut))
+                tot_ah = unit_ah_net * crafts_needed
+                est_earnings = tot_ah
+                earnings_type = "AH Sale"
+                action_type = "Sell on AH"
+                earnings_desc = f"Sell on AH for ~{self.format_money_simple(tot_ah)} (apx ~{self.format_money_simple(unit_ah_net)} ea net)"
+                note = f"Sell on AH for ~{self.format_money_simple(unit_ah_net)} each"
             elif best["is_green"]:
                 tailored_greens.append({
                     "name": recipe["name"],
@@ -627,10 +660,20 @@ class CraftingEngine:
                     "count": crafts_needed
                 })
                 action_type = "Disenchant for Mats"
+                edv_tot = crafts_needed * best["edv"]
+                est_earnings = edv_tot
+                earnings_type = "Disenchant Value"
+                earnings_desc = f"Disenchant all {crafts_needed}x for ~{self.format_money_simple(edv_tot)} in enchanting materials"
                 note = f"Disenchant all {crafts_needed}x for enchanting materials"
             else:
-                action_type = "Vendor" if recipe.get("vendor_price", 0) > 0 else "Keep / Use"
-                note = f"Vendor for {self.format_money_simple(recipe.get('vendor_price', 0) * crafts_needed)}" if recipe.get("vendor_price", 0) > 0 else ""
+                action_type = "Vendor" if vendor_unit > 0 else "Keep / Use"
+                tot_v = vendor_unit * crafts_needed
+                est_earnings = tot_v
+                earnings_type = "Vendor Sale" if vendor_unit > 0 else "Keep / Use"
+                earnings_desc = f"Vendor for {self.format_money_simple(tot_v)}" if vendor_unit > 0 else "Personal gear / craft use"
+                note = f"Vendor for {self.format_money_simple(tot_v)}" if vendor_unit > 0 else ""
+
+            net_copper = est_earnings - step_out_of_pocket
 
             tailor_plan.append({
                 "from_skill": current_tailor,
@@ -639,6 +682,10 @@ class CraftingEngine:
                 "crafts": crafts_needed,
                 "item_quality": recipe.get("quality", "common"),
                 "total_copper": step_out_of_pocket,
+                "estimated_earnings": est_earnings,
+                "earnings_type": earnings_type,
+                "earnings_desc": earnings_desc,
+                "net_copper": net_copper,
                 "action": action_type,
                 "note": note,
                 "consumed_from_inventory": consumed_this_step,
@@ -767,8 +814,18 @@ class CraftingEngine:
 
             total_enchant_extra_cost += step_extra_cost
 
+            est_earnings_e = 0
+            earnings_type_e = "Self-Enchant"
+            earnings_desc_e = "Applied to own gear (skill-up training)"
+
             if best_e["is_wand"]:
-                total_wand_ah_revenue += best_e["ah_sale"] * crafts_needed_e
+                wand_rev = best_e["ah_sale"] * crafts_needed_e
+                total_wand_ah_revenue += wand_rev
+                est_earnings_e = wand_rev
+                earnings_type_e = "AH Sale"
+                earnings_desc_e = f"Sell on AH for ~{self.format_money_simple(wand_rev)} (apx ~{self.format_money_simple(best_e['ah_sale'])} ea net)"
+
+            net_e = est_earnings_e - step_extra_cost
 
             enchant_plan.append({
                 "from_skill": current_enchant,
@@ -777,6 +834,11 @@ class CraftingEngine:
                 "crafts": crafts_needed_e,
                 "is_wand": best_e["is_wand"],
                 "extra_copper": step_extra_cost,
+                "total_copper": step_extra_cost,
+                "estimated_earnings": est_earnings_e,
+                "earnings_type": earnings_type_e,
+                "earnings_desc": earnings_desc_e,
+                "net_copper": net_e,
                 "ah_revenue": (best_e["ah_sale"] * crafts_needed_e) if best_e["is_wand"] else 0,
                 "consumed_from_pool": consumed_from_pool_e,
                 "bought_from_vendor_or_ah": bought_this_step_e
