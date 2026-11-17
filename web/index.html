@@ -2018,8 +2018,10 @@
         let recBadgeClass = "bg-slate-800 text-slate-400 border border-slate-700";
         if (item.recommendation === "Craft & Sell on AH") {
           recBadgeClass = "bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 font-semibold";
-        } else if (item.recommendation === "Craft & Disenchant") {
+        } else if (item.recommendation === "Craft & Disenchant" || item.recommendation.includes("Disenchant")) {
           recBadgeClass = "bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 font-semibold";
+        } else if (item.recommendation.includes("Low AH Velocity")) {
+          recBadgeClass = "bg-amber-500/10 text-amber-300 border border-amber-500/30 font-semibold";
         } else if (item.recommendation === "Craft to Save Gold") {
           recBadgeClass = "bg-amber-500/10 text-amber-300 border border-amber-500/30";
         } else if (item.recommendation === "Cheaper on AH (Buy)") {
@@ -2042,7 +2044,10 @@
               <span id="${drawerId}-arrow" class="text-slate-500 text-[10px] transform transition-transform">▶</span>
               <div>
                 <span class="font-semibold ${qualityClass}">${item.name}</span>
-                <span class="text-[10px] text-slate-500 block">${item.slot} ${item.ilvl > 0 ? `&bull; iLvl ${item.ilvl}` : ''}</span>
+                <div class="flex items-center gap-1.5 mt-0.5">
+                  <span class="text-[10px] text-slate-500">${item.slot} ${item.ilvl > 0 ? `&bull; iLvl ${item.ilvl}` : ''}</span>
+                  ${item.liquidity ? `<span class="text-[9px] px-1.5 py-0.2 rounded font-mono ${item.liquidity.can_rely_on_ah ? 'bg-emerald-500/10 text-emerald-300 border border-emerald-500/20' : 'bg-slate-800 text-slate-400 border border-slate-700'}">${item.liquidity.badge}</span>` : ''}
+                </div>
               </div>
             </div>
           </td>
@@ -2154,6 +2159,10 @@
                     <div class="flex justify-between border-t border-slate-900/80 pt-1 text-[11px]">
                       <span class="text-slate-400">Listing Deposit (24h):</span>
                       <span class="text-slate-300 font-mono">${formatMoney(item.deposit_24h || 0)} <span class="text-[10px] text-emerald-400 font-normal font-sans">(100% refunded on sale)</span></span>
+                    </div>
+                    <div class="flex justify-between text-[11px]">
+                      <span class="text-slate-400">Market Liquidity:</span>
+                      <span class="font-mono text-slate-300">${item.liquidity ? item.liquidity.badge : 'Standard'} <span class="text-[10px] text-slate-500 font-sans">(${item.liquidity ? item.liquidity.tier : ''})</span></span>
                     </div>
                     <div class="flex justify-between border-t border-slate-800 pt-1 font-bold">
                       <span class="text-amber-300">Net Profit to Craft & Sell:</span>

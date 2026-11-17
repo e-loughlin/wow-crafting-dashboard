@@ -319,6 +319,135 @@ class CraftingEngine:
 
         return total_cost, reagents_breakdown
 
+    def get_liquidity_profile(self, item_name: str, recipe: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+        """
+        Calculates dynamic market liquidity from live Blizzard AH listing volumes and item characteristics:
+        - Commodities (Cloth, Dust, Essences, Shards, Bolts): Liquid by design, consumed in bulk.
+        - Bags & Wands: Persistent high alt/leveler demand. Liquid if active listings exist.
+        - Crafted Armor (Belts, Robes, Boots, etc.): High risk of stale inventory.
+          * Common/White: Virtually zero player AH demand. Realistic exit is 100% Vendor.
+          * Uncommon/Green: Disenchant into liquid enchanting reagents, bypassing armor AH stagnation.
+        """
+        p_info = self.prices.get(item_name, {})
+        qty = p_info.get("quantity", 0)
+        is_vendor = p_info.get("is_vendor", False)
+
+        slot = recipe.get("slot", "") if recipe else ""
+        quality = recipe.get("quality", "common") if recipe else "common"
+        recipe_type = recipe.get("type", "") if recipe else ""
+
+        is_bag = slot == "Bag" or "Bag" in item_name or "Pack" in item_name
+        is_wand = (recipe_type == "Crafted Item" and "Wand" in item_name) or ("Wand" in item_name and slot == "Ranged")
+        is_reagent = (
+            item_name.startswith("Bolt of ")
+            or "Cloth" in item_name
+            or "Dust" in item_name
+            or "Essence" in item_name
+            or "Shard" in item_name
+            or "Leather" in item_name
+            or "Dye" in item_name
+            or "Thread" in item_name
+        )
+
+        if is_vendor:
+            return {
+                "score": 100,
+                "tier": "Vendor Guaranteed",
+                "badge": "⚡ Vendor Fixed",
+                "active_quantity": qty,
+                "is_liquid_ah": False,
+                "recommended_exit": "Vendor",
+                "can_rely_on_ah": False
+            }
+
+        if is_reagent:
+            tier = "High Liquidity" if qty >= 20 else ("Moderate Liquidity" if qty > 0 else "Low Liquidity")
+            return {
+                "score": 95 if qty >= 20 else 75,
+                "tier": tier,
+                "badge": f"⚡ High ({qty:,} active)" if qty >= 20 else (f"🌊 Moderate ({qty} active)" if qty > 0 else "⚠️ 0 Active"),
+                "active_quantity": qty,
+                "is_liquid_ah": qty > 0,
+                "recommended_exit": "Sell on AH" if qty > 0 else "Stash in Bags",
+                "can_rely_on_ah": qty > 0
+            }
+
+        if is_bag or is_wand:
+            if qty >= 5:
+                return {
+                    "score": 90,
+                    "tier": "High Liquidity",
+                    "badge": f"⚡ High ({qty:,} active)",
+                    "active_quantity": qty,
+                    "is_liquid_ah": True,
+                    "recommended_exit": "Sell on AH",
+                    "can_rely_on_ah": True
+                }
+            elif qty > 0:
+                return {
+                    "score": 70,
+                    "tier": "Moderate Liquidity",
+                    "badge": f"🌊 Moderate ({qty} active)",
+                    "active_quantity": qty,
+                    "is_liquid_ah": True,
+                    "recommended_exit": "Sell on AH",
+                    "can_rely_on_ah": True
+                }
+            else:
+                return {
+                    "score": 40,
+                    "tier": "Low Liquidity",
+                    "badge": "⚠️ 0 Active Listings",
+                    "active_quantity": 0,
+                    "is_liquid_ah": False,
+                    "recommended_exit": "Keep / Equip" if is_bag else "Vendor",
+                    "can_rely_on_ah": False
+                }
+
+        # Crafted Armor / Wearable Gear (Belts, Robes, Boots, etc.)
+        if quality == "common":
+            return {
+                "score": 15,
+                "tier": "Illiquid (White Gear)",
+                "badge": "🏷️ Vendor Only (White Gear)",
+                "active_quantity": qty,
+                "is_liquid_ah": False,
+                "recommended_exit": "Vendor",
+                "can_rely_on_ah": False
+            }
+
+        if quality in ["uncommon", "rare"]:
+            if qty >= 20:
+                return {
+                    "score": 60,
+                    "tier": "Moderate Liquidity",
+                    "badge": f"🌊 Moderate ({qty} active)",
+                    "active_quantity": qty,
+                    "is_liquid_ah": True,
+                    "recommended_exit": "Sell on AH",
+                    "can_rely_on_ah": True
+                }
+            else:
+                return {
+                    "score": 30,
+                    "tier": "Low AH Velocity",
+                    "badge": f"🔮 Disenchant Safe ({qty} active AH)",
+                    "active_quantity": qty,
+                    "is_liquid_ah": False,
+                    "recommended_exit": "Disenchant",
+                    "can_rely_on_ah": False
+                }
+
+        return {
+            "score": 50,
+            "tier": "Standard",
+            "badge": f"{qty} active",
+            "active_quantity": qty,
+            "is_liquid_ah": qty > 0,
+            "recommended_exit": "Vendor",
+            "can_rely_on_ah": False
+        }
+
     def get_disenchant_shuffles(self, max_skill: int = 300) -> List[Dict[str, Any]]:
         """Finds all Tailoring recipes that can be disenchanted and calculates profitability."""
         shuffles = []
@@ -400,10 +529,17 @@ class CraftingEngine:
             net_de_profit = int(edv - craft_cost) if edv > 0 else 0
             craft_vs_buy_savings = int(ah_buyout - craft_cost) if ah_buyout > 0 else 0
 
+            liq = self.get_liquidity_profile(recipe["name"], recipe)
+
             # Determine best strategy recommendation
             recommendation = "Craft For Skill"
             if net_ah_profit > 0 and net_ah_profit >= net_de_profit:
-                recommendation = "Craft & Sell on AH"
+                if liq["can_rely_on_ah"]:
+                    recommendation = "Craft & Sell on AH"
+                elif is_green and net_de_profit > 0:
+                    recommendation = "Low AH Velocity (Disenchant)"
+                else:
+                    recommendation = "Low AH Velocity (Vendor / Use)"
             elif net_de_profit > 0 and net_de_profit > net_ah_profit:
                 recommendation = "Craft & Disenchant"
             elif ah_buyout > 0 and craft_cost < ah_buyout:
@@ -438,7 +574,8 @@ class CraftingEngine:
                 "net_de_profit": net_de_profit,
                 "craft_vs_buy_savings": craft_vs_buy_savings,
                 "roi_pct": roi_pct,
-                "recommendation": recommendation
+                "recommendation": recommendation,
+                "liquidity": liq
             })
 
         catalog.sort(key=lambda x: max(x["net_ah_profit"], x["net_de_profit"]), reverse=True)
@@ -561,7 +698,18 @@ class CraftingEngine:
                 vendor_val = r.get("vendor_price", 0)
 
                 is_bolt = r["name"] in bolt_to_cloth
-                salvage_val = max(edv, ah_val, vendor_val) if not is_bolt else self.get_price(r["name"])
+                cand_liq = self.get_liquidity_profile(r["name"], r)
+
+                # Realistic salvage value based on dynamic Blizzard AH liquidity:
+                if is_bolt:
+                    salvage_val = self.get_price(r["name"])
+                elif cand_liq["can_rely_on_ah"]:
+                    salvage_val = max(ah_val, edv, vendor_val)
+                elif is_green:
+                    salvage_val = max(edv, vendor_val)
+                else:
+                    salvage_val = vendor_val
+
                 net_cost = marginal_cost - salvage_val
 
                 expected_crafts_per_point = 1.0 / prob
@@ -679,6 +827,7 @@ class CraftingEngine:
             is_bolt = recipe["name"] in bolt_to_cloth
             item_ah_price = self.get_price(recipe["name"])
             vendor_unit = recipe.get("vendor_price", 0)
+            liq = self.get_liquidity_profile(recipe["name"], recipe)
             est_earnings = 0
             earnings_type = "None"
             earnings_desc = ""
@@ -693,15 +842,15 @@ class CraftingEngine:
                 earnings_type = "Reagent Stash"
                 earnings_desc = f"Stashed {units_produced}x in bags (Material value: ~{self.format_money_simple(stashed_val)})"
                 note = f"Kept {units_produced}x in bags for upcoming recipes"
-            elif (recipe.get("slot") == "Bag" or (item_ah_price * (1.0 - ah_cut) > vendor_unit and item_ah_price > 0)) and not best["is_green"]:
+            elif liq["can_rely_on_ah"] and item_ah_price * (1.0 - ah_cut) > max(vendor_unit, best["edv"]) and not best["is_green"]:
                 unit_ah_net = int(item_ah_price * (1.0 - ah_cut))
                 tot_ah = unit_ah_net * crafts_needed
                 est_earnings = tot_ah
                 total_tailor_sales_revenue += tot_ah
                 earnings_type = "AH Sale"
                 action_type = "Sell on AH"
-                earnings_desc = f"Sell on AH for ~{self.format_money_simple(tot_ah)} (apx ~{self.format_money_simple(unit_ah_net)} ea net)"
-                note = f"Sell on AH for ~{self.format_money_simple(unit_ah_net)} each"
+                earnings_desc = f"Sell on AH for ~{self.format_money_simple(tot_ah)} (apx ~{self.format_money_simple(unit_ah_net)} ea net &bull; {liq['badge']})"
+                note = f"Sell on AH for ~{self.format_money_simple(unit_ah_net)} each ({liq['badge']})"
             elif best["is_green"]:
                 tailored_greens.append({
                     "name": recipe["name"],
@@ -716,18 +865,18 @@ class CraftingEngine:
                 earnings_type = "Disenchant Value"
                 v_diff = edv_tot - tot_v
                 if tot_v > 0 and v_diff > 0:
-                    earnings_desc = f"Disenchant all {crafts_needed}x for ~{self.format_money_simple(edv_tot)} in mats (vs Vendor: {self.format_money_simple(tot_v)}, +{self.format_money_simple(v_diff)} gain)"
+                    earnings_desc = f"Disenchant all {crafts_needed}x for ~{self.format_money_simple(edv_tot)} in mats (vs Vendor: {self.format_money_simple(tot_v)}, +{self.format_money_simple(v_diff)} gain &bull; 0 AH Risk)"
                 else:
-                    earnings_desc = f"Disenchant all {crafts_needed}x for ~{self.format_money_simple(edv_tot)} in enchanting materials"
-                note = f"Disenchant all {crafts_needed}x for enchanting materials"
+                    earnings_desc = f"Disenchant all {crafts_needed}x for ~{self.format_money_simple(edv_tot)} in enchanting materials (0 AH Risk)"
+                note = f"Disenchant all {crafts_needed}x for enchanting materials (0 AH Risk)"
             else:
                 action_type = "Vendor" if vendor_unit > 0 else "Keep / Use"
                 tot_v = vendor_unit * crafts_needed
                 est_earnings = tot_v
                 total_tailor_sales_revenue += tot_v
                 earnings_type = "Vendor Sale" if vendor_unit > 0 else "Keep / Use"
-                earnings_desc = f"Vendor for {self.format_money_simple(tot_v)}" if vendor_unit > 0 else "Personal gear / craft use"
-                note = f"Vendor for {self.format_money_simple(tot_v)}" if vendor_unit > 0 else ""
+                earnings_desc = f"Vendor for {self.format_money_simple(tot_v)} (Guaranteed instant cash &bull; {liq['badge']})" if vendor_unit > 0 else "Personal gear / craft use"
+                note = f"Vendor for {self.format_money_simple(tot_v)} (Guaranteed instant cash)" if vendor_unit > 0 else ""
 
             net_copper = est_earnings - step_out_of_pocket
 
