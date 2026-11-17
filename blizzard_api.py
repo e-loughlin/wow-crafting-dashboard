@@ -89,7 +89,7 @@ class BlizzardClient:
             raise RuntimeError(f"Authentication failed: HTTP {e.code} - {err_body}")
 
     def fetch_auctions_raw(self) -> Dict[str, Any]:
-        """Fetch auction data for WoW Forever ruleset/house or standard realm."""
+        """Fetch both general equipment auctions and trade commodities for WoW Forever."""
         token = self.get_token()
         base_host = f"https://{self.region}.api.blizzard.com"
         headers = {
@@ -97,37 +97,47 @@ class BlizzardClient:
             "Battlenet-Namespace": self.namespace
         }
 
-        # Try ruleset endpoint first
-        candidate_urls = [
-            f"{base_host}/data/wow/ruleset/{self.ruleset_id}/auctions/{self.house_id}?namespace={self.namespace}&locale=en_US",
-            f"{base_host}/data/wow/ruleset/{self.ruleset_id}/auctions/?namespace={self.namespace}&locale=en_US",
-            f"{base_host}/data/wow/connected-realm/{self.ruleset_id}/auctions?namespace={self.namespace}&locale=en_US",
-            f"{base_host}/data/wow/auctions/commodities?namespace={self.namespace}&locale=en_US"
-        ]
+        all_auctions = []
+        errors = []
 
-        last_error = None
-        for url in candidate_urls:
+        # 1. Fetch Commodities (Cloth, Dust, Essences, Shards, Trade Goods)
+        com_url = f"{base_host}/data/wow/ruleset/{self.ruleset_id}/auctions/{self.house_id}/commodities?namespace={self.namespace}&locale=en_US"
+        try:
+            logger.info(f"Fetching commodities from: {com_url}")
+            req = urllib.request.Request(com_url, headers=headers, method="GET")
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                com_aucs = data.get("auctions", [])
+                all_auctions.extend(com_aucs)
+                logger.info(f"Loaded {len(com_aucs)} commodity listings.")
+        except Exception as e:
+            logger.warning(f"Could not fetch commodities: {e}")
+            errors.append(f"Commodities: {e}")
+
+        # 2. Fetch General Auctions (Armor, Weapons, Bags, Wands, Gear)
+        gen_urls = [
+            f"{base_host}/data/wow/ruleset/{self.ruleset_id}/auctions/{self.house_id}?namespace={self.namespace}&locale=en_US",
+            f"{base_host}/data/wow/connected-realm/{self.ruleset_id}/auctions?namespace={self.namespace}&locale=en_US"
+        ]
+        for url in gen_urls:
             try:
-                logger.info(f"Attempting auction fetch from: {url}")
+                logger.info(f"Fetching general auctions from: {url}")
                 req = urllib.request.Request(url, headers=headers, method="GET")
                 with urllib.request.urlopen(req, timeout=45) as resp:
                     data = json.loads(resp.read().decode("utf-8"))
-                    # If this is the ruleset auction index returning house references, follow first house
-                    if "auctions" in data and isinstance(data["auctions"], dict) and "href" in data["auctions"]:
-                        house_href = data["auctions"]["href"]
-                        req_house = urllib.request.Request(house_href, headers=headers, method="GET")
-                        with urllib.request.urlopen(req_house, timeout=45) as house_resp:
-                            return json.loads(house_resp.read().decode("utf-8"))
-                    return data
-            except urllib.error.HTTPError as e:
-                err_text = e.read().decode("utf-8", errors="ignore")
-                last_error = f"HTTP {e.code} on {url}: {err_text}"
-                logger.warning(last_error)
+                    gen_aucs = data.get("auctions", [])
+                    all_auctions.extend(gen_aucs)
+                    logger.info(f"Loaded {len(gen_aucs)} general auction listings.")
+                    break
             except Exception as e:
-                last_error = str(e)
                 logger.warning(f"Error fetching from {url}: {e}")
+                errors.append(str(e))
 
-        raise RuntimeError(f"Could not fetch auctions from Blizzard API. Last error: {last_error}")
+        if not all_auctions:
+            raise RuntimeError(f"Could not fetch auctions from Blizzard API. Errors: {'; '.join(errors)}")
+
+        logger.info(f"Total combined auctions loaded: {len(all_auctions)}")
+        return {"auctions": all_auctions}
 
     def process_auctions(self, raw_data: Dict[str, Any]) -> Dict[int, Dict[str, Any]]:
         """Processes raw Blizzard auction array into item summary dictionary."""

@@ -1024,11 +1024,65 @@
 
         const res = await resp.json();
         if (res.success) {
-          statusMsg.className = "mt-4 p-3 rounded-lg text-xs font-mono bg-emerald-950/60 border border-emerald-500/30 text-emerald-300 block";
-          statusMsg.textContent = `✓ ${res.message}`;
-          document.getElementById("header-status-text").textContent = `Blizzard Live (${res.updated_items} mats updated)`;
+          statusMsg.className = "mt-4 p-4 rounded-xl text-xs bg-slate-950 border border-emerald-500/40 text-slate-200 block shadow-xl";
+          
+          let itemsTableHtml = (res.updated_items || []).map(u => {
+            const priceDiff = u.new_price - u.old_price;
+            const diffBadge = priceDiff !== 0 
+              ? `<span class="text-[10px] font-mono ${priceDiff > 0 ? 'text-amber-400' : 'text-emerald-400'}">(${priceDiff > 0 ? '+' : ''}${formatMoney(priceDiff)})</span>`
+              : `<span class="text-[10px] text-slate-500 font-mono">(unchanged)</span>`;
+
+            return `
+              <tr class="border-b border-slate-900 hover:bg-slate-900/50">
+                <td class="py-1.5 px-3 font-semibold text-white">${u.name}</td>
+                <td class="py-1.5 px-2 text-slate-400">${u.category}</td>
+                <td class="py-1.5 px-2 text-right font-mono text-cyan-300 font-bold">${(u.quantity || 0).toLocaleString()}x</td>
+                <td class="py-1.5 px-3 text-right font-mono text-slate-400">${formatMoney(u.old_price)}</td>
+                <td class="py-1.5 px-3 text-right font-mono font-bold text-white">${formatMoney(u.new_price)}</td>
+                <td class="py-1.5 px-3 text-right">${diffBadge}</td>
+              </tr>
+            `;
+          }).join("");
+
+          statusMsg.innerHTML = `
+            <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-3">
+              <div>
+                <span class="font-bold text-emerald-400 text-sm flex items-center gap-1.5">
+                  <span>✓</span> Blizzard Live Sync Complete (${res.updated_count} Items Updated)
+                </span>
+                <span class="text-slate-400 text-[11px] block mt-0.5">Parsed ${res.total_ah_items.toLocaleString()} active marketplace auctions & commodities.</span>
+              </div>
+              <span class="text-[11px] bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2.5 py-1 rounded-full font-mono font-bold">100% Live</span>
+            </div>
+
+            <div class="max-h-64 overflow-y-auto border border-slate-800 rounded-lg">
+              <table class="w-full text-left text-xs">
+                <thead class="bg-slate-900 text-slate-400 sticky top-0 uppercase tracking-wider text-[10px]">
+                  <tr>
+                    <th class="py-2 px-3">Item Name</th>
+                    <th class="py-2 px-2">Category</th>
+                    <th class="py-2 px-2 text-right">Live AH Quantity</th>
+                    <th class="py-2 px-3 text-right">Previous Price</th>
+                    <th class="py-2 px-3 text-right">New Market Price</th>
+                    <th class="py-2 px-3 text-right">Difference</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-800/40">
+                  ${itemsTableHtml}
+                </tbody>
+              </table>
+            </div>
+
+            <div class="mt-3 pt-2 border-t border-slate-900 flex justify-between items-center text-[11px] text-slate-400">
+              <span>NPC Vendor Materials (${res.vendor_items ? res.vendor_items.length : 0} items) maintained at fixed vendor discount.</span>
+              <button onclick="document.getElementById('sync-status-msg').classList.add('hidden')" class="text-slate-400 hover:text-white underline">Close Breakdown</button>
+            </div>
+          `;
+
+          document.getElementById("header-status-text").textContent = `Blizzard Live (${res.updated_count} items live)`;
           loadPrices();
           runOptimization();
+          loadCatalog();
         } else {
           statusMsg.className = "mt-4 p-3 rounded-lg text-xs font-mono bg-rose-950/60 border border-rose-500/30 text-rose-300 block";
           statusMsg.textContent = `✗ Sync failed: ${res.message || res.error}`;

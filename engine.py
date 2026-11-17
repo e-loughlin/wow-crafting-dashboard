@@ -69,24 +69,70 @@ class CraftingEngine:
         with open(custom_price_path, "w", encoding="utf-8") as f:
             json.dump(self.prices, f, indent=2)
 
-    def apply_blizzard_prices(self, blizz_summary: Dict[int, Dict[str, Any]]) -> int:
-        """Updates internal prices from Blizzard API item summary."""
-        updated = 0
+    def apply_blizzard_prices(self, blizz_summary: Dict[Any, Dict[str, Any]]) -> Dict[str, Any]:
+        """Updates internal prices from Blizzard API item summary and returns detailed report."""
+        updated_list = []
+        vendor_list = []
+        unlisted_list = []
+
+        # Support both int and string keys for reliable lookup
+        summary_map = {}
+        for k, v in blizz_summary.items():
+            try:
+                summary_map[int(k)] = v
+            except Exception:
+                pass
+            summary_map[str(k)] = v
+
         for name, item_data in self.prices.items():
             iid = item_data.get("id")
-            if iid and iid in blizz_summary:
-                blizz_info = blizz_summary[iid]
-                # Use conservative market price
+            old_price = item_data.get("price", 0)
+
+            if item_data.get("is_vendor", False):
+                vendor_list.append({
+                    "name": name,
+                    "id": iid,
+                    "price": old_price,
+                    "category": item_data.get("category", "Vendor Reagent"),
+                    "note": "Fixed NPC merchant price"
+                })
+                continue
+
+            if iid and (iid in summary_map):
+                blizz_info = summary_map[iid]
                 new_price = blizz_info.get("market_price") or blizz_info.get("min_buyout")
                 if new_price and new_price > 0:
                     item_data["price"] = new_price
                     item_data["quantity"] = blizz_info.get("quantity", 0)
-                    updated += 1
-        
+                    updated_list.append({
+                        "name": name,
+                        "id": iid,
+                        "old_price": old_price,
+                        "new_price": new_price,
+                        "min_buyout": blizz_info.get("min_buyout", new_price),
+                        "median_buyout": blizz_info.get("median_buyout", new_price),
+                        "quantity": blizz_info.get("quantity", 0),
+                        "category": item_data.get("category", "Market Item")
+                    })
+            else:
+                unlisted_list.append({
+                    "name": name,
+                    "id": iid,
+                    "current_price": old_price,
+                    "category": item_data.get("category", "General"),
+                    "note": "No active AH listings right now"
+                })
+
         custom_price_path = os.path.join(self.data_dir, "custom_prices.json")
         with open(custom_price_path, "w", encoding="utf-8") as f:
             json.dump(self.prices, f, indent=2)
-        return updated
+
+        return {
+            "updated_count": len(updated_list),
+            "updated_items": updated_list,
+            "vendor_items": vendor_list,
+            "unlisted_items": unlisted_list
+        }
 
     def calculate_disenchant_value(self, ilvl: int, quality: str = "uncommon", item_type: str = "armor") -> Dict[str, Any]:
         """Calculates Expected Disenchant Value (EDV) and yields breakdown for an item."""

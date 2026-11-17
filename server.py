@@ -115,12 +115,15 @@ class DashboardRequestHandler(SimpleHTTPRequestHandler):
                     blizzard_client.save_config(payload)
                 raw_auctions = blizzard_client.fetch_auctions_raw()
                 summary = blizzard_client.process_auctions(raw_auctions)
-                updated_count = engine.apply_blizzard_prices(summary)
+                sync_report = engine.apply_blizzard_prices(summary)
                 self.send_json({
                     "success": True,
-                    "updated_items": updated_count,
+                    "updated_count": sync_report["updated_count"],
+                    "updated_items": sync_report["updated_items"],
+                    "vendor_items": sync_report["vendor_items"],
+                    "unlisted_items": sync_report["unlisted_items"],
                     "total_ah_items": len(summary),
-                    "message": f"Successfully synced with Blizzard API! Updated {updated_count} market prices."
+                    "message": f"Successfully synced with Blizzard API! Updated {sync_report['updated_count']} market prices with live commodities and auctions."
                 })
             except Exception as e:
                 logger.error(f"Blizzard sync failed: {e}", exc_info=True)
