@@ -437,8 +437,7 @@
     "id": 7047,
     "price": 3000,
     "is_vendor": false,
-    "category": "Crafted Armor",
-    "quantity": 1
+    "category": "Crafted Armor"
   },
   "Crimson Silk Vest": {
     "id": 7050,

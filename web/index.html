@@ -258,20 +258,21 @@
         </div>
       </div>
 
-      <!-- Shopping List & Disenchant Salvage Breakdown -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Shopping List, Accrued Intermediates & Disenchant Salvage Breakdown -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         
         <!-- Shopping List -->
         <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5">
-          <h3 class="font-warcraft text-sm font-bold text-slate-300 mb-3 flex items-center gap-2">
+          <h3 class="font-warcraft text-sm font-bold text-slate-300 mb-1 flex items-center gap-2">
             <span>🛒</span> Materials Shopping List
           </h3>
+          <p class="text-[11px] text-slate-400 mb-3">Raw farmable cloth & vendor items (zero pre-made bolts required).</p>
           <div class="overflow-x-auto">
             <table class="w-full text-xs text-left">
               <thead>
                 <tr class="text-slate-500 border-b border-slate-800 pb-2">
                   <th class="pb-2">Material</th>
-                  <th class="pb-2 text-right">Quantity</th>
+                  <th class="pb-2 text-right">Qty</th>
                   <th class="pb-2 text-right">Est. Cost</th>
                 </tr>
               </thead>
@@ -282,17 +283,41 @@
           </div>
         </div>
 
+        <!-- Accrued Intermediate Reagents (Bolts) -->
+        <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5">
+          <h3 class="font-warcraft text-sm font-bold text-slate-300 mb-1 flex items-center gap-2">
+            <span>🧵</span> Accrued Intermediate Bolts
+          </h3>
+          <p class="text-[11px] text-slate-400 mb-3">Crafted early for skillups, stashed in bags, and reused at 0c cost.</p>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs text-left">
+              <thead>
+                <tr class="text-slate-500 border-b border-slate-800 pb-2">
+                  <th class="pb-2">Bolt Type</th>
+                  <th class="pb-2 text-center">Crafted</th>
+                  <th class="pb-2 text-center">Reused</th>
+                  <th class="pb-2 text-right">Surplus</th>
+                </tr>
+              </thead>
+              <tbody id="accrued-list-body" class="divide-y divide-slate-800/50">
+                <!-- Accrued rows -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
         <!-- Surplus Reagents to Sell -->
         <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5">
-          <h3 class="font-warcraft text-sm font-bold text-slate-300 mb-3 flex items-center gap-2">
-            <span>💎</span> Disenchanted Surplus to Liquidate
+          <h3 class="font-warcraft text-sm font-bold text-slate-300 mb-1 flex items-center gap-2">
+            <span>💎</span> Surplus to Liquidate
           </h3>
+          <p class="text-[11px] text-slate-400 mb-3">Excess disenchanted dust/shards and unused bolts to sell on AH.</p>
           <div class="overflow-x-auto">
             <table class="w-full text-xs text-left">
               <thead>
                 <tr class="text-slate-500 border-b border-slate-800 pb-2">
                   <th class="pb-2">Reagent</th>
-                  <th class="pb-2 text-right">Surplus Units</th>
+                  <th class="pb-2 text-right">Surplus</th>
                   <th class="pb-2 text-right">Est. AH Sale</th>
                 </tr>
               </thead>
@@ -779,7 +804,27 @@
 
       data.tailor_plan.forEach(step => {
         const qualityClass = step.item_quality === 'uncommon' ? 'quality-uncommon' : (step.item_quality === 'rare' ? 'quality-rare' : 'text-slate-200');
-        const badgeColor = step.action.includes('Disenchant') ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/30' : 'bg-slate-800 text-slate-400 border-slate-700';
+        let badgeColor = 'bg-slate-800 text-slate-400 border-slate-700';
+        if (step.action.includes('Disenchant')) {
+          badgeColor = 'bg-emerald-500/10 text-emerald-400 border-emerald-500/30';
+        } else if (step.action.includes('Stash')) {
+          badgeColor = 'bg-amber-500/10 text-amber-300 border-amber-500/30';
+        }
+
+        let costText = step.total_copper > 0 
+          ? `Out-of-pocket: ${formatMoney(step.total_copper)}` 
+          : `<span class="text-emerald-400 font-medium">0c (Reused Inventory Bolts)</span>`;
+
+        let subBadges = '';
+        if (step.consumed_from_inventory && step.consumed_from_inventory.length > 0) {
+          const invList = step.consumed_from_inventory.map(c => `${c.count}x ${c.item}`).join(', ');
+          subBadges += `<div class="text-sky-400 text-[11px] mt-0.5 flex items-center gap-1"><span>📦</span> Reused ${invList} from bags (0c cloth cost)</div>`;
+        }
+        if (step.action.includes('Stash')) {
+          subBadges += `<div class="text-amber-400/90 text-[11px] mt-0.5 flex items-center gap-1"><span>✨</span> ${step.note || 'Stashed in bags to supply upcoming recipes'}</div>`;
+        } else if (step.note && !step.action.includes('Disenchant')) {
+          subBadges += `<div class="text-slate-500 text-[11px] mt-0.5">${step.note}</div>`;
+        }
 
         const row = document.createElement("div");
         row.className = "p-3 bg-slate-950/60 rounded-xl border border-slate-800/80 flex items-center justify-between text-xs";
@@ -790,10 +835,11 @@
               <span class="font-semibold ${qualityClass}">${step.recipe_name}</span>
             </div>
             <div class="text-slate-400 text-[11px] mt-1">
-              Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span> &bull; Total: ${formatMoney(step.total_copper)}
+              Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span> &bull; ${costText}
             </div>
+            ${subBadges}
           </div>
-          <span class="px-2 py-0.5 rounded border text-[11px] font-medium ${badgeColor}">${step.action}</span>
+          <span class="px-2 py-0.5 rounded border text-[11px] font-medium whitespace-nowrap ml-2 ${badgeColor}">${step.action}</span>
         `;
         tList.appendChild(row);
       });
@@ -842,11 +888,33 @@
         sBody.appendChild(tr);
       }
 
+      // Render Accrued Intermediate Materials (Bolts)
+      const aBody = document.getElementById("accrued-list-body");
+      if (aBody) {
+        aBody.innerHTML = "";
+        if (!data.accrued_intermediates || data.accrued_intermediates.length === 0) {
+          aBody.innerHTML = `<tr><td colspan="4" class="py-3 text-center text-slate-500">No intermediate reagents tracked.</td></tr>`;
+        } else {
+          data.accrued_intermediates.forEach(item => {
+            const tr = document.createElement("tr");
+            tr.innerHTML = `
+              <td class="py-2 text-amber-300 font-medium">${item.item}</td>
+              <td class="py-2 text-center font-mono text-slate-300">${item.crafted}x</td>
+              <td class="py-2 text-center font-mono text-emerald-400 font-bold">${item.reused}x</td>
+              <td class="py-2 text-right font-mono ${item.surplus > 0 ? 'text-amber-400 font-bold' : 'text-slate-500'}">
+                ${item.surplus > 0 ? `+${item.surplus}x` : '0x'}
+              </td>
+            `;
+            aBody.appendChild(tr);
+          });
+        }
+      }
+
       // Render Surplus Mats
       const surBody = document.getElementById("surplus-list-body");
       surBody.innerHTML = "";
       if (data.surplus_mats.length === 0) {
-        surBody.innerHTML = `<tr><td colspan="3" class="py-3 text-center text-slate-500">All disenchanted reagents consumed in enchanting skillups.</td></tr>`;
+        surBody.innerHTML = `<tr><td colspan="3" class="py-3 text-center text-slate-500">All reagents consumed in enchanting skillups.</td></tr>`;
       } else {
         data.surplus_mats.forEach(sm => {
           const tr = document.createElement("tr");

@@ -53,6 +53,19 @@ class CraftingEngine:
             except Exception:
                 pass
 
+    @staticmethod
+    def format_money_simple(copper: int) -> str:
+        if copper <= 0:
+            return "0c"
+        g = copper // 10000
+        s = (copper % 10000) // 100
+        c = copper % 100
+        parts = []
+        if g > 0: parts.append(f"{g}g")
+        if s > 0 or g > 0: parts.append(f"{s}s")
+        if c > 0 or not parts: parts.append(f"{c}c")
+        return " ".join(parts)
+
     def get_price(self, item_name: str) -> int:
         """Returns price in copper for a given item name."""
         if item_name in self.prices:
@@ -374,7 +387,19 @@ class CraftingEngine:
         tailored_greens = []
         shopping_tailoring: Dict[str, int] = {}
 
-        # 1. Tailoring Path Planner
+        # Intermediate crafted reagents inventory (Bolts, etc.)
+        bolt_to_cloth = {
+            "Bolt of Linen Cloth": ("Linen Cloth", 2, 70),
+            "Bolt of Woolen Cloth": ("Wool Cloth", 3, 50),
+            "Bolt of Silk Cloth": ("Silk Cloth", 4, 100),
+            "Bolt of Mageweave": ("Mageweave Cloth", 4, 60),
+            "Bolt of Runecloth": ("Runecloth", 5, 80)
+        }
+        reagent_inventory: Dict[str, int] = {}
+        total_reagents_crafted: Dict[str, int] = {}
+        total_reagents_consumed: Dict[str, int] = {}
+
+        # 1. Tailoring Path Planner with Accrual & Intermediate Inventory
         while current_tailor < tailor_target:
             candidates = [
                 r for r in self.tailoring_recipes
@@ -391,37 +416,58 @@ class CraftingEngine:
                 if prob <= 0.0 or current_tailor >= r.get("grey", 0):
                     continue
 
-                cost, _ = self.calculate_craft_cost(r)
+                # Calculate marginal out-of-pocket cost per craft using current inventory
+                marginal_cost = 0
+                for rg in r.get("reagents", []):
+                    rg_name = rg["item"]
+                    rg_count = rg["count"]
+                    avail = reagent_inventory.get(rg_name, 0)
+                    from_inv = min(avail, rg_count)
+                    deficit = rg_count - from_inv
+                    if deficit > 0:
+                        if rg_name in bolt_to_cloth:
+                            raw_cloth, mult, _ = bolt_to_cloth[rg_name]
+                            marginal_cost += (deficit * mult) * self.get_price(raw_cloth)
+                        else:
+                            marginal_cost += deficit * self.get_price(rg_name)
+
                 is_green = r.get("quality") in ["uncommon", "rare"]
                 edv = self.calculate_disenchant_value(r.get("ilvl", 0), r.get("quality", "common"), "armor")["edv"] if is_green else 0
                 ah_val = int(self.get_price(r["name"]) * (1.0 - ah_cut))
                 vendor_val = r.get("vendor_price", 0)
 
-                salvage_val = max(edv, ah_val, vendor_val)
-                net_cost = cost - salvage_val
+                is_bolt = r["name"] in bolt_to_cloth
+                salvage_val = max(edv, ah_val, vendor_val) if not is_bolt else self.get_price(r["name"])
+                net_cost = marginal_cost - salvage_val
 
                 expected_crafts_per_point = 1.0 / prob
                 eff_cost_per_point = net_cost * expected_crafts_per_point
 
-                # Bolts are foundational: always prioritize if orange or yellow
-                if r["name"].startswith("Bolt of ") and prob >= 0.50:
-                    eff_cost_per_point -= 500
+                # Intelligent upfront bolt crafting bonus:
+                if is_bolt and prob >= 0.50:
+                    target = bolt_to_cloth[r["name"]][2]
+                    cur_b = reagent_inventory.get(r["name"], 0)
+                    if cur_b < target:
+                        eff_cost_per_point -= 4000
+                    else:
+                        eff_cost_per_point -= 1500
 
                 # Strongly penalize green recipes if reliable orange/yellow recipes exist
                 if prob < 0.50 and has_orange_or_yellow:
-                    eff_cost_per_point += 2000
+                    eff_cost_per_point += 2500
 
                 # Preference bonus for disenchantable greens to fuel Enchanting
                 if policy in ["balanced_profit", "self_sustaining"] and is_green and prob >= 0.50:
-                    eff_cost_per_point -= 200
+                    eff_cost_per_point -= 300
 
                 scored_candidates.append({
                     "recipe": r,
-                    "cost": cost,
+                    "marginal_cost": marginal_cost,
                     "salvage_val": salvage_val,
                     "edv": edv,
                     "eff_cost_per_point": eff_cost_per_point,
                     "is_green": is_green,
+                    "is_bolt": is_bolt,
                     "prob": prob
                 })
 
@@ -442,28 +488,63 @@ class CraftingEngine:
 
             max_points = min(tailor_target - current_tailor, 10)
             points_to_do = min(max_points, limit - current_tailor)
-            # HARD CAP: Can NEVER skill up past grey!
             points_to_do = min(points_to_do, recipe.get("grey", 300) - current_tailor)
             points_to_do = max(1, points_to_do)
 
             crafts_needed = int(math.ceil(points_to_do / best["prob"]))
-            step_cost = best["cost"] * crafts_needed
-            total_tailor_cost += step_cost
+            
+            step_out_of_pocket = 0
+            consumed_this_step = []
+            bought_this_step = []
 
-            # Tally reagents
             for rg in recipe.get("reagents", []):
-                shopping_tailoring[rg["item"]] = shopping_tailoring.get(rg["item"], 0) + (rg["count"] * crafts_needed)
+                rg_name = rg["item"]
+                tot_needed = rg["count"] * crafts_needed
+                avail = reagent_inventory.get(rg_name, 0)
+                from_inv = min(avail, tot_needed)
+                deficit = tot_needed - from_inv
 
-            # Record green items created
-            if best["is_green"]:
+                if from_inv > 0:
+                    reagent_inventory[rg_name] = avail - from_inv
+                    total_reagents_consumed[rg_name] = total_reagents_consumed.get(rg_name, 0) + from_inv
+                    consumed_this_step.append({"item": rg_name, "count": from_inv})
+
+                if deficit > 0:
+                    if rg_name in bolt_to_cloth:
+                        raw_cloth, mult, _ = bolt_to_cloth[rg_name]
+                        cloth_count = deficit * mult
+                        shopping_tailoring[raw_cloth] = shopping_tailoring.get(raw_cloth, 0) + cloth_count
+                        cost_def = cloth_count * self.get_price(raw_cloth)
+                        step_out_of_pocket += cost_def
+                        bought_this_step.append({"item": raw_cloth, "count": cloth_count, "cost": cost_def})
+                    else:
+                        shopping_tailoring[rg_name] = shopping_tailoring.get(rg_name, 0) + deficit
+                        cost_def = deficit * self.get_price(rg_name)
+                        step_out_of_pocket += cost_def
+                        bought_this_step.append({"item": rg_name, "count": deficit, "cost": cost_def})
+
+            total_tailor_cost += step_out_of_pocket
+
+            # Check if this recipe produces intermediate reagents (bolts)
+            is_bolt = recipe["name"] in bolt_to_cloth
+            if is_bolt:
+                units_produced = crafts_needed * recipe.get("yield_count", 1)
+                reagent_inventory[recipe["name"]] = reagent_inventory.get(recipe["name"], 0) + units_produced
+                total_reagents_crafted[recipe["name"]] = total_reagents_crafted.get(recipe["name"], 0) + units_produced
+                action_type = "Stash in Bags (Crafted Reagent)"
+                note = f"Kept {units_produced}x in bags for upcoming recipes"
+            elif best["is_green"]:
                 tailored_greens.append({
                     "name": recipe["name"],
                     "ilvl": recipe.get("ilvl", 15),
                     "quality": recipe.get("quality", "uncommon"),
                     "count": crafts_needed
                 })
-
-            action_type = "Disenchant for Mats" if best["is_green"] else ("Vendor" if recipe.get("vendor_price", 0) > 0 else "Keep / Use")
+                action_type = "Disenchant for Mats"
+                note = f"Disenchant all {crafts_needed}x for enchanting materials"
+            else:
+                action_type = "Vendor" if recipe.get("vendor_price", 0) > 0 else "Keep / Use"
+                note = f"Vendor for {self.format_money_simple(recipe.get('vendor_price', 0) * crafts_needed)}" if recipe.get("vendor_price", 0) > 0 else ""
 
             tailor_plan.append({
                 "from_skill": current_tailor,
@@ -471,8 +552,11 @@ class CraftingEngine:
                 "recipe_name": recipe["name"],
                 "crafts": crafts_needed,
                 "item_quality": recipe.get("quality", "common"),
-                "total_copper": step_cost,
+                "total_copper": step_out_of_pocket,
                 "action": action_type,
+                "note": note,
+                "consumed_from_inventory": consumed_this_step,
+                "bought_from_vendor_or_ah": bought_this_step,
                 "edv_each": best["edv"]
             })
 
@@ -612,9 +696,34 @@ class CraftingEngine:
                     "total_revenue": rev
                 })
 
+        # 5. Track Intermediate Reagents Accrued & Reused (Bolts)
+        accrued_intermediates = []
+        surplus_bolt_revenue = 0
+        for b_name in bolt_to_cloth:
+            cr = total_reagents_crafted.get(b_name, 0)
+            co = total_reagents_consumed.get(b_name, 0)
+            surplus = reagent_inventory.get(b_name, 0)
+            s_val = surplus * int(self.get_price(b_name) * (1.0 - ah_cut)) if surplus > 0 else 0
+            surplus_bolt_revenue += s_val
+            if surplus > 0:
+                surplus_mats.append({
+                    "item": b_name,
+                    "count": surplus,
+                    "unit_price": self.get_price(b_name),
+                    "total_revenue": s_val
+                })
+            if cr > 0 or co > 0:
+                accrued_intermediates.append({
+                    "item": b_name,
+                    "crafted": cr,
+                    "reused": co,
+                    "surplus": surplus,
+                    "surplus_value": s_val
+                })
+
         # Financial Summary
         total_expenses = total_tailor_cost + total_enchant_extra_cost
-        total_revenue = total_wand_ah_revenue + excess_mats_revenue
+        total_revenue = total_wand_ah_revenue + excess_mats_revenue + surplus_bolt_revenue
         net_profit_loss = total_revenue - total_expenses
 
         return {
@@ -624,6 +733,7 @@ class CraftingEngine:
             "enchant_plan": enchant_plan,
             "tailored_greens": tailored_greens,
             "surplus_mats": surplus_mats,
+            "accrued_intermediates": accrued_intermediates,
             "shopping_tailoring": shopping_tailoring,
             "shopping_enchanting": shopping_enchanting,
             "finances": {
@@ -631,7 +741,7 @@ class CraftingEngine:
                 "enchanting_deficit_cost": total_enchant_extra_cost,
                 "total_investment": total_expenses,
                 "wand_ah_revenue": total_wand_ah_revenue,
-                "surplus_mats_revenue": excess_mats_revenue,
+                "surplus_mats_revenue": excess_mats_revenue + surplus_bolt_revenue,
                 "total_revenue": total_revenue,
                 "net_profit_loss": net_profit_loss,
                 "is_profitable": net_profit_loss > 0
