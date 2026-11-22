@@ -97,6 +97,13 @@ class CraftingEngine:
                     curr["ah_revenue"] += s.get("ah_revenue", 0)
 
                 # Merge bought_from_vendor_or_ah
+                cloth_to_bolt = {
+                    "Linen Cloth": ("Bolt of Linen Cloth", 2),
+                    "Wool Cloth": ("Bolt of Woolen Cloth", 3),
+                    "Silk Cloth": ("Bolt of Silk Cloth", 4),
+                    "Mageweave Cloth": ("Bolt of Mageweave", 5),
+                    "Runecloth": ("Bolt of Runecloth", 5)
+                }
                 b_map = {b["item"]: b for b in curr.get("bought_from_vendor_or_ah", [])}
                 for b in s.get("bought_from_vendor_or_ah", []):
                     it = b["item"]
@@ -105,6 +112,11 @@ class CraftingEngine:
                         b_map[it]["cost"] += b["cost"]
                     else:
                         b_map[it] = copy.deepcopy(b)
+                for it, b_entry in b_map.items():
+                    if it in cloth_to_bolt:
+                        b_name, mult = cloth_to_bolt[it]
+                        b_count = b_entry["count"] // mult
+                        b_entry["note"] = f"Crafts {b_count}x {b_name}"
                 curr["bought_from_vendor_or_ah"] = list(b_map.values())
 
                 # Merge consumed_from_inventory
@@ -151,6 +163,8 @@ class CraftingEngine:
                         curr["earnings_desc"] = f"Disenchant all {curr['crafts']}x for ~{CraftingEngine.format_money_simple(edv_tot)} in enchanting materials"
                 elif e_type == "Reagent Stash":
                     curr["earnings_desc"] = f"Stashed {curr['crafts']}x in bags for upcoming recipes"
+                else:
+                    curr["earnings_desc"] = curr.get("earnings_desc", "")
 
                 if curr.get("action") == "Stash in Bags (Crafted Reagent)":
                     curr["note"] = f"Kept {curr['crafts']}x in bags for upcoming recipes"

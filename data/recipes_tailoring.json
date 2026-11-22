@@ -41,7 +41,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 5,
+    "ilvl": 0,
     "slot": "Shirts",
     "vendor_price": 50
   },
@@ -68,7 +68,7 @@
     "yield_count": 1,
     "ilvl": 5,
     "slot": "Back",
-    "vendor_price": 50
+    "vendor_price": 300
   },
   {
     "id": 12044,
@@ -93,7 +93,7 @@
     "yield_count": 1,
     "ilvl": 5,
     "slot": "Legs",
-    "vendor_price": 50
+    "vendor_price": 500
   },
   {
     "id": 2393,
@@ -120,7 +120,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 5,
+    "ilvl": 0,
     "slot": "Shirts",
     "vendor_price": 50
   },
@@ -145,7 +145,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 10,
+    "ilvl": 0,
     "slot": "Bag",
     "vendor_price": 50
   },
@@ -170,7 +170,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 10,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -197,7 +197,7 @@
     "yield_count": 1,
     "ilvl": 15,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 900
   },
   {
     "id": 8776,
@@ -222,7 +222,7 @@
     "yield_count": 1,
     "ilvl": 8,
     "slot": "Waist",
-    "vendor_price": 25
+    "vendor_price": 300
   },
   {
     "id": 1263425,
@@ -245,7 +245,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 25,
+    "ilvl": 0,
     "slot": "Other",
     "vendor_price": 50
   },
@@ -270,7 +270,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 25,
+    "ilvl": 0,
     "slot": "Camp",
     "vendor_price": 50
   },
@@ -301,7 +301,7 @@
     "yield_count": 1,
     "ilvl": 9,
     "slot": "Feet",
-    "vendor_price": 35
+    "vendor_price": 405
   },
   {
     "id": 2394,
@@ -328,7 +328,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 30,
+    "ilvl": 0,
     "slot": "Shirts",
     "vendor_price": 50
   },
@@ -355,7 +355,7 @@
     "yield_count": 1,
     "ilvl": 30,
     "slot": "Legs",
-    "vendor_price": 50
+    "vendor_price": 1800
   },
   {
     "id": 7623,
@@ -380,7 +380,7 @@
     "yield_count": 1,
     "ilvl": 30,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 1800
   },
   {
     "id": 3840,
@@ -405,7 +405,7 @@
     "yield_count": 1,
     "ilvl": 12,
     "slot": "Hands",
-    "vendor_price": 40
+    "vendor_price": 540
   },
   {
     "id": 2389,
@@ -434,7 +434,7 @@
     "yield_count": 1,
     "ilvl": 15,
     "slot": "Chest",
-    "vendor_price": 75
+    "vendor_price": 900
   },
   {
     "id": 2392,
@@ -461,7 +461,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 30,
+    "ilvl": 0,
     "slot": "Shirts",
     "vendor_price": 50
   },
@@ -496,7 +496,7 @@
     "yield_count": 1,
     "ilvl": 30,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 1800
   },
   {
     "id": 7624,
@@ -525,7 +525,7 @@
     "yield_count": 1,
     "ilvl": 30,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 1800
   },
   {
     "id": 3841,
@@ -554,7 +554,7 @@
     "yield_count": 1,
     "ilvl": 40,
     "slot": "Wrist",
-    "vendor_price": 50
+    "vendor_price": 1200
   },
   {
     "id": 2397,
@@ -579,7 +579,7 @@
     "yield_count": 1,
     "ilvl": 15,
     "slot": "Back",
-    "vendor_price": 80
+    "vendor_price": 450
   },
   {
     "id": 2395,
@@ -608,7 +608,7 @@
     "yield_count": 1,
     "ilvl": 45,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 2700
   },
   {
     "id": 2396,
@@ -635,7 +635,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 45,
+    "ilvl": 0,
     "slot": "Shirts",
     "vendor_price": 50
   },
@@ -666,7 +666,7 @@
     "yield_count": 1,
     "ilvl": 45,
     "slot": "Feet",
-    "vendor_price": 50
+    "vendor_price": 2025
   },
   {
     "id": 3842,
@@ -691,7 +691,7 @@
     "yield_count": 1,
     "ilvl": 50,
     "slot": "Legs",
-    "vendor_price": 50
+    "vendor_price": 3000
   },
   {
     "id": 6686,
@@ -718,7 +718,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 55,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -768,7 +768,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 15,
+    "ilvl": 0,
     "slot": "Bag",
     "vendor_price": 100
   },
@@ -820,7 +820,7 @@
     "yield_count": 1,
     "ilvl": 60,
     "slot": "Feet",
-    "vendor_price": 50
+    "vendor_price": 2700
   },
   {
     "id": 2402,
@@ -845,7 +845,7 @@
     "yield_count": 1,
     "ilvl": 19,
     "slot": "Back",
-    "vendor_price": 40
+    "vendor_price": 570
   },
   {
     "id": 2399,
@@ -874,7 +874,7 @@
     "yield_count": 1,
     "ilvl": 65,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 3900
   },
   {
     "id": 3843,
@@ -899,7 +899,7 @@
     "yield_count": 1,
     "ilvl": 65,
     "slot": "Hands",
-    "vendor_price": 50
+    "vendor_price": 2925
   },
   {
     "id": 1257017,
@@ -926,7 +926,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 75,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -955,9 +955,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 75,
+    "ilvl": 17,
     "slot": "Back",
-    "vendor_price": 50
+    "vendor_price": 510
   },
   {
     "id": 2401,
@@ -986,7 +986,7 @@
     "yield_count": 1,
     "ilvl": 17,
     "slot": "Feet",
-    "vendor_price": 95
+    "vendor_price": 765
   },
   {
     "id": 3758,
@@ -1013,7 +1013,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 15,
+    "ilvl": 0,
     "slot": "Bag",
     "vendor_price": 100
   },
@@ -1042,7 +1042,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 20,
+    "ilvl": 0,
     "slot": "Shirt",
     "vendor_price": 100
   },
@@ -1121,9 +1121,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 90,
+    "ilvl": 20,
     "slot": "Legs",
-    "vendor_price": 50
+    "vendor_price": 1200
   },
   {
     "id": 3866,
@@ -1150,7 +1150,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 90,
+    "ilvl": 0,
     "slot": "Shirts",
     "vendor_price": 50
   },
@@ -1179,9 +1179,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 90,
+    "ilvl": 20,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 1200
   },
   {
     "id": 6688,
@@ -1208,7 +1208,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 95,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -1262,9 +1262,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 105,
+    "ilvl": 23,
     "slot": "Feet",
-    "vendor_price": 50
+    "vendor_price": 1035
   },
   {
     "id": 3852,
@@ -1291,9 +1291,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 110,
+    "ilvl": 24,
     "slot": "Hands",
-    "vendor_price": 50
+    "vendor_price": 1080
   },
   {
     "id": 6690,
@@ -1320,9 +1320,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 115,
+    "ilvl": 25,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 1500
   },
   {
     "id": 8758,
@@ -1349,9 +1349,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 120,
+    "ilvl": 26,
     "slot": "Legs",
-    "vendor_price": 50
+    "vendor_price": 1560
   },
   {
     "id": 8760,
@@ -1411,7 +1411,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 130,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -1465,7 +1465,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 130,
+    "ilvl": 0,
     "slot": "Shirts",
     "vendor_price": 50
   },
@@ -1490,9 +1490,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 130,
+    "ilvl": 27,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 1620
   },
   {
     "id": 3813,
@@ -1519,7 +1519,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 25,
+    "ilvl": 0,
     "slot": "Bag",
     "vendor_price": 300
   },
@@ -1548,7 +1548,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 140,
+    "ilvl": 0,
     "slot": "Shirts",
     "vendor_price": 50
   },
@@ -1577,9 +1577,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 140,
+    "ilvl": 29,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 1740
   },
   {
     "id": 3865,
@@ -1627,7 +1627,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 145,
+    "ilvl": 0,
     "slot": "Shirts",
     "vendor_price": 50
   },
@@ -1664,9 +1664,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 145,
+    "ilvl": 30,
     "slot": "Waist",
-    "vendor_price": 50
+    "vendor_price": 900
   },
   {
     "id": 8786,
@@ -1726,9 +1726,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 145,
+    "ilvl": 30,
     "slot": "Waist",
-    "vendor_price": 50
+    "vendor_price": 900
   },
   {
     "id": 6693,
@@ -1759,7 +1759,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 145,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -1817,9 +1817,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 150,
+    "ilvl": 31,
     "slot": "Shoulder",
-    "vendor_price": 50
+    "vendor_price": 1395
   },
   {
     "id": 8791,
@@ -1875,7 +1875,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 155,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -1904,9 +1904,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 155,
+    "ilvl": 32,
     "slot": "Back",
-    "vendor_price": 50
+    "vendor_price": 960
   },
   {
     "id": 8770,
@@ -1945,9 +1945,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 160,
+    "ilvl": 33,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 1980
   },
   {
     "id": 8799,
@@ -2024,9 +2024,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 175,
+    "ilvl": 36,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 2160
   },
   {
     "id": 12050,
@@ -2049,9 +2049,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 180,
+    "ilvl": 37,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 2220
   },
   {
     "id": 8804,
@@ -2090,9 +2090,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 180,
+    "ilvl": 37,
     "slot": "Hands",
-    "vendor_price": 50
+    "vendor_price": 1665
   },
   {
     "id": 12052,
@@ -2119,9 +2119,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 180,
+    "ilvl": 37,
     "slot": "Legs",
-    "vendor_price": 50
+    "vendor_price": 2220
   },
   {
     "id": 12061,
@@ -2148,7 +2148,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 185,
+    "ilvl": 0,
     "slot": "Shirts",
     "vendor_price": 50
   },
@@ -2173,9 +2173,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 185,
+    "ilvl": 38,
     "slot": "Hands",
-    "vendor_price": 50
+    "vendor_price": 1710
   },
   {
     "id": 12060,
@@ -2231,9 +2231,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 185,
+    "ilvl": 38,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 2280
   },
   {
     "id": 1257443,
@@ -2264,7 +2264,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 195,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -2318,9 +2318,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 195,
+    "ilvl": 39,
     "slot": "Head",
-    "vendor_price": 50
+    "vendor_price": 1755
   },
   {
     "id": 12074,
@@ -2372,9 +2372,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 195,
+    "ilvl": 39,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 2340
   },
   {
     "id": 12067,
@@ -2405,9 +2405,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 195,
+    "ilvl": 39,
     "slot": "Hands",
-    "vendor_price": 50
+    "vendor_price": 1755
   },
   {
     "id": 12070,
@@ -2438,9 +2438,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 195,
+    "ilvl": 39,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 2340
   },
   {
     "id": 27658,
@@ -2467,7 +2467,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 195,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -2492,7 +2492,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 195,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -2550,9 +2550,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 195,
+    "ilvl": 39,
     "slot": "Hands",
-    "vendor_price": 50
+    "vendor_price": 1755
   },
   {
     "id": 12077,
@@ -2583,9 +2583,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 200,
+    "ilvl": 40,
     "slot": "Chest",
-    "vendor_price": 50
+    "vendor_price": 2400
   },
   {
     "id": 12079,
@@ -2612,7 +2612,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 200,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -2641,9 +2641,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 200,
+    "ilvl": 40,
     "slot": "Shoulder",
-    "vendor_price": 50
+    "vendor_price": 1800
   },
   {
     "id": 12088,
@@ -2674,9 +2674,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 205,
+    "ilvl": 41,
     "slot": "Feet",
-    "vendor_price": 50
+    "vendor_price": 1845
   },
   {
     "id": 12082,
@@ -2707,9 +2707,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 205,
+    "ilvl": 41,
     "slot": "Feet",
-    "vendor_price": 50
+    "vendor_price": 1845
   },
   {
     "id": 18401,
@@ -2769,9 +2769,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 210,
+    "ilvl": 42,
     "slot": "Head",
-    "vendor_price": 50
+    "vendor_price": 1890
   },
   {
     "id": 18402,
@@ -2831,7 +2831,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 52,
+    "ilvl": 0,
     "slot": "Bag",
     "vendor_price": 1000
   },
@@ -2864,7 +2864,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 220,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -2897,7 +2897,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 220,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -2959,7 +2959,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 235,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -2988,7 +2988,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 235,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -3133,7 +3133,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 250,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -3166,7 +3166,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 260,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -3207,7 +3207,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 60,
+    "ilvl": 0,
     "slot": "Bag",
     "vendor_price": 3000
   },
@@ -3248,7 +3248,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 260,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -3281,7 +3281,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 260,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -3306,7 +3306,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 305,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -3351,7 +3351,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 305,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -3396,7 +3396,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 305,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   },
@@ -3433,7 +3433,7 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 305,
+    "ilvl": 0,
     "slot": "Bags",
     "vendor_price": 50
   }
