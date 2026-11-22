@@ -1,0 +1,6322 @@
+[
+  {
+    "id": 7418,
+    "name": "Enchant Bracer - Inferior Stamina",
+    "group": "Bracer",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      20,
+      20,
+      22,
+      25
+    ],
+    "reagents": [
+      [
+        247786,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7766,
+    "name": "Enchant Bracer - Minor Spirit",
+    "group": "Bracer",
+    "made": 6344,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      60,
+      105,
+      125,
+      145
+    ],
+    "reagents": [
+      [
+        10938,
+        1
+      ]
+    ],
+    "source": "Drop: Mugglefin",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248458,
+    "name": "Enchant Bracer - Minor Intellect",
+    "group": "Bracer",
+    "made": 249474,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      70,
+      110,
+      130,
+      150
+    ],
+    "reagents": [
+      [
+        10938,
+        1
+      ]
+    ],
+    "source": "Drop: Vile Fin Tidehunter",
+    "unconfirmed": false
+  },
+  {
+    "id": 7428,
+    "name": "Enchant Bracer - Minor Deflect",
+    "group": "Bracer",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      20,
+      80,
+      100,
+      120
+    ],
+    "reagents": [
+      [
+        10938,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7782,
+    "name": "Enchant Bracer - Minor Strength",
+    "group": "Bracer",
+    "made": 6347,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      80,
+      115,
+      135,
+      155
+    ],
+    "reagents": [
+      [
+        10940,
+        3
+      ]
+    ],
+    "source": "Drop: Wild Buck",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248459,
+    "name": "Enchant Bracer - Minor Healing Power",
+    "group": "Bracer",
+    "made": 249475,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      90,
+      120,
+      140,
+      160
+    ],
+    "reagents": [
+      [
+        10938,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 7457,
+    "name": "Enchant Bracer - Minor Stamina",
+    "group": "Bracer",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      50,
+      100,
+      120,
+      140
+    ],
+    "reagents": [
+      [
+        10940,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7779,
+    "name": "Enchant Bracer - Minor Agility",
+    "group": "Bracer",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      80,
+      115,
+      135,
+      155
+    ],
+    "reagents": [
+      [
+        10940,
+        1
+      ],
+      [
+        10938,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7859,
+    "name": "Enchant Bracer - Lesser Spirit",
+    "group": "Bracer",
+    "made": 6375,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      120,
+      145,
+      165,
+      185
+    ],
+    "reagents": [
+      [
+        10998,
+        1
+      ]
+    ],
+    "source": "Drop: Azzere the Skyblade",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248460,
+    "name": "Enchant Bracer - Lesser Agility",
+    "group": "Bracer",
+    "made": 249486,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      140,
+      165,
+      185,
+      205
+    ],
+    "reagents": [
+      [
+        11134,
+        1
+      ]
+    ],
+    "source": "Vendor: Gorhak",
+    "unconfirmed": false
+  },
+  {
+    "id": 13536,
+    "name": "Enchant Bracer - Lesser Strength",
+    "group": "Bracer",
+    "made": 11101,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      165,
+      185,
+      205
+    ],
+    "reagents": [
+      [
+        11083,
+        1
+      ]
+    ],
+    "source": "Vendor: Dalria +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 13501,
+    "name": "Enchant Bracer - Lesser Stamina",
+    "group": "Bracer",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      130,
+      155,
+      175,
+      195
+    ],
+    "reagents": [
+      [
+        11083,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13646,
+    "name": "Enchant Bracer - Lesser Deflection",
+    "group": "Bracer",
+    "made": 11163,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      170,
+      190,
+      210,
+      230
+    ],
+    "reagents": [
+      [
+        11134,
+        1
+      ],
+      [
+        11083,
+        1
+      ]
+    ],
+    "source": "Vendor: Keena +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 13622,
+    "name": "Enchant Bracer - Lesser Intellect",
+    "group": "Bracer",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      150,
+      175,
+      195,
+      215
+    ],
+    "reagents": [
+      [
+        11082,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13642,
+    "name": "Enchant Bracer - Spirit",
+    "group": "Bracer",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      165,
+      185,
+      205,
+      225
+    ],
+    "reagents": [
+      [
+        11134,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13648,
+    "name": "Enchant Bracer - Stamina",
+    "group": "Bracer",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      170,
+      190,
+      210,
+      230
+    ],
+    "reagents": [
+      [
+        11083,
+        3
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248497,
+    "name": "Enchant Bracer - Agility",
+    "group": "Bracer",
+    "made": 249488,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      190,
+      225,
+      245,
+      265
+    ],
+    "reagents": [
+      [
+        11137,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 13661,
+    "name": "Enchant Bracer - Strength",
+    "group": "Bracer",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      180,
+      200,
+      220,
+      240
+    ],
+    "reagents": [
+      [
+        11137,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248498,
+    "name": "Enchant Bracer - Lesser Healing Power",
+    "group": "Bracer",
+    "made": 249489,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      205,
+      225,
+      245,
+      265
+    ],
+    "reagents": [
+      [
+        11134,
+        2
+      ]
+    ],
+    "source": "Vendor: Gorhak",
+    "unconfirmed": false
+  },
+  {
+    "id": 13846,
+    "name": "Enchant Bracer - Greater Spirit",
+    "group": "Bracer",
+    "made": 11204,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      220,
+      240,
+      260,
+      280
+    ],
+    "reagents": [
+      [
+        11174,
+        1
+      ],
+      [
+        11137,
+        1
+      ]
+    ],
+    "source": "Drop: Deepstrider Searcher",
+    "unconfirmed": false
+  },
+  {
+    "id": 13822,
+    "name": "Enchant Bracer - Intellect",
+    "group": "Bracer",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      210,
+      230,
+      250,
+      270
+    ],
+    "reagents": [
+      [
+        11174,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13931,
+    "name": "Enchant Bracer - Deflection",
+    "group": "Bracer",
+    "made": 11223,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      235,
+      255,
+      275,
+      295
+    ],
+    "reagents": [
+      [
+        11174,
+        2
+      ],
+      [
+        11176,
+        1
+      ]
+    ],
+    "source": "Vendor: Mythrin'dir +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248500,
+    "name": "Enchant Bracer - Greater Agility",
+    "group": "Bracer",
+    "made": 249514,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      240,
+      260,
+      280,
+      300
+    ],
+    "reagents": [
+      [
+        11176,
+        3
+      ],
+      [
+        11174,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 13945,
+    "name": "Enchant Bracer - Greater Stamina",
+    "group": "Bracer",
+    "made": 11225,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      245,
+      265,
+      285,
+      305
+    ],
+    "reagents": [
+      [
+        11176,
+        3
+      ]
+    ],
+    "source": "Drop: Enslaved Archaeologist",
+    "unconfirmed": false
+  },
+  {
+    "id": 20008,
+    "name": "Enchant Bracer - Greater Intellect",
+    "group": "Bracer",
+    "made": 16214,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      255,
+      275,
+      295,
+      315
+    ],
+    "reagents": [
+      [
+        16202,
+        2
+      ]
+    ],
+    "source": "Drop: Vilebranch Shadowcaster",
+    "unconfirmed": false
+  },
+  {
+    "id": 13939,
+    "name": "Enchant Bracer - Greater Strength",
+    "group": "Bracer",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      240,
+      260,
+      280,
+      300
+    ],
+    "reagents": [
+      [
+        11176,
+        1
+      ],
+      [
+        11174,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 20009,
+    "name": "Enchant Bracer - Superior Spirit",
+    "group": "Bracer",
+    "made": 16218,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      270,
+      290,
+      310,
+      330
+    ],
+    "reagents": [
+      [
+        16202,
+        2
+      ],
+      [
+        11176,
+        7
+      ]
+    ],
+    "source": "Drop: Hitah'ya the Keeper",
+    "unconfirmed": false
+  },
+  {
+    "id": 23801,
+    "name": "Enchant Bracer - Mana Regeneration",
+    "group": "Bracer",
+    "made": 19446,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      290,
+      310,
+      330,
+      350
+    ],
+    "reagents": [
+      [
+        16204,
+        16
+      ],
+      [
+        16203,
+        4
+      ],
+      [
+        7080,
+        2
+      ]
+    ],
+    "source": "Vendor: Quartermaster Miranda Breechlock +2",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248599,
+    "name": "Enchant Bracer - Superior Agility",
+    "group": "Bracer",
+    "made": 249524,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      295,
+      315,
+      335,
+      355
+    ],
+    "reagents": [
+      [
+        16204,
+        3
+      ],
+      [
+        16203,
+        3
+      ],
+      [
+        14344,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 20010,
+    "name": "Enchant Bracer - Superior Strength",
+    "group": "Bracer",
+    "made": 16246,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      295,
+      315,
+      335,
+      355
+    ],
+    "reagents": [
+      [
+        16204,
+        6
+      ],
+      [
+        16203,
+        6
+      ]
+    ],
+    "source": "Drop: Deadwind Warlock",
+    "unconfirmed": false
+  },
+  {
+    "id": 1220624,
+    "name": "Enchant Bracer - Greater Spellpower",
+    "group": "Bracer",
+    "made": 274401,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        16203,
+        3
+      ],
+      [
+        16204,
+        9
+      ],
+      [
+        12808,
+        12
+      ],
+      [
+        8831,
+        2
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 23802,
+    "name": "Enchant Bracer - Healing Power",
+    "group": "Bracer",
+    "made": 19447,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        2
+      ],
+      [
+        16204,
+        20
+      ],
+      [
+        16203,
+        4
+      ],
+      [
+        12803,
+        6
+      ]
+    ],
+    "source": "Vendor: Quartermaster Miranda Breechlock +2",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248665,
+    "name": "Enchant Bracer - Superior Deflection",
+    "group": "Bracer",
+    "made": 249539,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        3
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248661,
+    "name": "Enchant Bracer - Superior Intellect",
+    "group": "Bracer",
+    "made": 249538,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        16203,
+        10
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 20011,
+    "name": "Enchant Bracer - Superior Stamina",
+    "group": "Bracer",
+    "made": 16251,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        16204,
+        15
+      ]
+    ],
+    "source": "Drop: Nathanos Blightcaller",
+    "unconfirmed": false
+  },
+  {
+    "id": 7443,
+    "name": "Enchant Chest - Minor Intellect",
+    "group": "Chest",
+    "made": 6342,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      20,
+      80,
+      100,
+      120
+    ],
+    "reagents": [
+      [
+        10938,
+        1
+      ]
+    ],
+    "source": "Vendor: Vaean +2 \u00b7 Drop: Carnivous the Breaker",
+    "unconfirmed": false
+  },
+  {
+    "id": 7420,
+    "name": "Enchant Chest - Inferior Stamina",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      15,
+      70,
+      90,
+      110
+    ],
+    "reagents": [
+      [
+        10940,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7776,
+    "name": "Enchant Chest - Lesser Intellect",
+    "group": "Chest",
+    "made": 6346,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      80,
+      115,
+      135,
+      155
+    ],
+    "reagents": [
+      [
+        10938,
+        2
+      ]
+    ],
+    "source": "Vendor: Kithas +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 7426,
+    "name": "Enchant Chest - Minor Absorption",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      40,
+      90,
+      110,
+      130
+    ],
+    "reagents": [
+      [
+        10938,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7748,
+    "name": "Enchant Chest - Lesser Stamina",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      60,
+      105,
+      125,
+      145
+    ],
+    "reagents": [
+      [
+        10940,
+        1
+      ],
+      [
+        10938,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7857,
+    "name": "Enchant Chest - Stamina",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      120,
+      145,
+      165,
+      185
+    ],
+    "reagents": [
+      [
+        10940,
+        2
+      ],
+      [
+        10998,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13538,
+    "name": "Enchant Chest - Lesser Absorption",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      165,
+      185,
+      205
+    ],
+    "reagents": [
+      [
+        10940,
+        1
+      ],
+      [
+        10998,
+        1
+      ],
+      [
+        11084,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13607,
+    "name": "Enchant Chest - Intellect",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      145,
+      170,
+      190,
+      210
+    ],
+    "reagents": [
+      [
+        11082,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13626,
+    "name": "Enchant Chest - Minor Stats",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      150,
+      175,
+      195,
+      215
+    ],
+    "reagents": [
+      [
+        10998,
+        1
+      ],
+      [
+        11083,
+        1
+      ],
+      [
+        11084,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13640,
+    "name": "Enchant Chest - Greater Stamina",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      160,
+      180,
+      200,
+      220
+    ],
+    "reagents": [
+      [
+        11083,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13663,
+    "name": "Enchant Chest - Greater Intellect",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      185,
+      205,
+      225,
+      245
+    ],
+    "reagents": [
+      [
+        11134,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13700,
+    "name": "Enchant Chest - Lesser Stats",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      220,
+      240,
+      260
+    ],
+    "reagents": [
+      [
+        11135,
+        1
+      ],
+      [
+        11137,
+        1
+      ],
+      [
+        11139,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249071,
+    "name": "Enchant Chest - Absorption",
+    "group": "Chest",
+    "made": 249510,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      220,
+      225,
+      245,
+      265
+    ],
+    "reagents": [
+      [
+        11176,
+        10
+      ],
+      [
+        11175,
+        4
+      ],
+      [
+        11178,
+        2
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 13858,
+    "name": "Enchant Chest - Superior Stamina",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      220,
+      240,
+      260,
+      280
+    ],
+    "reagents": [
+      [
+        11137,
+        3
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13917,
+    "name": "Enchant Chest - Superior Intellect",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      230,
+      250,
+      270,
+      290
+    ],
+    "reagents": [
+      [
+        11175,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13941,
+    "name": "Enchant Chest - Stats",
+    "group": "Chest",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      245,
+      265,
+      285,
+      305
+    ],
+    "reagents": [
+      [
+        11178,
+        1
+      ],
+      [
+        11176,
+        1
+      ],
+      [
+        11175,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 20026,
+    "name": "Enchant Chest - Major Stamina",
+    "group": "Chest",
+    "made": 16221,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      275,
+      295,
+      315,
+      335
+    ],
+    "reagents": [
+      [
+        16204,
+        6
+      ],
+      [
+        14343,
+        1
+      ]
+    ],
+    "source": "Vendor: Qia",
+    "unconfirmed": false
+  },
+  {
+    "id": 20028,
+    "name": "Enchant Chest - Major Intellect",
+    "group": "Chest",
+    "made": 16242,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      290,
+      310,
+      330,
+      350
+    ],
+    "reagents": [
+      [
+        16203,
+        3
+      ],
+      [
+        14343,
+        1
+      ]
+    ],
+    "source": "Drop: Scarlet Enchanter",
+    "unconfirmed": false
+  },
+  {
+    "id": 20025,
+    "name": "Enchant Chest - Greater Stats",
+    "group": "Chest",
+    "made": 16253,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        4
+      ],
+      [
+        16204,
+        15
+      ],
+      [
+        16203,
+        10
+      ]
+    ],
+    "source": "Drop: Hive'Regal Hive Lord",
+    "unconfirmed": false
+  },
+  {
+    "id": 7771,
+    "name": "Enchant Cloak - Minor Protection",
+    "group": "Cloak",
+    "made": 6345,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      90,
+      110,
+      130,
+      150
+    ],
+    "reagents": [
+      [
+        10940,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 7454,
+    "name": "Enchant Cloak - Minor Resistance",
+    "group": "Cloak",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      45,
+      95,
+      115,
+      135
+    ],
+    "reagents": [
+      [
+        10940,
+        1
+      ],
+      [
+        10938,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13419,
+    "name": "Enchant Cloak - Minor Agility",
+    "group": "Cloak",
+    "made": 11039,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      110,
+      135,
+      155,
+      175
+    ],
+    "reagents": [
+      [
+        10998,
+        1
+      ]
+    ],
+    "source": "Vendor: Dalria +1 \u00b7 Drop: Mist Howler",
+    "unconfirmed": false
+  },
+  {
+    "id": 13522,
+    "name": "Enchant Cloak - Lesser Shadow Resistance",
+    "group": "Cloak",
+    "made": 11098,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      135,
+      160,
+      180,
+      200
+    ],
+    "reagents": [
+      [
+        10998,
+        1
+      ],
+      [
+        6048,
+        1
+      ]
+    ],
+    "source": "Drop: Sister Riven",
+    "unconfirmed": false
+  },
+  {
+    "id": 13421,
+    "name": "Enchant Cloak - Lesser Protection",
+    "group": "Cloak",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      115,
+      140,
+      160,
+      180
+    ],
+    "reagents": [
+      [
+        10940,
+        3
+      ],
+      [
+        10978,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7861,
+    "name": "Enchant Cloak - Lesser Fire Resistance",
+    "group": "Cloak",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      125,
+      150,
+      170,
+      190
+    ],
+    "reagents": [
+      [
+        6371,
+        1
+      ],
+      [
+        10998,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13635,
+    "name": "Enchant Cloak - Defense",
+    "group": "Cloak",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      155,
+      175,
+      195,
+      215
+    ],
+    "reagents": [
+      [
+        11138,
+        1
+      ],
+      [
+        11083,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13657,
+    "name": "Enchant Cloak - Fire Resistance",
+    "group": "Cloak",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      175,
+      195,
+      215,
+      235
+    ],
+    "reagents": [
+      [
+        11134,
+        1
+      ],
+      [
+        7068,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13746,
+    "name": "Enchant Cloak - Greater Defense",
+    "group": "Cloak",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      205,
+      225,
+      245,
+      265
+    ],
+    "reagents": [
+      [
+        11137,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13794,
+    "name": "Enchant Cloak - Resistance",
+    "group": "Cloak",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      205,
+      225,
+      245,
+      265
+    ],
+    "reagents": [
+      [
+        11174,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13882,
+    "name": "Enchant Cloak - Lesser Agility",
+    "group": "Cloak",
+    "made": 11206,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      225,
+      245,
+      265,
+      285
+    ],
+    "reagents": [
+      [
+        11174,
+        1
+      ]
+    ],
+    "source": "Drop: Syndicate Assassin",
+    "unconfirmed": false
+  },
+  {
+    "id": 20014,
+    "name": "Enchant Cloak - Greater Resistance",
+    "group": "Cloak",
+    "made": 16216,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      265,
+      285,
+      305,
+      325
+    ],
+    "reagents": [
+      [
+        16202,
+        1
+      ],
+      [
+        7077,
+        1
+      ],
+      [
+        7075,
+        1
+      ],
+      [
+        7079,
+        1
+      ],
+      [
+        7081,
+        1
+      ],
+      [
+        7972,
+        1
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 20015,
+    "name": "Enchant Cloak - Superior Defense",
+    "group": "Cloak",
+    "made": 16224,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      285,
+      305,
+      325,
+      345
+    ],
+    "reagents": [
+      [
+        16204,
+        8
+      ]
+    ],
+    "source": "Vendor: Lorelae Wintersong",
+    "unconfirmed": false
+  },
+  {
+    "id": 1219587,
+    "name": "Enchant Cloak - Agility",
+    "group": "Cloak",
+    "made": 274399,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        16203,
+        3
+      ],
+      [
+        16204,
+        9
+      ],
+      [
+        7078,
+        1
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 25086,
+    "name": "Enchant Cloak - Dodge",
+    "group": "Cloak",
+    "made": 20736,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        3
+      ],
+      [
+        14344,
+        8
+      ],
+      [
+        12809,
+        8
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 25081,
+    "name": "Enchant Cloak - Greater Fire Resistance",
+    "group": "Cloak",
+    "made": 20732,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        3
+      ],
+      [
+        14344,
+        8
+      ],
+      [
+        7078,
+        4
+      ]
+    ],
+    "source": "Vendor: Kania",
+    "unconfirmed": false
+  },
+  {
+    "id": 25082,
+    "name": "Enchant Cloak - Greater Nature Resistance",
+    "group": "Cloak",
+    "made": 20733,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        2
+      ],
+      [
+        14344,
+        8
+      ],
+      [
+        12803,
+        4
+      ]
+    ],
+    "source": "Vendor: Kania",
+    "unconfirmed": false
+  },
+  {
+    "id": 25083,
+    "name": "Enchant Cloak - Stealth",
+    "group": "Cloak",
+    "made": 20734,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        3
+      ],
+      [
+        14344,
+        8
+      ],
+      [
+        13468,
+        2
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 25084,
+    "name": "Enchant Cloak - Subtlety",
+    "group": "Cloak",
+    "made": 20735,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        4
+      ],
+      [
+        14344,
+        6
+      ],
+      [
+        11754,
+        2
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 7786,
+    "name": "Enchant Weapon - Minor Beastslayer",
+    "group": "Weapon",
+    "made": 6348,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      90,
+      120,
+      140,
+      160
+    ],
+    "reagents": [
+      [
+        10940,
+        2
+      ],
+      [
+        10939,
+        1
+      ]
+    ],
+    "source": "Drop: Takk the Leaper",
+    "unconfirmed": false
+  },
+  {
+    "id": 7788,
+    "name": "Enchant Weapon - Minor Striking",
+    "group": "Weapon",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      90,
+      120,
+      140,
+      160
+    ],
+    "reagents": [
+      [
+        10940,
+        1
+      ],
+      [
+        10938,
+        1
+      ],
+      [
+        10978,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248757,
+    "name": "Enchant Weapon - Insight",
+    "group": "Weapon",
+    "made": 249479,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      140,
+      140,
+      160,
+      180
+    ],
+    "reagents": [
+      [
+        10940,
+        10
+      ],
+      [
+        11084,
+        4
+      ],
+      [
+        11082,
+        4
+      ],
+      [
+        249391,
+        4
+      ],
+      [
+        249399,
+        4
+      ]
+    ],
+    "source": "45 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248760,
+    "name": "Enchant Weapon - Recovery",
+    "group": "Weapon",
+    "made": 249480,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      140,
+      140,
+      160,
+      180
+    ],
+    "reagents": [
+      [
+        11083,
+        6
+      ],
+      [
+        11084,
+        4
+      ],
+      [
+        11082,
+        6
+      ],
+      [
+        249391,
+        4
+      ],
+      [
+        2775,
+        4
+      ]
+    ],
+    "source": "45 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248805,
+    "name": "Enchant Weapon - Revelation",
+    "group": "Weapon",
+    "made": 249481,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      140,
+      140,
+      160,
+      180
+    ],
+    "reagents": [
+      [
+        11083,
+        8
+      ],
+      [
+        11084,
+        6
+      ],
+      [
+        11082,
+        2
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        249410,
+        4
+      ]
+    ],
+    "source": "45 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 13503,
+    "name": "Enchant Weapon - Lesser Striking",
+    "group": "Weapon",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      165,
+      185,
+      205
+    ],
+    "reagents": [
+      [
+        11083,
+        1
+      ],
+      [
+        11084,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13653,
+    "name": "Enchant Weapon - Lesser Beastslayer",
+    "group": "Weapon",
+    "made": 11164,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      175,
+      195,
+      215,
+      235
+    ],
+    "reagents": [
+      [
+        5637,
+        1
+      ],
+      [
+        11138,
+        1
+      ]
+    ],
+    "source": "Drop: Morbent Fel",
+    "unconfirmed": false
+  },
+  {
+    "id": 13655,
+    "name": "Enchant Weapon - Lesser Elemental Slayer",
+    "group": "Weapon",
+    "made": 11165,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      175,
+      195,
+      215,
+      235
+    ],
+    "reagents": [
+      [
+        7067,
+        1
+      ],
+      [
+        11138,
+        1
+      ]
+    ],
+    "source": "Drop: Noxious Flayer",
+    "unconfirmed": false
+  },
+  {
+    "id": 21931,
+    "name": "Enchant Weapon - Winter's Might",
+    "group": "Weapon",
+    "made": 17725,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      210,
+      230,
+      250
+    ],
+    "reagents": [
+      [
+        11135,
+        1
+      ],
+      [
+        11137,
+        1
+      ],
+      [
+        11139,
+        1
+      ],
+      [
+        3819,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 13693,
+    "name": "Enchant Weapon - Striking",
+    "group": "Weapon",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      195,
+      215,
+      235,
+      255
+    ],
+    "reagents": [
+      [
+        11135,
+        1
+      ],
+      [
+        11139,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13915,
+    "name": "Enchant Weapon - Demonslaying",
+    "group": "Weapon",
+    "made": 11208,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      230,
+      250,
+      270,
+      290
+    ],
+    "reagents": [
+      [
+        11177,
+        1
+      ],
+      [
+        11176,
+        1
+      ],
+      [
+        9224,
+        1
+      ]
+    ],
+    "source": "Drop: Emerald Ooze",
+    "unconfirmed": false
+  },
+  {
+    "id": 13943,
+    "name": "Enchant Weapon - Greater Striking",
+    "group": "Weapon",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      245,
+      265,
+      285,
+      305
+    ],
+    "reagents": [
+      [
+        11178,
+        1
+      ],
+      [
+        11175,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13898,
+    "name": "Enchant Weapon - Fiery Weapon",
+    "group": "Weapon",
+    "made": 11207,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      265,
+      285,
+      305,
+      325
+    ],
+    "reagents": [
+      [
+        11177,
+        2
+      ],
+      [
+        7078,
+        1
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 20029,
+    "name": "Enchant Weapon - Icy Chill",
+    "group": "Weapon",
+    "made": 16223,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      285,
+      305,
+      325,
+      345
+    ],
+    "reagents": [
+      [
+        14343,
+        4
+      ],
+      [
+        7080,
+        1
+      ],
+      [
+        7082,
+        1
+      ],
+      [
+        13467,
+        1
+      ]
+    ],
+    "source": "Drop: Anguished Highborne",
+    "unconfirmed": false
+  },
+  {
+    "id": 23800,
+    "name": "Enchant Weapon - Agility",
+    "group": "Weapon",
+    "made": 19445,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      290,
+      310,
+      330,
+      350
+    ],
+    "reagents": [
+      [
+        14344,
+        6
+      ],
+      [
+        16203,
+        6
+      ],
+      [
+        16204,
+        4
+      ],
+      [
+        7082,
+        2
+      ]
+    ],
+    "source": "Vendor: Meilosh",
+    "unconfirmed": false
+  },
+  {
+    "id": 23799,
+    "name": "Enchant Weapon - Strength",
+    "group": "Weapon",
+    "made": 19444,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      290,
+      310,
+      330,
+      350
+    ],
+    "reagents": [
+      [
+        14344,
+        6
+      ],
+      [
+        16203,
+        6
+      ],
+      [
+        16204,
+        4
+      ],
+      [
+        7076,
+        2
+      ]
+    ],
+    "source": "Vendor: Lokhtos Darkbargainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 20033,
+    "name": "Enchant Weapon - Unholy Weapon",
+    "group": "Weapon",
+    "made": 16248,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      295,
+      315,
+      335,
+      355
+    ],
+    "reagents": [
+      [
+        14344,
+        4
+      ],
+      [
+        12808,
+        4
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 20034,
+    "name": "Enchant Weapon - Crusader",
+    "group": "Weapon",
+    "made": 16252,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        4
+      ],
+      [
+        12811,
+        2
+      ]
+    ],
+    "source": "Drop: Scarlet Spellbinder",
+    "unconfirmed": false
+  },
+  {
+    "id": 22750,
+    "name": "Enchant Weapon - Healing Power",
+    "group": "Weapon",
+    "made": 18260,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        4
+      ],
+      [
+        16203,
+        8
+      ],
+      [
+        12803,
+        6
+      ],
+      [
+        7080,
+        6
+      ],
+      [
+        12811,
+        1
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 20032,
+    "name": "Enchant Weapon - Lifestealing",
+    "group": "Weapon",
+    "made": 16254,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        6
+      ],
+      [
+        12808,
+        6
+      ],
+      [
+        12803,
+        6
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 23804,
+    "name": "Enchant Weapon - Mighty Intellect",
+    "group": "Weapon",
+    "made": 19449,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        15
+      ],
+      [
+        16203,
+        12
+      ],
+      [
+        16204,
+        20
+      ]
+    ],
+    "source": "Vendor: Lokhtos Darkbargainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 23803,
+    "name": "Enchant Weapon - Mighty Spirit",
+    "group": "Weapon",
+    "made": 19448,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        10
+      ],
+      [
+        16203,
+        8
+      ],
+      [
+        16204,
+        15
+      ]
+    ],
+    "source": "Vendor: Lokhtos Darkbargainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 22749,
+    "name": "Enchant Weapon - Spell Power",
+    "group": "Weapon",
+    "made": 18259,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        4
+      ],
+      [
+        16203,
+        12
+      ],
+      [
+        7078,
+        4
+      ],
+      [
+        7080,
+        4
+      ],
+      [
+        7082,
+        4
+      ],
+      [
+        13926,
+        2
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 20031,
+    "name": "Enchant Weapon - Superior Striking",
+    "group": "Weapon",
+    "made": 16250,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        2
+      ],
+      [
+        16203,
+        10
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 7793,
+    "name": "Enchant 2H Weapon - Lesser Intellect",
+    "group": "2H Weapon",
+    "made": 6349,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      100,
+      130,
+      150,
+      170
+    ],
+    "reagents": [
+      [
+        10938,
+        4
+      ]
+    ],
+    "source": "Vendor: Tilli Thistlefuzz +2",
+    "unconfirmed": false
+  },
+  {
+    "id": 13380,
+    "name": "Enchant 2H Weapon - Lesser Spirit",
+    "group": "2H Weapon",
+    "made": 11038,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      110,
+      135,
+      155,
+      175
+    ],
+    "reagents": [
+      [
+        10998,
+        1
+      ],
+      [
+        10940,
+        3
+      ]
+    ],
+    "source": "Drop: Lord Condar",
+    "unconfirmed": false
+  },
+  {
+    "id": 7745,
+    "name": "Enchant 2H Weapon - Minor Impact",
+    "group": "2H Weapon",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      100,
+      130,
+      150,
+      170
+    ],
+    "reagents": [
+      [
+        10940,
+        1
+      ],
+      [
+        10978,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13529,
+    "name": "Enchant 2H Weapon - Lesser Impact",
+    "group": "2H Weapon",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      145,
+      170,
+      190,
+      210
+    ],
+    "reagents": [
+      [
+        11083,
+        1
+      ],
+      [
+        11084,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248510,
+    "name": "Enchant 2H Weapon - Lesser Agility",
+    "group": "2H Weapon",
+    "made": 249511,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      210,
+      230,
+      250,
+      270
+    ],
+    "reagents": [
+      [
+        11137,
+        2
+      ],
+      [
+        11139,
+        1
+      ],
+      [
+        11174,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 13695,
+    "name": "Enchant 2H Weapon - Impact",
+    "group": "2H Weapon",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      220,
+      240,
+      260
+    ],
+    "reagents": [
+      [
+        11137,
+        2
+      ],
+      [
+        11139,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248511,
+    "name": "Enchant 2H Weapon - Lesser Strength",
+    "group": "2H Weapon",
+    "made": 249513,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      220,
+      240,
+      260,
+      280
+    ],
+    "reagents": [
+      [
+        11137,
+        1
+      ],
+      [
+        11139,
+        1
+      ],
+      [
+        11174,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 13937,
+    "name": "Enchant 2H Weapon - Greater Impact",
+    "group": "2H Weapon",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      240,
+      260,
+      280,
+      300
+    ],
+    "reagents": [
+      [
+        11178,
+        1
+      ],
+      [
+        11176,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248668,
+    "name": "Enchant 2H Weapon - Strength",
+    "group": "2H Weapon",
+    "made": 249523,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      290,
+      295,
+      297,
+      300
+    ],
+    "reagents": [
+      [
+        14344,
+        8
+      ],
+      [
+        16203,
+        10
+      ],
+      [
+        16204,
+        8
+      ],
+      [
+        12363,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 27837,
+    "name": "Enchant 2H Weapon - Agility",
+    "group": "2H Weapon",
+    "made": 22392,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      290,
+      310,
+      330,
+      350
+    ],
+    "reagents": [
+      [
+        14344,
+        10
+      ],
+      [
+        16203,
+        6
+      ],
+      [
+        16204,
+        14
+      ],
+      [
+        7082,
+        4
+      ]
+    ],
+    "source": "Vendor: Meilosh",
+    "unconfirmed": false
+  },
+  {
+    "id": 20030,
+    "name": "Enchant 2H Weapon - Superior Impact",
+    "group": "2H Weapon",
+    "made": 16247,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      295,
+      315,
+      335,
+      355
+    ],
+    "reagents": [
+      [
+        14344,
+        4
+      ],
+      [
+        16204,
+        10
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 20036,
+    "name": "Enchant 2H Weapon - Major Intellect",
+    "group": "2H Weapon",
+    "made": 16249,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        16203,
+        12
+      ],
+      [
+        14344,
+        2
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 20035,
+    "name": "Enchant 2H Weapon - Major Spirit",
+    "group": "2H Weapon",
+    "made": 16255,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        16203,
+        12
+      ],
+      [
+        14344,
+        2
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248636,
+    "name": "Enchant 2H Weapon - Mighty Healing Power",
+    "group": "2H Weapon",
+    "made": 249526,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        248819,
+        4
+      ],
+      [
+        16203,
+        6
+      ],
+      [
+        249726,
+        4
+      ],
+      [
+        249274,
+        4
+      ],
+      [
+        20725,
+        4
+      ],
+      [
+        248820,
+        4
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248607,
+    "name": "Enchant 2H Weapon - Mighty Spell Power",
+    "group": "2H Weapon",
+    "made": 249525,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        248819,
+        4
+      ],
+      [
+        16203,
+        6
+      ],
+      [
+        7076,
+        4
+      ],
+      [
+        12808,
+        4
+      ],
+      [
+        20725,
+        4
+      ],
+      [
+        248820,
+        2
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1219580,
+    "name": "Enchant 2H Weapon - Spellblasting",
+    "group": "2H Weapon",
+    "made": 274394,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        3
+      ],
+      [
+        16204,
+        24
+      ],
+      [
+        12938,
+        1
+      ],
+      [
+        8831,
+        6
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 13464,
+    "name": "Enchant Shield - Lesser Protection",
+    "group": "Shield",
+    "made": 11081,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      115,
+      140,
+      160,
+      180
+    ],
+    "reagents": [
+      [
+        10940,
+        1
+      ],
+      [
+        10978,
+        1
+      ]
+    ],
+    "source": "Drop: Lake Thresher",
+    "unconfirmed": false
+  },
+  {
+    "id": 13378,
+    "name": "Enchant Shield - Minor Stamina",
+    "group": "Shield",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      105,
+      130,
+      150,
+      170
+    ],
+    "reagents": [
+      [
+        10998,
+        1
+      ],
+      [
+        10940,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13485,
+    "name": "Enchant Shield - Lesser Spirit",
+    "group": "Shield",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      130,
+      155,
+      175,
+      195
+    ],
+    "reagents": [
+      [
+        10998,
+        1
+      ],
+      [
+        10940,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13631,
+    "name": "Enchant Shield - Lesser Stamina",
+    "group": "Shield",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      155,
+      175,
+      195,
+      215
+    ],
+    "reagents": [
+      [
+        11134,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13689,
+    "name": "Enchant Shield - Lesser Block",
+    "group": "Shield",
+    "made": 11168,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      195,
+      215,
+      235,
+      255
+    ],
+    "reagents": [
+      [
+        11135,
+        1
+      ],
+      [
+        11137,
+        1
+      ],
+      [
+        11139,
+        1
+      ]
+    ],
+    "source": "Drop: Bloodscalp Hunter",
+    "unconfirmed": false
+  },
+  {
+    "id": 13659,
+    "name": "Enchant Shield - Spirit",
+    "group": "Shield",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      180,
+      200,
+      220,
+      240
+    ],
+    "reagents": [
+      [
+        11134,
+        1
+      ],
+      [
+        11137,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13817,
+    "name": "Enchant Shield - Stamina",
+    "group": "Shield",
+    "made": 11202,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      210,
+      230,
+      250,
+      270
+    ],
+    "reagents": [
+      [
+        11137,
+        2
+      ]
+    ],
+    "source": "Drop: Caretaker Alaric",
+    "unconfirmed": false
+  },
+  {
+    "id": 13933,
+    "name": "Enchant Shield - Frost Resistance",
+    "group": "Shield",
+    "made": 11224,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      235,
+      255,
+      275,
+      295
+    ],
+    "reagents": [
+      [
+        11178,
+        1
+      ],
+      [
+        3829,
+        1
+      ]
+    ],
+    "source": "Drop: Terrorspark",
+    "unconfirmed": false
+  },
+  {
+    "id": 13905,
+    "name": "Enchant Shield - Greater Spirit",
+    "group": "Shield",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      230,
+      250,
+      270,
+      290
+    ],
+    "reagents": [
+      [
+        11174,
+        2
+      ],
+      [
+        11176,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 20017,
+    "name": "Enchant Shield - Greater Stamina",
+    "group": "Shield",
+    "made": 16217,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      265,
+      285,
+      305,
+      325
+    ],
+    "reagents": [
+      [
+        11176,
+        6
+      ]
+    ],
+    "source": "Vendor: Mythrin'dir +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 20016,
+    "name": "Enchant Shield - Superior Spirit",
+    "group": "Shield",
+    "made": 16222,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      280,
+      300,
+      320,
+      340
+    ],
+    "reagents": [
+      [
+        16203,
+        2
+      ],
+      [
+        16204,
+        4
+      ]
+    ],
+    "source": "Drop: Scarlet Warder",
+    "unconfirmed": false
+  },
+  {
+    "id": 7867,
+    "name": "Enchant Boots - Minor Agility",
+    "group": "Boots",
+    "made": 6377,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      125,
+      150,
+      170,
+      190
+    ],
+    "reagents": [
+      [
+        10940,
+        3
+      ],
+      [
+        10998,
+        1
+      ]
+    ],
+    "source": "Vendor: Zixil +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 7863,
+    "name": "Enchant Boots - Minor Stamina",
+    "group": "Boots",
+    "made": 6376,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      125,
+      150,
+      170,
+      190
+    ],
+    "reagents": [
+      [
+        10940,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 13637,
+    "name": "Enchant Boots - Lesser Agility",
+    "group": "Boots",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      160,
+      180,
+      200,
+      220
+    ],
+    "reagents": [
+      [
+        11083,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13644,
+    "name": "Enchant Boots - Lesser Stamina",
+    "group": "Boots",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      170,
+      190,
+      210,
+      230
+    ],
+    "reagents": [
+      [
+        11083,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13687,
+    "name": "Enchant Boots - Lesser Spirit",
+    "group": "Boots",
+    "made": 11167,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      210,
+      230,
+      250
+    ],
+    "reagents": [
+      [
+        11134,
+        2
+      ]
+    ],
+    "source": "Drop: Ruul Onestone",
+    "unconfirmed": false
+  },
+  {
+    "id": 13836,
+    "name": "Enchant Boots - Stamina",
+    "group": "Boots",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      215,
+      235,
+      255,
+      275
+    ],
+    "reagents": [
+      [
+        11137,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13890,
+    "name": "Enchant Boots - Minor Speed",
+    "group": "Boots",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      225,
+      245,
+      265,
+      285
+    ],
+    "reagents": [
+      [
+        11177,
+        1
+      ],
+      [
+        7909,
+        1
+      ],
+      [
+        11174,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13935,
+    "name": "Enchant Boots - Agility",
+    "group": "Boots",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      235,
+      255,
+      275,
+      295
+    ],
+    "reagents": [
+      [
+        11175,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 20020,
+    "name": "Enchant Boots - Greater Stamina",
+    "group": "Boots",
+    "made": 16215,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      260,
+      280,
+      300,
+      320
+    ],
+    "reagents": [
+      [
+        11176,
+        6
+      ]
+    ],
+    "source": "Drop: Krellack",
+    "unconfirmed": false
+  },
+  {
+    "id": 20024,
+    "name": "Enchant Boots - Spirit",
+    "group": "Boots",
+    "made": 16220,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      275,
+      295,
+      315,
+      335
+    ],
+    "reagents": [
+      [
+        16203,
+        2
+      ],
+      [
+        16202,
+        1
+      ]
+    ],
+    "source": "Drop: Hematos",
+    "unconfirmed": false
+  },
+  {
+    "id": 1328948,
+    "name": "Enchant Boots - Speed",
+    "group": "Boots",
+    "made": 289560,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      280,
+      280,
+      290,
+      300
+    ],
+    "reagents": [
+      [
+        11178,
+        2
+      ],
+      [
+        11176,
+        8
+      ],
+      [
+        11175,
+        2
+      ],
+      [
+        12361,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 20023,
+    "name": "Enchant Boots - Greater Agility",
+    "group": "Boots",
+    "made": 16245,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      295,
+      315,
+      335,
+      355
+    ],
+    "reagents": [
+      [
+        16203,
+        8
+      ]
+    ],
+    "source": "Drop: Strashaz Hydra",
+    "unconfirmed": false
+  },
+  {
+    "id": 13620,
+    "name": "Enchant Gloves - Fishing",
+    "group": "Gloves",
+    "made": 11152,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      145,
+      170,
+      190,
+      210
+    ],
+    "reagents": [
+      [
+        11083,
+        1
+      ],
+      [
+        6370,
+        1
+      ]
+    ],
+    "source": "Drop: Torn Fin Muckdweller",
+    "unconfirmed": false
+  },
+  {
+    "id": 13617,
+    "name": "Enchant Gloves - Herbalism",
+    "group": "Gloves",
+    "made": 11151,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      145,
+      170,
+      190,
+      210
+    ],
+    "reagents": [
+      [
+        11083,
+        1
+      ],
+      [
+        3356,
+        1
+      ]
+    ],
+    "source": "Drop: Blackened Ancient",
+    "unconfirmed": false
+  },
+  {
+    "id": 13612,
+    "name": "Enchant Gloves - Mining",
+    "group": "Gloves",
+    "made": 11150,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      145,
+      170,
+      190,
+      210
+    ],
+    "reagents": [
+      [
+        11083,
+        1
+      ],
+      [
+        2772,
+        1
+      ]
+    ],
+    "source": "Drop: Dark Iron Saboteur",
+    "unconfirmed": false
+  },
+  {
+    "id": 13698,
+    "name": "Enchant Gloves - Skinning",
+    "group": "Gloves",
+    "made": 11166,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      220,
+      240,
+      260
+    ],
+    "reagents": [
+      [
+        11137,
+        1
+      ],
+      [
+        7392,
+        1
+      ]
+    ],
+    "source": "Drop: Witherbark Headhunter",
+    "unconfirmed": false
+  },
+  {
+    "id": 13841,
+    "name": "Enchant Gloves - Advanced Mining",
+    "group": "Gloves",
+    "made": 11203,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      215,
+      235,
+      255,
+      275
+    ],
+    "reagents": [
+      [
+        11137,
+        2
+      ],
+      [
+        6037,
+        1
+      ]
+    ],
+    "source": "Drop: Venture Co. Strip Miner",
+    "unconfirmed": false
+  },
+  {
+    "id": 13868,
+    "name": "Enchant Gloves - Advanced Herbalism",
+    "group": "Gloves",
+    "made": 11205,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      225,
+      245,
+      265,
+      285
+    ],
+    "reagents": [
+      [
+        11137,
+        2
+      ],
+      [
+        8838,
+        1
+      ]
+    ],
+    "source": "Drop: Swampwalker",
+    "unconfirmed": false
+  },
+  {
+    "id": 13815,
+    "name": "Enchant Gloves - Agility",
+    "group": "Gloves",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      210,
+      230,
+      250,
+      270
+    ],
+    "reagents": [
+      [
+        11137,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13887,
+    "name": "Enchant Gloves - Strength",
+    "group": "Gloves",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      225,
+      245,
+      265,
+      285
+    ],
+    "reagents": [
+      [
+        11174,
+        1
+      ],
+      [
+        11137,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248528,
+    "name": "Enchant Gloves - Advanced Skinning",
+    "group": "Gloves",
+    "made": 249516,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      250,
+      270,
+      290,
+      310
+    ],
+    "reagents": [
+      [
+        11176,
+        2
+      ],
+      [
+        15407,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 13947,
+    "name": "Enchant Gloves - Riding Skill",
+    "group": "Gloves",
+    "made": 11226,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      250,
+      270,
+      290,
+      310
+    ],
+    "reagents": [
+      [
+        11178,
+        1
+      ],
+      [
+        11176,
+        2
+      ]
+    ],
+    "source": "Drop: Blazing Elemental",
+    "unconfirmed": false
+  },
+  {
+    "id": 13948,
+    "name": "Enchant Gloves - Minor Haste",
+    "group": "Gloves",
+    "made": null,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      250,
+      270,
+      290,
+      310
+    ],
+    "reagents": [
+      [
+        11178,
+        1
+      ],
+      [
+        8153,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 20012,
+    "name": "Enchant Gloves - Greater Agility",
+    "group": "Gloves",
+    "made": 16219,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      270,
+      290,
+      310,
+      330
+    ],
+    "reagents": [
+      [
+        16202,
+        2
+      ],
+      [
+        16204,
+        2
+      ]
+    ],
+    "source": "Drop: Legashi Rogue",
+    "unconfirmed": false
+  },
+  {
+    "id": 1294054,
+    "name": "Enchant Gloves - Lotus Claw",
+    "group": "Gloves",
+    "made": 274424,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      295,
+      295,
+      297,
+      300
+    ],
+    "reagents": [
+      [
+        248822,
+        1
+      ],
+      [
+        14343,
+        2
+      ],
+      [
+        16204,
+        12
+      ],
+      [
+        16202,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 20013,
+    "name": "Enchant Gloves - Greater Strength",
+    "group": "Gloves",
+    "made": 16244,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      295,
+      315,
+      335,
+      355
+    ],
+    "reagents": [
+      [
+        16203,
+        4
+      ],
+      [
+        16204,
+        4
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 1213626,
+    "name": "Enchant Gloves - Arcane Power",
+    "group": "Gloves",
+    "made": 249534,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        2
+      ],
+      [
+        14344,
+        5
+      ],
+      [
+        12753,
+        2
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 25078,
+    "name": "Enchant Gloves - Fire Power",
+    "group": "Gloves",
+    "made": 20729,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        2
+      ],
+      [
+        14344,
+        10
+      ],
+      [
+        7078,
+        4
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 25074,
+    "name": "Enchant Gloves - Frost Power",
+    "group": "Gloves",
+    "made": 20728,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        3
+      ],
+      [
+        14344,
+        10
+      ],
+      [
+        7080,
+        4
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 25079,
+    "name": "Enchant Gloves - Healing Power",
+    "group": "Gloves",
+    "made": 20730,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        3
+      ],
+      [
+        14344,
+        8
+      ],
+      [
+        12811,
+        1
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 1213622,
+    "name": "Enchant Gloves - Holy Power",
+    "group": "Gloves",
+    "made": 249536,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        2
+      ],
+      [
+        14344,
+        5
+      ],
+      [
+        13180,
+        5
+      ],
+      [
+        12735,
+        2
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248645,
+    "name": "Enchant Gloves - Natural Power",
+    "group": "Gloves",
+    "made": 249535,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        2
+      ],
+      [
+        14344,
+        5
+      ],
+      [
+        248822,
+        4
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 25073,
+    "name": "Enchant Gloves - Shadow Power",
+    "group": "Gloves",
+    "made": 20727,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        3
+      ],
+      [
+        14344,
+        10
+      ],
+      [
+        12808,
+        6
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 25080,
+    "name": "Enchant Gloves - Superior Agility",
+    "group": "Gloves",
+    "made": 20731,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        3
+      ],
+      [
+        14344,
+        8
+      ],
+      [
+        7082,
+        4
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248640,
+    "name": "Enchant Gloves - Superior Strength",
+    "group": "Gloves",
+    "made": 274398,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        4
+      ],
+      [
+        16203,
+        8
+      ],
+      [
+        7076,
+        4
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 25072,
+    "name": "Enchant Gloves - Threat",
+    "group": "Gloves",
+    "made": 20726,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        20725,
+        4
+      ],
+      [
+        14344,
+        6
+      ],
+      [
+        18512,
+        8
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249059,
+    "name": "Enchant Necklace - Agility",
+    "group": "Necklace",
+    "made": 249504,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      210,
+      225,
+      245,
+      265
+    ],
+    "reagents": [
+      [
+        11175,
+        2
+      ],
+      [
+        11178,
+        8
+      ],
+      [
+        11176,
+        6
+      ],
+      [
+        249410,
+        4
+      ],
+      [
+        249430,
+        4
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249060,
+    "name": "Enchant Necklace - Deflection",
+    "group": "Necklace",
+    "made": 249505,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      210,
+      225,
+      245,
+      265
+    ],
+    "reagents": [
+      [
+        11175,
+        8
+      ],
+      [
+        11178,
+        2
+      ],
+      [
+        11176,
+        2
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        249430,
+        4
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249058,
+    "name": "Enchant Necklace - Healing Power",
+    "group": "Necklace",
+    "made": 249503,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      210,
+      225,
+      245,
+      265
+    ],
+    "reagents": [
+      [
+        11175,
+        3
+      ],
+      [
+        11178,
+        5
+      ],
+      [
+        11176,
+        4
+      ],
+      [
+        249391,
+        4
+      ],
+      [
+        249424,
+        4
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249057,
+    "name": "Enchant Necklace - Spell Power",
+    "group": "Necklace",
+    "made": 249502,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      210,
+      225,
+      245,
+      265
+    ],
+    "reagents": [
+      [
+        11175,
+        5
+      ],
+      [
+        11178,
+        3
+      ],
+      [
+        11176,
+        8
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        249430,
+        4
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249019,
+    "name": "Enchant Necklace - Strength",
+    "group": "Necklace",
+    "made": 249496,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      210,
+      225,
+      245,
+      265
+    ],
+    "reagents": [
+      [
+        11175,
+        4
+      ],
+      [
+        11178,
+        4
+      ],
+      [
+        11176,
+        10
+      ],
+      [
+        249410,
+        4
+      ],
+      [
+        249425,
+        4
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1219579,
+    "name": "Enchant Off-Hand - Wisdom",
+    "group": "Off-Hand",
+    "made": 274393,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      340,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        6
+      ],
+      [
+        16204,
+        18
+      ],
+      [
+        7082,
+        1
+      ],
+      [
+        7080,
+        1
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 7421,
+    "name": "Runed Copper Rod",
+    "group": "Crafted",
+    "made": 6218,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      5,
+      5,
+      null,
+      10
+    ],
+    "reagents": [
+      [
+        6217,
+        1
+      ],
+      [
+        247786,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 25124,
+    "name": "Minor Wizard Oil",
+    "group": "Crafted",
+    "made": 20744,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      5,
+      30,
+      null,
+      65
+    ],
+    "reagents": [
+      [
+        10940,
+        1
+      ],
+      [
+        17034,
+        1
+      ],
+      [
+        3371,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1245320,
+    "name": "Dust to Motes",
+    "group": "Crafted",
+    "made": 247786,
+    "makes": 3,
+    "isNew": true,
+    "skill": [
+      10,
+      10,
+      null,
+      15
+    ],
+    "reagents": [
+      [
+        10940,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1245321,
+    "name": "Novice's Practice Wand",
+    "group": "Crafted",
+    "made": 247789,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      10,
+      10,
+      null,
+      15
+    ],
+    "reagents": [
+      [
+        4470,
+        1
+      ],
+      [
+        247786,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1230643,
+    "name": "Enchanted Lute",
+    "group": "Crafted",
+    "made": 279976,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      20,
+      20,
+      null,
+      25
+    ],
+    "reagents": [
+      [
+        4470,
+        1
+      ],
+      [
+        10940,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 14293,
+    "name": "Lesser Magic Wand",
+    "group": "Crafted",
+    "made": 11287,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      75,
+      75,
+      null,
+      115
+    ],
+    "reagents": [
+      [
+        4470,
+        1
+      ],
+      [
+        10938,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 14807,
+    "name": "Greater Magic Wand",
+    "group": "Crafted",
+    "made": 11288,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      110,
+      110,
+      null,
+      150
+    ],
+    "reagents": [
+      [
+        4470,
+        1
+      ],
+      [
+        10938,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7795,
+    "name": "Runed Silver Rod",
+    "group": "Crafted",
+    "made": 6339,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      130,
+      130,
+      null,
+      170
+    ],
+    "reagents": [
+      [
+        6338,
+        1
+      ],
+      [
+        10940,
+        3
+      ],
+      [
+        10938,
+        4
+      ],
+      [
+        1210,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248752,
+    "name": "Mystic Mushroom",
+    "group": "Crafted",
+    "made": 249396,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      130,
+      140,
+      null,
+      180
+    ],
+    "reagents": [
+      [
+        10978,
+        1
+      ],
+      [
+        10939,
+        2
+      ],
+      [
+        10940,
+        5
+      ],
+      [
+        4605,
+        1
+      ]
+    ],
+    "source": "45 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248755,
+    "name": "Polished Driftwood Icon",
+    "group": "Crafted",
+    "made": 249398,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      130,
+      140,
+      null,
+      180
+    ],
+    "reagents": [
+      [
+        11084,
+        1
+      ],
+      [
+        10939,
+        2
+      ],
+      [
+        10940,
+        3
+      ],
+      [
+        4470,
+        1
+      ]
+    ],
+    "source": "45 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248754,
+    "name": "Tenets of the Silver Hand",
+    "group": "Crafted",
+    "made": 249397,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      130,
+      140,
+      null,
+      180
+    ],
+    "reagents": [
+      [
+        11084,
+        1
+      ],
+      [
+        10939,
+        1
+      ],
+      [
+        10940,
+        2
+      ],
+      [
+        3013,
+        5
+      ]
+    ],
+    "source": "45 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1263056,
+    "name": "Arcane Salvager",
+    "group": "Crafted",
+    "made": 279985,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      140,
+      140,
+      null,
+      145
+    ],
+    "reagents": [
+      [
+        11137,
+        2
+      ],
+      [
+        11174,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1248703,
+    "name": "Glimmering Staff",
+    "group": "Crafted",
+    "made": 249392,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      140,
+      140,
+      null,
+      180
+    ],
+    "reagents": [
+      [
+        11084,
+        4
+      ],
+      [
+        10978,
+        2
+      ],
+      [
+        11291,
+        4
+      ],
+      [
+        11082,
+        1
+      ],
+      [
+        10940,
+        5
+      ],
+      [
+        249391,
+        3
+      ]
+    ],
+    "source": "45 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248745,
+    "name": "Orb of Mystic Insight",
+    "group": "Crafted",
+    "made": 249394,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      140,
+      140,
+      null,
+      180
+    ],
+    "reagents": [
+      [
+        10978,
+        2
+      ],
+      [
+        11082,
+        2
+      ],
+      [
+        10940,
+        5
+      ]
+    ],
+    "source": "45 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248748,
+    "name": "Orb of Souls",
+    "group": "Crafted",
+    "made": 249395,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      140,
+      140,
+      null,
+      180
+    ],
+    "reagents": [
+      [
+        10978,
+        2
+      ],
+      [
+        11082,
+        2
+      ],
+      [
+        11083,
+        2
+      ]
+    ],
+    "source": "45 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248739,
+    "name": "Soulstaff",
+    "group": "Crafted",
+    "made": 249393,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      140,
+      140,
+      null,
+      180
+    ],
+    "reagents": [
+      [
+        11084,
+        2
+      ],
+      [
+        10978,
+        1
+      ],
+      [
+        11291,
+        4
+      ],
+      [
+        11082,
+        1
+      ],
+      [
+        11083,
+        6
+      ],
+      [
+        1210,
+        2
+      ]
+    ],
+    "source": "45 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 25125,
+    "name": "Minor Mana Oil",
+    "group": "Crafted",
+    "made": 20745,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      150,
+      160,
+      null,
+      180
+    ],
+    "reagents": [
+      [
+        11083,
+        1
+      ],
+      [
+        17034,
+        2
+      ],
+      [
+        3372,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 14809,
+    "name": "Lesser Mystic Wand",
+    "group": "Crafted",
+    "made": 11289,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      175,
+      175,
+      null,
+      215
+    ],
+    "reagents": [
+      [
+        11291,
+        1
+      ],
+      [
+        11134,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 13628,
+    "name": "Runed Golden Rod",
+    "group": "Crafted",
+    "made": 11130,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      175,
+      175,
+      null,
+      215
+    ],
+    "reagents": [
+      [
+        11128,
+        1
+      ],
+      [
+        5500,
+        1
+      ],
+      [
+        11082,
+        1
+      ],
+      [
+        11083,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248461,
+    "name": "Twisted Nether Wand",
+    "group": "Crafted",
+    "made": 249144,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      185,
+      205,
+      null,
+      245
+    ],
+    "reagents": [
+      [
+        11174,
+        1
+      ],
+      [
+        11176,
+        1
+      ],
+      [
+        11291,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 25126,
+    "name": "Lesser Wizard Oil",
+    "group": "Crafted",
+    "made": 20746,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      210,
+      null,
+      230
+    ],
+    "reagents": [
+      [
+        11137,
+        1
+      ],
+      [
+        17035,
+        2
+      ],
+      [
+        3372,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1249006,
+    "name": "Libram of Invocation",
+    "group": "Crafted",
+    "made": 249442,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      210,
+      225,
+      null,
+      265
+    ],
+    "reagents": [
+      [
+        11178,
+        3
+      ],
+      [
+        11175,
+        3
+      ],
+      [
+        11176,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        1
+      ],
+      [
+        2289,
+        4
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248974,
+    "name": "Talons of Wrath",
+    "group": "Crafted",
+    "made": 249441,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      210,
+      225,
+      null,
+      265
+    ],
+    "reagents": [
+      [
+        11178,
+        2
+      ],
+      [
+        11175,
+        4
+      ],
+      [
+        11176,
+        6
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        1
+      ],
+      [
+        11291,
+        1
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249015,
+    "name": "Totem of Ancestral Protection",
+    "group": "Crafted",
+    "made": 249443,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      210,
+      225,
+      null,
+      265
+    ],
+    "reagents": [
+      [
+        11178,
+        4
+      ],
+      [
+        11175,
+        2
+      ],
+      [
+        11176,
+        2
+      ],
+      [
+        249432,
+        4
+      ],
+      [
+        249410,
+        2
+      ],
+      [
+        11291,
+        2
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248509,
+    "name": "Dreambough Wand",
+    "group": "Crafted",
+    "made": 249234,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      215,
+      235,
+      null,
+      275
+    ],
+    "reagents": [
+      [
+        11174,
+        2
+      ],
+      [
+        11137,
+        1
+      ],
+      [
+        11291,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 13702,
+    "name": "Runed Truesilver Rod",
+    "group": "Crafted",
+    "made": 11145,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      220,
+      220,
+      null,
+      260
+    ],
+    "reagents": [
+      [
+        11144,
+        1
+      ],
+      [
+        7971,
+        1
+      ],
+      [
+        11135,
+        1
+      ],
+      [
+        11137,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249064,
+    "name": "Dreamstaff",
+    "group": "Crafted",
+    "made": 249454,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      220,
+      225,
+      null,
+      265
+    ],
+    "reagents": [
+      [
+        11178,
+        4
+      ],
+      [
+        11177,
+        4
+      ],
+      [
+        11291,
+        4
+      ],
+      [
+        11175,
+        6
+      ],
+      [
+        11176,
+        8
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        249430,
+        4
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249061,
+    "name": "Radiant Staff",
+    "group": "Crafted",
+    "made": 249453,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      220,
+      225,
+      null,
+      265
+    ],
+    "reagents": [
+      [
+        11178,
+        6
+      ],
+      [
+        11177,
+        2
+      ],
+      [
+        11291,
+        4
+      ],
+      [
+        11175,
+        4
+      ],
+      [
+        11176,
+        6
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        249430,
+        4
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249069,
+    "name": "Truesilver Conduit",
+    "group": "Crafted",
+    "made": 249455,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      220,
+      225,
+      null,
+      265
+    ],
+    "reagents": [
+      [
+        11178,
+        3
+      ],
+      [
+        11177,
+        1
+      ],
+      [
+        11291,
+        2
+      ],
+      [
+        11175,
+        2
+      ],
+      [
+        11176,
+        3
+      ],
+      [
+        249409,
+        1
+      ],
+      [
+        249430,
+        2
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249070,
+    "name": "Twisting Essence Jar",
+    "group": "Crafted",
+    "made": 249456,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      220,
+      225,
+      null,
+      265
+    ],
+    "reagents": [
+      [
+        6037,
+        4
+      ],
+      [
+        11175,
+        12
+      ],
+      [
+        11135,
+        12
+      ],
+      [
+        249409,
+        1
+      ],
+      [
+        249430,
+        2
+      ]
+    ],
+    "source": "120 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1248505,
+    "name": "Lesser Eternal Wand",
+    "group": "Crafted",
+    "made": 249232,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      245,
+      265,
+      null,
+      305
+    ],
+    "reagents": [
+      [
+        16202,
+        1
+      ],
+      [
+        11176,
+        1
+      ],
+      [
+        11291,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 17181,
+    "name": "Enchanted Leather",
+    "group": "Crafted",
+    "made": 12810,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      250,
+      250,
+      null,
+      260
+    ],
+    "reagents": [
+      [
+        8170,
+        1
+      ],
+      [
+        16202,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 17180,
+    "name": "Enchanted Thorium",
+    "group": "Crafted",
+    "made": 12655,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      250,
+      250,
+      null,
+      260
+    ],
+    "reagents": [
+      [
+        12359,
+        1
+      ],
+      [
+        11176,
+        3
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 25127,
+    "name": "Lesser Mana Oil",
+    "group": "Crafted",
+    "made": 20747,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      250,
+      260,
+      null,
+      280
+    ],
+    "reagents": [
+      [
+        11176,
+        1
+      ],
+      [
+        8831,
+        1
+      ],
+      [
+        8925,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1249114,
+    "name": "Dormant Heart of the Mountain",
+    "group": "Crafted",
+    "made": 249473,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      265,
+      285,
+      null,
+      325
+    ],
+    "reagents": [
+      [
+        11382,
+        1
+      ],
+      [
+        7080,
+        1
+      ],
+      [
+        14343,
+        3
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1249107,
+    "name": "Frozen Heart of the Mountain",
+    "group": "Crafted",
+    "made": 249469,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      265,
+      285,
+      null,
+      325
+    ],
+    "reagents": [
+      [
+        11382,
+        1
+      ],
+      [
+        12808,
+        1
+      ],
+      [
+        14343,
+        3
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1249112,
+    "name": "Molten Heart of the Mountain",
+    "group": "Crafted",
+    "made": 249470,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      265,
+      285,
+      null,
+      325
+    ],
+    "reagents": [
+      [
+        11382,
+        1
+      ],
+      [
+        7076,
+        1
+      ],
+      [
+        14343,
+        3
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 15596,
+    "name": "Smoking Heart of the Mountain",
+    "group": "Crafted",
+    "made": 11811,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      265,
+      285,
+      null,
+      325
+    ],
+    "reagents": [
+      [
+        11382,
+        1
+      ],
+      [
+        7078,
+        1
+      ],
+      [
+        14343,
+        3
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1248515,
+    "name": "Greater Eternal Wand",
+    "group": "Crafted",
+    "made": 249237,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      275,
+      285,
+      null,
+      305
+    ],
+    "reagents": [
+      [
+        16203,
+        2
+      ],
+      [
+        16204,
+        1
+      ],
+      [
+        11291,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 25128,
+    "name": "Wizard Oil",
+    "group": "Crafted",
+    "made": 20750,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      275,
+      285,
+      null,
+      305
+    ],
+    "reagents": [
+      [
+        16204,
+        3
+      ],
+      [
+        4625,
+        2
+      ],
+      [
+        8925,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1248650,
+    "name": "Brilliant Wand",
+    "group": "Crafted",
+    "made": 249385,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      275,
+      320,
+      null,
+      360
+    ],
+    "reagents": [
+      [
+        16203,
+        1
+      ],
+      [
+        16204,
+        3
+      ],
+      [
+        14344,
+        2
+      ],
+      [
+        11291,
+        1
+      ]
+    ],
+    "source": "180 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 20051,
+    "name": "Runed Arcanite Rod",
+    "group": "Crafted",
+    "made": 16207,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      290,
+      310,
+      null,
+      350
+    ],
+    "reagents": [
+      [
+        16206,
+        1
+      ],
+      [
+        13926,
+        1
+      ],
+      [
+        16204,
+        10
+      ],
+      [
+        16203,
+        4
+      ],
+      [
+        14343,
+        4
+      ],
+      [
+        14344,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1263082,
+    "name": "Arcane Forge",
+    "group": "Crafted",
+    "made": 279987,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      300,
+      null,
+      300
+    ],
+    "reagents": [
+      [
+        273128,
+        1
+      ],
+      [
+        14344,
+        2
+      ],
+      [
+        16203,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 25130,
+    "name": "Brilliant Mana Oil",
+    "group": "Crafted",
+    "made": 20748,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      310,
+      null,
+      330
+    ],
+    "reagents": [
+      [
+        14344,
+        2
+      ],
+      [
+        8831,
+        3
+      ],
+      [
+        18256,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 25129,
+    "name": "Brilliant Wizard Oil",
+    "group": "Crafted",
+    "made": 20749,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      310,
+      null,
+      330
+    ],
+    "reagents": [
+      [
+        14344,
+        2
+      ],
+      [
+        4625,
+        3
+      ],
+      [
+        18256,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1306524,
+    "name": "Idol of Swiftness",
+    "group": "Crafted",
+    "made": 279250,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      null,
+      325
+    ],
+    "reagents": [
+      [
+        274030,
+        1
+      ],
+      [
+        20725,
+        1
+      ],
+      [
+        16203,
+        2
+      ],
+      [
+        16204,
+        12
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1306525,
+    "name": "Idol of the Ursine Twins",
+    "group": "Crafted",
+    "made": 279251,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      null,
+      325
+    ],
+    "reagents": [
+      [
+        274030,
+        1
+      ],
+      [
+        20725,
+        1
+      ],
+      [
+        16203,
+        2
+      ],
+      [
+        16204,
+        12
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1306522,
+    "name": "Libram of Infusion",
+    "group": "Crafted",
+    "made": 279248,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      null,
+      325
+    ],
+    "reagents": [
+      [
+        274030,
+        1
+      ],
+      [
+        20725,
+        1
+      ],
+      [
+        16203,
+        2
+      ],
+      [
+        16204,
+        12
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1306521,
+    "name": "Steadfast Libram",
+    "group": "Crafted",
+    "made": 279247,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      null,
+      325
+    ],
+    "reagents": [
+      [
+        274030,
+        1
+      ],
+      [
+        20725,
+        1
+      ],
+      [
+        16203,
+        2
+      ],
+      [
+        16204,
+        12
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1306520,
+    "name": "Torch of Light",
+    "group": "Crafted",
+    "made": 279246,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      null,
+      325
+    ],
+    "reagents": [
+      [
+        274030,
+        2
+      ],
+      [
+        20725,
+        1
+      ],
+      [
+        14344,
+        6
+      ],
+      [
+        16202,
+        5
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1306523,
+    "name": "Totem of Urgency",
+    "group": "Crafted",
+    "made": 279249,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      null,
+      325
+    ],
+    "reagents": [
+      [
+        274030,
+        1
+      ],
+      [
+        20725,
+        1
+      ],
+      [
+        16203,
+        2
+      ],
+      [
+        16204,
+        12
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1249128,
+    "name": "Idol of the Dream",
+    "group": "Crafted",
+    "made": 220606,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      null,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        2
+      ],
+      [
+        16203,
+        4
+      ],
+      [
+        16204,
+        6
+      ],
+      [
+        249431,
+        8
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        11291,
+        4
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249152,
+    "name": "Libram of Holy Alacrity",
+    "group": "Crafted",
+    "made": 228175,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      null,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        4
+      ],
+      [
+        16203,
+        3
+      ],
+      [
+        16204,
+        4
+      ],
+      [
+        249431,
+        8
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        10308,
+        4
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1249154,
+    "name": "Totem of Thunder",
+    "group": "Crafted",
+    "made": 228176,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      null,
+      360
+    ],
+    "reagents": [
+      [
+        14344,
+        1
+      ],
+      [
+        16203,
+        8
+      ],
+      [
+        16204,
+        10
+      ],
+      [
+        249431,
+        8
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        11291,
+        4
+      ]
+    ],
+    "source": "240 Favor",
+    "unconfirmed": false
+  }
+]

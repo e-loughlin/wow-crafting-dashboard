@@ -646,7 +646,7 @@ class CraftingEngine:
             "Bolt of Linen Cloth": ("Linen Cloth", 2, 70),
             "Bolt of Woolen Cloth": ("Wool Cloth", 3, 50),
             "Bolt of Silk Cloth": ("Silk Cloth", 4, 100),
-            "Bolt of Mageweave": ("Mageweave Cloth", 4, 60),
+            "Bolt of Mageweave": ("Mageweave Cloth", 5, 60),
             "Bolt of Runecloth": ("Runecloth", 5, 80)
         }
         reagent_inventory: Dict[str, int] = {}
@@ -733,6 +733,16 @@ class CraftingEngine:
                 # Preference bonus for disenchantable greens to fuel Enchanting
                 if policy in ["balanced_profit", "self_sustaining"] and is_green and prob >= 0.50:
                     eff_cost_per_point -= 300
+
+                # Heavily penalize leveling recipes that require rare mob drops/gems/pearls/elixirs instead of standard cloth + vendor reagents:
+                rare_mats = [
+                    "Spider's Silk", "Ironweb Spider Silk", "Iridescent Pearl", "Shadowgem", "Jade", 
+                    "Fire Oil", "Elixir of Lesser Agility", "Golden Pearl", "Black Pearl", 
+                    "Elixir of Wisdom", "Elemental Earth", "Elemental Fire", "Heart of Fire", 
+                    "Globe of Water", "Breath of Wind", "Ichor of Undeath", "Ghost Dye", "Small Lustrous Pearl"
+                ]
+                if any(rg.get("item") in rare_mats for rg in r.get("reagents", [])):
+                    eff_cost_per_point += 100000
 
                 scored_candidates.append({
                     "recipe": r,

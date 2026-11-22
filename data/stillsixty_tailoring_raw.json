@@ -1,0 +1,13726 @@
+[
+  {
+    "id": 1257402,
+    "name": "Flame Circlet",
+    "group": "Head",
+    "made": 253953,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      125,
+      142,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        10
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        6371,
+        4
+      ],
+      [
+        2842,
+        1
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257404,
+    "name": "Pearly Circlet",
+    "group": "Head",
+    "made": 253957,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      125,
+      142,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        10
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        5498,
+        4
+      ],
+      [
+        2842,
+        1
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257400,
+    "name": "Pristine Circlet",
+    "group": "Head",
+    "made": 253949,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      125,
+      142,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        10
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        249427,
+        4
+      ],
+      [
+        2842,
+        1
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257403,
+    "name": "Shadow Circlet",
+    "group": "Head",
+    "made": 253955,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      125,
+      142,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        10
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        1210,
+        4
+      ],
+      [
+        2842,
+        1
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257405,
+    "name": "Shining Circlet",
+    "group": "Head",
+    "made": 253959,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      125,
+      142,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        10
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        249391,
+        4
+      ],
+      [
+        2842,
+        1
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257401,
+    "name": "Silky Circlet",
+    "group": "Head",
+    "made": 253951,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      125,
+      142,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        10
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        3182,
+        4
+      ],
+      [
+        2842,
+        1
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257415,
+    "name": "Filigreed Flame Circlet",
+    "group": "Head",
+    "made": 253979,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      130,
+      130,
+      130
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        6371,
+        6
+      ]
+    ],
+    "source": "Drop: Lorgus Jett",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257417,
+    "name": "Filigreed Pearly Circlet",
+    "group": "Head",
+    "made": 253983,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      130,
+      130,
+      130
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        5498,
+        6
+      ]
+    ],
+    "source": "Drop: Lorgus Jett",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257413,
+    "name": "Filigreed Pristine Circlet",
+    "group": "Head",
+    "made": 253975,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      130,
+      130,
+      130
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        249427,
+        6
+      ]
+    ],
+    "source": "Drop: Blind Hunter",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257416,
+    "name": "Filigreed Shadow Circlet",
+    "group": "Head",
+    "made": 253981,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      130,
+      130,
+      130
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        1210,
+        6
+      ]
+    ],
+    "source": "Drop: Lorgus Jett",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257418,
+    "name": "Filigreed Shining Circlet",
+    "group": "Head",
+    "made": 253985,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      130,
+      130,
+      130
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        249391,
+        6
+      ]
+    ],
+    "source": "Drop: Death Speaker Jargba",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257414,
+    "name": "Filigreed Silky Circlet",
+    "group": "Head",
+    "made": 253977,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      130,
+      130,
+      130
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        3182,
+        6
+      ]
+    ],
+    "source": "Drop: Dark Iron Ambassador",
+    "unconfirmed": false
+  },
+  {
+    "id": 8760,
+    "name": "Azure Silk Hood",
+    "group": "Head",
+    "made": 7048,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      120,
+      130,
+      135,
+      140
+    ],
+    "reagents": [
+      [
+        4305,
+        2
+      ],
+      [
+        6260,
+        2
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3857,
+    "name": "Enchanter's Cowl",
+    "group": "Head",
+    "made": 4322,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      130,
+      150,
+      165,
+      180
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        4337,
+        2
+      ]
+    ],
+    "source": "Vendor: Super-Seller 680 +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 8762,
+    "name": "Silk Headband",
+    "group": "Head",
+    "made": 7050,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      125,
+      135,
+      140,
+      145
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3858,
+    "name": "Shadow Hood",
+    "group": "Head",
+    "made": 4323,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      135,
+      155,
+      170,
+      185
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        4291,
+        1
+      ],
+      [
+        3824,
+        1
+      ]
+    ],
+    "source": "Drop: Otto",
+    "unconfirmed": true
+  },
+  {
+    "id": 1257433,
+    "name": "Earthen Silk Hood",
+    "group": "Head",
+    "made": 254015,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      150,
+      170,
+      185,
+      200
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        7067,
+        2
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1301540,
+    "name": "Azure Stormsewn Cowl",
+    "group": "Head",
+    "made": 277054,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      175,
+      185,
+      187,
+      190
+    ],
+    "reagents": [
+      [
+        4305,
+        7
+      ],
+      [
+        11134,
+        2
+      ],
+      [
+        8343,
+        1
+      ],
+      [
+        6260,
+        4
+      ]
+    ],
+    "source": "Vendor: Archmage Alvareaux",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301532,
+    "name": "Cloudy Stormsewn Cowl",
+    "group": "Head",
+    "made": 277046,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      175,
+      185,
+      187,
+      190
+    ],
+    "reagents": [
+      [
+        4305,
+        7
+      ],
+      [
+        11134,
+        2
+      ],
+      [
+        8343,
+        1
+      ],
+      [
+        2324,
+        8
+      ]
+    ],
+    "source": "Vendor: Sutara Plainstalker",
+    "unconfirmed": false
+  },
+  {
+    "id": 12059,
+    "name": "White Bandit Mask",
+    "group": "Head",
+    "made": 10008,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      180,
+      185,
+      190,
+      195
+    ],
+    "reagents": [
+      [
+        4339,
+        1
+      ],
+      [
+        2324,
+        1
+      ],
+      [
+        8343,
+        1
+      ]
+    ],
+    "source": "Drop: Molt Thorn",
+    "unconfirmed": false
+  },
+  {
+    "id": 12081,
+    "name": "Admiral's Hat",
+    "group": "Head",
+    "made": 10030,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      215,
+      230,
+      245
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        4589,
+        6
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Vendor: Cowardly Crosby \u00b7 Drop: Bloodsail Swabby",
+    "unconfirmed": false
+  },
+  {
+    "id": 12084,
+    "name": "Red Mageweave Headband",
+    "group": "Head",
+    "made": 10033,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      215,
+      230,
+      245
+    ],
+    "reagents": [
+      [
+        4339,
+        4
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Drop: Grimungous",
+    "unconfirmed": true
+  },
+  {
+    "id": 12086,
+    "name": "Shadoweave Mask",
+    "group": "Head",
+    "made": 10025,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      215,
+      230,
+      245
+    ],
+    "reagents": [
+      [
+        4339,
+        2
+      ],
+      [
+        10285,
+        8
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Quest: The Undermarket",
+    "unconfirmed": true
+  },
+  {
+    "id": 12083,
+    "name": "Stormcloth Headband",
+    "group": "Head",
+    "made": 10032,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      215,
+      230,
+      245
+    ],
+    "reagents": [
+      [
+        4339,
+        4
+      ],
+      [
+        7079,
+        4
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 12072,
+    "name": "Black Mageweave Headband",
+    "group": "Head",
+    "made": 10024,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      205,
+      220,
+      235
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12092,
+    "name": "Dreamweave Circlet",
+    "group": "Head",
+    "made": 10041,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      205,
+      220,
+      235,
+      250
+    ],
+    "reagents": [
+      [
+        4339,
+        8
+      ],
+      [
+        8153,
+        4
+      ],
+      [
+        10286,
+        2
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        6037,
+        1
+      ],
+      [
+        1529,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 18442,
+    "name": "Felcloth Hood",
+    "group": "Head",
+    "made": 14111,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      245,
+      260,
+      275,
+      290
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        14256,
+        4
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Zora",
+    "unconfirmed": true
+  },
+  {
+    "id": 18444,
+    "name": "Runecloth Headband",
+    "group": "Head",
+    "made": 13866,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      250,
+      265,
+      280,
+      295
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        14227,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Dreadlord",
+    "unconfirmed": true
+  },
+  {
+    "id": 1257494,
+    "name": "Earthenweave Crown",
+    "group": "Head",
+    "made": 254137,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      260,
+      275,
+      290,
+      305
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        7076,
+        3
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257493,
+    "name": "Ghostweave Hood",
+    "group": "Head",
+    "made": 254135,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      260,
+      275,
+      290,
+      305
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        9210,
+        3
+      ],
+      [
+        14227,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 18450,
+    "name": "Wizardweave Turban",
+    "group": "Head",
+    "made": 14130,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      260,
+      275,
+      290,
+      305
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        11176,
+        4
+      ],
+      [
+        7910,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Dark Caster",
+    "unconfirmed": true
+  },
+  {
+    "id": 18452,
+    "name": "Mooncloth Circlet",
+    "group": "Head",
+    "made": 14140,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      280,
+      295,
+      310,
+      325
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        14342,
+        6
+      ],
+      [
+        12800,
+        1
+      ],
+      [
+        12810,
+        2
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Drop: Vilebranch Speaker",
+    "unconfirmed": true
+  },
+  {
+    "id": 28481,
+    "name": "Sylvan Crown",
+    "group": "Head",
+    "made": 22757,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        12803,
+        2
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Vendor: Mishta",
+    "unconfirmed": true
+  },
+  {
+    "id": 3849,
+    "name": "Reinforced Woolen Shoulders",
+    "group": "Shoulder",
+    "made": 4315,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      95,
+      120,
+      137,
+      155
+    ],
+    "reagents": [
+      [
+        2997,
+        6
+      ],
+      [
+        2319,
+        2
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": "Drop: Rabid Dire Wolf",
+    "unconfirmed": false
+  },
+  {
+    "id": 3848,
+    "name": "Double-stitched Woolen Shoulders",
+    "group": "Shoulder",
+    "made": 4314,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      85,
+      110,
+      127,
+      145
+    ],
+    "reagents": [
+      [
+        2997,
+        3
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8795,
+    "name": "Azure Shoulders",
+    "group": "Shoulder",
+    "made": 7060,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      155,
+      175,
+      190,
+      205
+    ],
+    "reagents": [
+      [
+        4305,
+        6
+      ],
+      [
+        7072,
+        2
+      ],
+      [
+        6260,
+        2
+      ],
+      [
+        4291,
+        2
+      ]
+    ],
+    "source": "Drop: Deepstrider Giant",
+    "unconfirmed": true
+  },
+  {
+    "id": 8793,
+    "name": "Crimson Silk Shoulders",
+    "group": "Shoulder",
+    "made": 7059,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      155,
+      175,
+      190,
+      205
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        6371,
+        2
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        4291,
+        2
+      ]
+    ],
+    "source": "Drop: Mountain Yeti",
+    "unconfirmed": false
+  },
+  {
+    "id": 8774,
+    "name": "Green Silken Shoulders",
+    "group": "Shoulder",
+    "made": 7057,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      145,
+      165,
+      180,
+      195
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        4291,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257442,
+    "name": "Earthen Silk Shoulders",
+    "group": "Shoulder",
+    "made": 254033,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      170,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4305,
+        6
+      ],
+      [
+        7067,
+        2
+      ],
+      [
+        4291,
+        3
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1301541,
+    "name": "Azure Stormsewn Epaulets",
+    "group": "Shoulder",
+    "made": 277055,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      175,
+      185,
+      187,
+      190
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        11134,
+        1
+      ],
+      [
+        8343,
+        1
+      ],
+      [
+        6260,
+        3
+      ]
+    ],
+    "source": "Vendor: Archmage Alvareaux",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301533,
+    "name": "Cloudy Stormsewn Epaulets",
+    "group": "Shoulder",
+    "made": 277047,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      175,
+      185,
+      187,
+      190
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        11134,
+        1
+      ],
+      [
+        8343,
+        1
+      ],
+      [
+        2324,
+        6
+      ]
+    ],
+    "source": "Vendor: Sutara Plainstalker",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257452,
+    "name": "Netherflame Shoulders",
+    "group": "Shoulder",
+    "made": 254053,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      195,
+      210,
+      225,
+      240
+    ],
+    "reagents": [
+      [
+        4339,
+        16
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        7077,
+        8
+      ],
+      [
+        11175,
+        2
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257451,
+    "name": "Netherfroth Shoulders",
+    "group": "Shoulder",
+    "made": 254051,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      195,
+      210,
+      225,
+      240
+    ],
+    "reagents": [
+      [
+        4339,
+        16
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        7079,
+        8
+      ],
+      [
+        11175,
+        2
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257450,
+    "name": "Nethergeld Shoulders",
+    "group": "Shoulder",
+    "made": 254049,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      195,
+      210,
+      225,
+      240
+    ],
+    "reagents": [
+      [
+        4339,
+        16
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        3577,
+        8
+      ],
+      [
+        11175,
+        2
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257455,
+    "name": "Netherlight Shoulders",
+    "group": "Shoulder",
+    "made": 254059,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      195,
+      210,
+      225,
+      240
+    ],
+    "reagents": [
+      [
+        4339,
+        16
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        11178,
+        8
+      ],
+      [
+        11175,
+        2
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257453,
+    "name": "Netherpearl Shoulders",
+    "group": "Shoulder",
+    "made": 254055,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      195,
+      210,
+      225,
+      240
+    ],
+    "reagents": [
+      [
+        4339,
+        16
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        7971,
+        8
+      ],
+      [
+        11175,
+        2
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257454,
+    "name": "Nethershine Shoulders",
+    "group": "Shoulder",
+    "made": 254057,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      195,
+      210,
+      225,
+      240
+    ],
+    "reagents": [
+      [
+        4339,
+        16
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        13926,
+        8
+      ],
+      [
+        11175,
+        2
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 12078,
+    "name": "Red Mageweave Shoulders",
+    "group": "Shoulder",
+    "made": 10029,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      195,
+      210,
+      225,
+      240
+    ],
+    "reagents": [
+      [
+        4339,
+        4
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        8343,
+        3
+      ]
+    ],
+    "source": "Drop: Caretaker Weston",
+    "unconfirmed": true
+  },
+  {
+    "id": 12087,
+    "name": "Stormcloth Shoulders",
+    "group": "Shoulder",
+    "made": 10038,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      215,
+      230,
+      245
+    ],
+    "reagents": [
+      [
+        4339,
+        5
+      ],
+      [
+        7079,
+        6
+      ],
+      [
+        8343,
+        3
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 12074,
+    "name": "Black Mageweave Shoulders",
+    "group": "Shoulder",
+    "made": 10027,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      205,
+      220,
+      235
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12076,
+    "name": "Shadoweave Shoulders",
+    "group": "Shoulder",
+    "made": 10028,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      195,
+      210,
+      225,
+      240
+    ],
+    "reagents": [
+      [
+        4339,
+        5
+      ],
+      [
+        10285,
+        4
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257485,
+    "name": "Earthenweave Mantle",
+    "group": "Shoulder",
+    "made": 254119,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      240,
+      255,
+      270,
+      285
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        7076,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257489,
+    "name": "Ghostweave Mantle",
+    "group": "Shoulder",
+    "made": 254127,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      250,
+      265,
+      280,
+      295
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        9210,
+        3
+      ],
+      [
+        14227,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 18449,
+    "name": "Runecloth Shoulders",
+    "group": "Shoulder",
+    "made": 13867,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      260,
+      275,
+      290,
+      305
+    ],
+    "reagents": [
+      [
+        14048,
+        7
+      ],
+      [
+        14227,
+        2
+      ],
+      [
+        8170,
+        4
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Nathanos Blightcaller",
+    "unconfirmed": true
+  },
+  {
+    "id": 18453,
+    "name": "Felcloth Shoulders",
+    "group": "Shoulder",
+    "made": 14112,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      265,
+      280,
+      295,
+      310
+    ],
+    "reagents": [
+      [
+        14048,
+        7
+      ],
+      [
+        14256,
+        6
+      ],
+      [
+        12662,
+        4
+      ],
+      [
+        8170,
+        4
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Drop: Scarlet Interrogator",
+    "unconfirmed": true
+  },
+  {
+    "id": 18448,
+    "name": "Mooncloth Shoulders",
+    "group": "Shoulder",
+    "made": 14139,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      275,
+      290,
+      305,
+      320
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        14342,
+        5
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Huntsman Radley",
+    "unconfirmed": true
+  },
+  {
+    "id": 23665,
+    "name": "Argent Shoulders",
+    "group": "Shoulder",
+    "made": 19059,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      290,
+      305,
+      320,
+      335
+    ],
+    "reagents": [
+      [
+        14342,
+        5
+      ],
+      [
+        12809,
+        2
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Vendor: Quartermaster Miranda Breechlock +2",
+    "unconfirmed": true
+  },
+  {
+    "id": 23663,
+    "name": "Mantle of the Timbermaw",
+    "group": "Shoulder",
+    "made": 19050,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      290,
+      305,
+      319,
+      334
+    ],
+    "reagents": [
+      [
+        14342,
+        5
+      ],
+      [
+        7076,
+        5
+      ],
+      [
+        12803,
+        5
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Vendor: Meilosh",
+    "unconfirmed": true
+  },
+  {
+    "id": 20848,
+    "name": "Flarecore Mantle",
+    "group": "Shoulder",
+    "made": 16980,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14048,
+        12
+      ],
+      [
+        17010,
+        4
+      ],
+      [
+        17011,
+        4
+      ],
+      [
+        12810,
+        6
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Vendor: Lokhtos Darkbargainer",
+    "unconfirmed": true
+  },
+  {
+    "id": 28482,
+    "name": "Sylvan Shoulders",
+    "group": "Shoulder",
+    "made": 22758,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14048,
+        2
+      ],
+      [
+        12803,
+        4
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Vendor: Mishta",
+    "unconfirmed": true
+  },
+  {
+    "id": 1292979,
+    "name": "Demonheart Spaulders",
+    "group": "Shoulder",
+    "made": 273942,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292943,
+    "name": "Manaflare Mantle",
+    "group": "Shoulder",
+    "made": 273906,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292959,
+    "name": "Mantle of Conviction",
+    "group": "Shoulder",
+    "made": 273922,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292963,
+    "name": "Pauldrons of Conviction",
+    "group": "Shoulder",
+    "made": 273926,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 2387,
+    "name": "Linen Cloak",
+    "group": "Back",
+    "made": 2570,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      1,
+      35,
+      47,
+      60
+    ],
+    "reagents": [
+      [
+        2996,
+        1
+      ],
+      [
+        2320,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 2397,
+    "name": "Reinforced Linen Cape",
+    "group": "Back",
+    "made": 2580,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      35,
+      60,
+      77,
+      95
+    ],
+    "reagents": [
+      [
+        2996,
+        2
+      ],
+      [
+        2320,
+        3
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 2402,
+    "name": "Woolen Cape",
+    "group": "Back",
+    "made": 2584,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      55,
+      80,
+      97,
+      115
+    ],
+    "reagents": [
+      [
+        2997,
+        1
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3844,
+    "name": "Heavy Woolen Cloak",
+    "group": "Back",
+    "made": 4311,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      80,
+      105,
+      122,
+      140
+    ],
+    "reagents": [
+      [
+        2997,
+        3
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        5498,
+        2
+      ]
+    ],
+    "source": "Drop: Kolkar Stormseer",
+    "unconfirmed": false
+  },
+  {
+    "id": 6521,
+    "name": "Pearl-clasped Cloak",
+    "group": "Back",
+    "made": 5542,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      70,
+      95,
+      112,
+      130
+    ],
+    "reagents": [
+      [
+        2997,
+        3
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        5498,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8786,
+    "name": "Azure Silk Cloak",
+    "group": "Back",
+    "made": 7053,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      160,
+      175,
+      190
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        6260,
+        2
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": "Vendor: Brienna Starglow +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 8789,
+    "name": "Crimson Silk Cloak",
+    "group": "Back",
+    "made": 7056,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      145,
+      165,
+      180,
+      195
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        6371,
+        2
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": "Vendor: Super-Seller 680 +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 3862,
+    "name": "Icy Cloak",
+    "group": "Back",
+    "made": 4327,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      165,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        3829,
+        1
+      ],
+      [
+        4337,
+        2
+      ]
+    ],
+    "source": "Vendor: Micha Yance +1",
+    "unconfirmed": true
+  },
+  {
+    "id": 3861,
+    "name": "Long Silken Cloak",
+    "group": "Back",
+    "made": 4326,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      150,
+      170,
+      185,
+      200
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        3827,
+        1
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 18409,
+    "name": "Runecloth Cloak",
+    "group": "Back",
+    "made": 13860,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      220,
+      240,
+      255,
+      270
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        14227,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Vendor: Darnall",
+    "unconfirmed": false
+  },
+  {
+    "id": 18420,
+    "name": "Brightcloth Cloak",
+    "group": "Back",
+    "made": 14103,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      230,
+      245,
+      260,
+      275
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        3577,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Uhk'loc",
+    "unconfirmed": true
+  },
+  {
+    "id": 18418,
+    "name": "Cindercloth Cloak",
+    "group": "Back",
+    "made": 14044,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      230,
+      245,
+      260,
+      275
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        7078,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Thaurissan Firewalker",
+    "unconfirmed": true
+  },
+  {
+    "id": 18422,
+    "name": "Cloak of Fire",
+    "group": "Back",
+    "made": 14134,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      235,
+      250,
+      265,
+      280
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        7078,
+        4
+      ],
+      [
+        7077,
+        4
+      ],
+      [
+        7068,
+        4
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Overmaster Pyron",
+    "unconfirmed": true
+  },
+  {
+    "id": 22870,
+    "name": "Cloak of Warding",
+    "group": "Back",
+    "made": 18413,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      280,
+      295,
+      310,
+      325
+    ],
+    "reagents": [
+      [
+        14048,
+        12
+      ],
+      [
+        12809,
+        4
+      ],
+      [
+        12360,
+        1
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Drop: Gordok Reaver",
+    "unconfirmed": true
+  },
+  {
+    "id": 1306544,
+    "name": "Cloak of Earth and Sky",
+    "group": "Back",
+    "made": 279270,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      317,
+      325
+    ],
+    "reagents": [
+      [
+        274030,
+        1
+      ],
+      [
+        14342,
+        1
+      ],
+      [
+        14048,
+        5
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1306543,
+    "name": "Fel Cape",
+    "group": "Back",
+    "made": 279269,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      317,
+      325
+    ],
+    "reagents": [
+      [
+        274030,
+        1
+      ],
+      [
+        14342,
+        1
+      ],
+      [
+        14048,
+        5
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 28210,
+    "name": "Gaea's Embrace",
+    "group": "Back",
+    "made": 22660,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        19726,
+        1
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        12803,
+        4
+      ],
+      [
+        14227,
+        4
+      ]
+    ],
+    "source": "Vendor: Mishta",
+    "unconfirmed": true
+  },
+  {
+    "id": 28208,
+    "name": "Glacial Cloak",
+    "group": "Back",
+    "made": 22658,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        22682,
+        5
+      ],
+      [
+        14048,
+        4
+      ],
+      [
+        7080,
+        2
+      ],
+      [
+        14227,
+        4
+      ]
+    ],
+    "source": "Quest",
+    "unconfirmed": false
+  },
+  {
+    "id": 2389,
+    "name": "Red Linen Robe",
+    "group": "Chest",
+    "made": 2572,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      25,
+      50,
+      67,
+      85
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        2
+      ],
+      [
+        2604,
+        2
+      ]
+    ],
+    "source": "Drop: Bloodfeather Fury",
+    "unconfirmed": false
+  },
+  {
+    "id": 7630,
+    "name": "Blue Linen Vest",
+    "group": "Chest",
+    "made": 6240,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      35,
+      60,
+      77,
+      95
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        1
+      ],
+      [
+        6260,
+        1
+      ]
+    ],
+    "source": "Vendor: Valdaron +4",
+    "unconfirmed": false
+  },
+  {
+    "id": 7629,
+    "name": "Red Linen Vest",
+    "group": "Chest",
+    "made": 6239,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      35,
+      60,
+      77,
+      95
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        1
+      ],
+      [
+        2604,
+        1
+      ]
+    ],
+    "source": "Drop: Hippogryph Matriarch",
+    "unconfirmed": false
+  },
+  {
+    "id": 2385,
+    "name": "Brown Linen Vest",
+    "group": "Chest",
+    "made": 2568,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      10,
+      45,
+      57,
+      70
+    ],
+    "reagents": [
+      [
+        2996,
+        1
+      ],
+      [
+        2320,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7633,
+    "name": "Blue Linen Robe",
+    "group": "Chest",
+    "made": 6242,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      45,
+      70,
+      87,
+      105
+    ],
+    "reagents": [
+      [
+        2996,
+        4
+      ],
+      [
+        2320,
+        2
+      ],
+      [
+        6260,
+        2
+      ]
+    ],
+    "source": "Vendor: Elynna +4",
+    "unconfirmed": false
+  },
+  {
+    "id": 7623,
+    "name": "Brown Linen Robe",
+    "group": "Chest",
+    "made": 6238,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      25,
+      50,
+      67,
+      85
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8465,
+    "name": "Simple Dress",
+    "group": "Chest",
+    "made": 6786,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      25,
+      50,
+      67,
+      85
+    ],
+    "reagents": [
+      [
+        2996,
+        2
+      ],
+      [
+        2320,
+        1
+      ],
+      [
+        6260,
+        1
+      ],
+      [
+        2324,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7624,
+    "name": "White Linen Robe",
+    "group": "Chest",
+    "made": 6241,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      25,
+      50,
+      67,
+      85
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        1
+      ],
+      [
+        2324,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301463,
+    "name": "Azure Stormsewn Vest",
+    "group": "Chest",
+    "made": 277034,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      60,
+      65,
+      67,
+      70
+    ],
+    "reagents": [
+      [
+        2996,
+        5
+      ],
+      [
+        2320,
+        2
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301439,
+    "name": "Cloudy Stormsewn Vest",
+    "group": "Chest",
+    "made": 277010,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      60,
+      65,
+      67,
+      70
+    ],
+    "reagents": [
+      [
+        2996,
+        5
+      ],
+      [
+        2320,
+        2
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 2395,
+    "name": "Barbaric Linen Vest",
+    "group": "Chest",
+    "made": 2578,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      40,
+      65,
+      82,
+      100
+    ],
+    "reagents": [
+      [
+        2996,
+        4
+      ],
+      [
+        2318,
+        1
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257378,
+    "name": "Filigreed Flame Gown",
+    "group": "Chest",
+    "made": 253905,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      80,
+      80,
+      80
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        6371,
+        2
+      ]
+    ],
+    "source": "Drop: Fel Steed",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257380,
+    "name": "Filigreed Pearly Gown",
+    "group": "Chest",
+    "made": 253909,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      80,
+      80,
+      80
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        5498,
+        2
+      ]
+    ],
+    "source": "Drop: Fel Steed",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257376,
+    "name": "Filigreed Pristine Gown",
+    "group": "Chest",
+    "made": 253901,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      80,
+      80,
+      80
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        249427,
+        2
+      ]
+    ],
+    "source": "Drop: Fel Steed",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257379,
+    "name": "Filigreed Shadow Gown",
+    "group": "Chest",
+    "made": 253907,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      80,
+      80,
+      80
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        1210,
+        2
+      ]
+    ],
+    "source": "Drop: Fel Steed",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257381,
+    "name": "Filigreed Shining Gown",
+    "group": "Chest",
+    "made": 253911,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      80,
+      80,
+      80
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        249391,
+        2
+      ]
+    ],
+    "source": "Drop: Bazzalan",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257377,
+    "name": "Filigreed Silky Gown",
+    "group": "Chest",
+    "made": 253903,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      80,
+      80,
+      80
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        3182,
+        2
+      ]
+    ],
+    "source": "Drop: Fel Steed",
+    "unconfirmed": false
+  },
+  {
+    "id": 7639,
+    "name": "Blue Overalls",
+    "group": "Chest",
+    "made": 6263,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      75,
+      100,
+      117,
+      135
+    ],
+    "reagents": [
+      [
+        2997,
+        4
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        6260,
+        2
+      ]
+    ],
+    "source": "Vendor: Alexandra Bolero +4",
+    "unconfirmed": false
+  },
+  {
+    "id": 2403,
+    "name": "Gray Woolen Robe",
+    "group": "Chest",
+    "made": 2585,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      80,
+      105,
+      122,
+      140
+    ],
+    "reagents": [
+      [
+        2997,
+        4
+      ],
+      [
+        2321,
+        3
+      ],
+      [
+        4340,
+        1
+      ]
+    ],
+    "source": "Drop: Raging Cliff Stormer",
+    "unconfirmed": false
+  },
+  {
+    "id": 2399,
+    "name": "Green Woolen Vest",
+    "group": "Chest",
+    "made": 2582,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      60,
+      85,
+      102,
+      120
+    ],
+    "reagents": [
+      [
+        2997,
+        2
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        2605,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7636,
+    "name": "Green Woolen Robe",
+    "group": "Chest",
+    "made": 6243,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      75,
+      90,
+      107,
+      125
+    ],
+    "reagents": [
+      [
+        2997,
+        3
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        2605,
+        1
+      ]
+    ],
+    "source": "Quest",
+    "unconfirmed": false
+  },
+  {
+    "id": 7643,
+    "name": "Greater Adept's Robe",
+    "group": "Chest",
+    "made": 6264,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      90,
+      115,
+      132,
+      150
+    ],
+    "reagents": [
+      [
+        2997,
+        5
+      ],
+      [
+        2321,
+        3
+      ],
+      [
+        2604,
+        3
+      ]
+    ],
+    "source": "Vendor: Elynna +5",
+    "unconfirmed": false
+  },
+  {
+    "id": 8467,
+    "name": "White Woolen Dress",
+    "group": "Chest",
+    "made": 6787,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      85,
+      110,
+      127,
+      145
+    ],
+    "reagents": [
+      [
+        2997,
+        3
+      ],
+      [
+        2324,
+        4
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257408,
+    "name": "Flame Gown",
+    "group": "Chest",
+    "made": 253965,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      110,
+      130,
+      145,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        12
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        6371,
+        6
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257410,
+    "name": "Pearly Gown",
+    "group": "Chest",
+    "made": 253969,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      110,
+      130,
+      145,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        12
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        5498,
+        6
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257406,
+    "name": "Pristine Gown",
+    "group": "Chest",
+    "made": 253961,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      110,
+      130,
+      145,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        12
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        249427,
+        6
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257409,
+    "name": "Shadow Gown",
+    "group": "Chest",
+    "made": 253967,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      110,
+      130,
+      145,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        12
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        1210,
+        6
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257411,
+    "name": "Shining Gown",
+    "group": "Chest",
+    "made": 253971,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      110,
+      130,
+      145,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        12
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        249391,
+        6
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257407,
+    "name": "Silky Gown",
+    "group": "Chest",
+    "made": 253963,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      110,
+      130,
+      145,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        12
+      ],
+      [
+        4291,
+        2
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        3182,
+        6
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 6692,
+    "name": "Robes of Arcana",
+    "group": "Chest",
+    "made": 5770,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      125,
+      145,
+      160,
+      175
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        3182,
+        2
+      ]
+    ],
+    "source": "Drop: Dark Strand Voidcaller",
+    "unconfirmed": true
+  },
+  {
+    "id": 6690,
+    "name": "Lesser Wizard's Robe",
+    "group": "Chest",
+    "made": 5766,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      110,
+      130,
+      145,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        2
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        3182,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8784,
+    "name": "Green Silk Armor",
+    "group": "Chest",
+    "made": 7065,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      130,
+      150,
+      165,
+      180
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        2605,
+        2
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": "Drop: Scorpashi Lasher",
+    "unconfirmed": false
+  },
+  {
+    "id": 12091,
+    "name": "White Wedding Dress",
+    "group": "Chest",
+    "made": 10040,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      145,
+      150,
+      155
+    ],
+    "reagents": [
+      [
+        4339,
+        5
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        2324,
+        1
+      ]
+    ],
+    "source": "Vendor: Alexandra Bolero +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 12093,
+    "name": "Tuxedo Jacket",
+    "group": "Chest",
+    "made": 10036,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      155,
+      170,
+      185
+    ],
+    "reagents": [
+      [
+        4339,
+        5
+      ],
+      [
+        8343,
+        3
+      ]
+    ],
+    "source": "Vendor: Outfitter Eric +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 3859,
+    "name": "Azure Silk Vest",
+    "group": "Chest",
+    "made": 4324,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      125,
+      145,
+      160,
+      175
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        6260,
+        4
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8764,
+    "name": "Earthen Vest",
+    "group": "Chest",
+    "made": 7051,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      135,
+      155,
+      170,
+      185
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        7067,
+        1
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8791,
+    "name": "Crimson Silk Vest",
+    "group": "Chest",
+    "made": 7058,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      150,
+      170,
+      180,
+      190
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8802,
+    "name": "Crimson Silk Robe",
+    "group": "Chest",
+    "made": 7063,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      170,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        7068,
+        4
+      ],
+      [
+        3827,
+        2
+      ],
+      [
+        2604,
+        4
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": "Vendor: Stitch Pinwizzle +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 8770,
+    "name": "Robe of Power",
+    "group": "Chest",
+    "made": 7054,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      155,
+      175,
+      190,
+      205
+    ],
+    "reagents": [
+      [
+        4339,
+        2
+      ],
+      [
+        7067,
+        2
+      ],
+      [
+        7070,
+        2
+      ],
+      [
+        7068,
+        2
+      ],
+      [
+        7069,
+        2
+      ],
+      [
+        4291,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12056,
+    "name": "Red Mageweave Vest",
+    "group": "Chest",
+    "made": 10007,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      180,
+      195,
+      210,
+      225
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        8343,
+        1
+      ]
+    ],
+    "source": "Drop: Anathemus",
+    "unconfirmed": true
+  },
+  {
+    "id": 12048,
+    "name": "Black Mageweave Vest",
+    "group": "Chest",
+    "made": 9998,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      170,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        2
+      ],
+      [
+        4291,
+        3
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12050,
+    "name": "Black Mageweave Robe",
+    "group": "Chest",
+    "made": 10001,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      175,
+      190,
+      205,
+      220
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        8343,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12068,
+    "name": "Stormcloth Vest",
+    "group": "Chest",
+    "made": 10020,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      205,
+      220,
+      235
+    ],
+    "reagents": [
+      [
+        4339,
+        5
+      ],
+      [
+        7079,
+        3
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 12055,
+    "name": "Shadoweave Robe",
+    "group": "Chest",
+    "made": 10004,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      180,
+      195,
+      210,
+      225
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        10285,
+        2
+      ],
+      [
+        8343,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12077,
+    "name": "Simple Black Dress",
+    "group": "Chest",
+    "made": 10053,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      195,
+      200,
+      205,
+      210
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        2325,
+        1
+      ],
+      [
+        8343,
+        1
+      ],
+      [
+        2324,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12069,
+    "name": "Cindercloth Robe",
+    "group": "Chest",
+    "made": 10042,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      205,
+      220,
+      235
+    ],
+    "reagents": [
+      [
+        4339,
+        5
+      ],
+      [
+        7077,
+        2
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12070,
+    "name": "Dreamweave Vest",
+    "group": "Chest",
+    "made": 10021,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      205,
+      220,
+      235
+    ],
+    "reagents": [
+      [
+        4339,
+        6
+      ],
+      [
+        8153,
+        6
+      ],
+      [
+        10286,
+        2
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 18404,
+    "name": "Frostweave Robe",
+    "group": "Chest",
+    "made": 13868,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      210,
+      225,
+      240,
+      255
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        7079,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Master Feardred",
+    "unconfirmed": true
+  },
+  {
+    "id": 18403,
+    "name": "Frostweave Tunic",
+    "group": "Chest",
+    "made": 13869,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      210,
+      225,
+      240,
+      255
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        7079,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Veyzhak the Cannibal",
+    "unconfirmed": true
+  },
+  {
+    "id": 18408,
+    "name": "Cindercloth Vest",
+    "group": "Chest",
+    "made": 14042,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        7077,
+        3
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Twilight Fire Guard",
+    "unconfirmed": true
+  },
+  {
+    "id": 18406,
+    "name": "Runecloth Robe",
+    "group": "Chest",
+    "made": 13858,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        14227,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Vendor: Darnall",
+    "unconfirmed": false
+  },
+  {
+    "id": 18407,
+    "name": "Runecloth Tunic",
+    "group": "Chest",
+    "made": 13857,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        14227,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Emerald Ooze",
+    "unconfirmed": true
+  },
+  {
+    "id": 18414,
+    "name": "Brightcloth Robe",
+    "group": "Chest",
+    "made": 14100,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      225,
+      240,
+      255,
+      270
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        3577,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Zul'Brin Warpbranch",
+    "unconfirmed": true
+  },
+  {
+    "id": 18416,
+    "name": "Ghostweave Vest",
+    "group": "Chest",
+    "made": 14141,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      225,
+      240,
+      255,
+      270
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        9210,
+        4
+      ],
+      [
+        14227,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Unseen Servant",
+    "unconfirmed": true
+  },
+  {
+    "id": 18436,
+    "name": "Robe of Winter Night",
+    "group": "Chest",
+    "made": 14136,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      245,
+      260,
+      275,
+      290
+    ],
+    "reagents": [
+      [
+        14048,
+        10
+      ],
+      [
+        14256,
+        12
+      ],
+      [
+        12808,
+        4
+      ],
+      [
+        7080,
+        4
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Cobalt Mageweaver",
+    "unconfirmed": true
+  },
+  {
+    "id": 1257486,
+    "name": "Earthenweave Vest",
+    "group": "Chest",
+    "made": 254121,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      250,
+      265,
+      280,
+      295
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        7076,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 18446,
+    "name": "Wizardweave Robe",
+    "group": "Chest",
+    "made": 14128,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      255,
+      270,
+      285,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        11176,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Dark Caster",
+    "unconfirmed": true
+  },
+  {
+    "id": 18451,
+    "name": "Felcloth Robe",
+    "group": "Chest",
+    "made": 14106,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      260,
+      275,
+      290,
+      305
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        14256,
+        8
+      ],
+      [
+        12662,
+        4
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Drop: Dreamtracker",
+    "unconfirmed": true
+  },
+  {
+    "id": 18447,
+    "name": "Mooncloth Vest",
+    "group": "Chest",
+    "made": 14138,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      270,
+      285,
+      300,
+      315
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        14342,
+        4
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Black Dragonspawn",
+    "unconfirmed": true
+  },
+  {
+    "id": 22902,
+    "name": "Mooncloth Robe",
+    "group": "Chest",
+    "made": 18486,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      275,
+      290,
+      305,
+      320
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        14342,
+        4
+      ],
+      [
+        13926,
+        2
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Vendor: Shen'dralar Provisioner",
+    "unconfirmed": true
+  },
+  {
+    "id": 18457,
+    "name": "Robe of the Archmage",
+    "group": "Chest",
+    "made": 14152,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      295,
+      310,
+      325,
+      340
+    ],
+    "reagents": [
+      [
+        14048,
+        12
+      ],
+      [
+        7078,
+        8
+      ],
+      [
+        7082,
+        8
+      ],
+      [
+        7076,
+        8
+      ],
+      [
+        7080,
+        8
+      ],
+      [
+        14341,
+        2
+      ],
+      [
+        249431,
+        10
+      ]
+    ],
+    "source": "Drop: Firebrand Pyromancer",
+    "unconfirmed": true
+  },
+  {
+    "id": 18458,
+    "name": "Robe of the Void",
+    "group": "Chest",
+    "made": 14153,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      295,
+      310,
+      325,
+      340
+    ],
+    "reagents": [
+      [
+        14048,
+        12
+      ],
+      [
+        12662,
+        20
+      ],
+      [
+        14256,
+        40
+      ],
+      [
+        7078,
+        8
+      ],
+      [
+        12808,
+        8
+      ],
+      [
+        14341,
+        2
+      ],
+      [
+        249431,
+        10
+      ]
+    ],
+    "source": "Drop: Darkmaster Gandling",
+    "unconfirmed": false
+  },
+  {
+    "id": 18456,
+    "name": "Truefaith Vestments",
+    "group": "Chest",
+    "made": 14154,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      295,
+      310,
+      325,
+      340
+    ],
+    "reagents": [
+      [
+        14048,
+        12
+      ],
+      [
+        14342,
+        8
+      ],
+      [
+        12811,
+        2
+      ],
+      [
+        13926,
+        2
+      ],
+      [
+        9210,
+        8
+      ],
+      [
+        14341,
+        2
+      ],
+      [
+        249431,
+        10
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": false
+  },
+  {
+    "id": 1306540,
+    "name": "Robes of Fiery Devastation",
+    "group": "Chest",
+    "made": 279266,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      317,
+      325
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        3
+      ],
+      [
+        14048,
+        9
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 24091,
+    "name": "Bloodvine Vest",
+    "group": "Chest",
+    "made": 19682,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14342,
+        3
+      ],
+      [
+        19726,
+        5
+      ],
+      [
+        12804,
+        4
+      ],
+      [
+        14048,
+        4
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Vendor: Rin'wosho the Trader",
+    "unconfirmed": true
+  },
+  {
+    "id": 23666,
+    "name": "Flarecore Robe",
+    "group": "Chest",
+    "made": 19156,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14342,
+        10
+      ],
+      [
+        17010,
+        2
+      ],
+      [
+        17011,
+        3
+      ],
+      [
+        7078,
+        6
+      ],
+      [
+        14227,
+        4
+      ]
+    ],
+    "source": "Vendor: Lokhtos Darkbargainer",
+    "unconfirmed": true
+  },
+  {
+    "id": 28480,
+    "name": "Sylvan Vest",
+    "group": "Chest",
+    "made": 22756,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        19726,
+        2
+      ],
+      [
+        12803,
+        2
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Vendor: Mishta",
+    "unconfirmed": true
+  },
+  {
+    "id": 28207,
+    "name": "Glacial Vest",
+    "group": "Chest",
+    "made": 22652,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        22682,
+        7
+      ],
+      [
+        14048,
+        8
+      ],
+      [
+        7080,
+        6
+      ],
+      [
+        14227,
+        8
+      ]
+    ],
+    "source": "Quest",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301464,
+    "name": "Azure Stormsewn Cuffs",
+    "group": "Wrist",
+    "made": 277035,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      50,
+      55,
+      57,
+      60
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        3
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301440,
+    "name": "Cloudy Stormsewn Cuffs",
+    "group": "Wrist",
+    "made": 277011,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      50,
+      55,
+      57,
+      60
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        3
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 3841,
+    "name": "Green Linen Bracers",
+    "group": "Wrist",
+    "made": 4308,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      35,
+      60,
+      77,
+      95
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        2
+      ],
+      [
+        2605,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257435,
+    "name": "Earthen Silk Cuffs",
+    "group": "Wrist",
+    "made": 254019,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      165,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        7067,
+        1
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": "Drop: Mirefin Murloc",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257458,
+    "name": "Netherflame Cuffs",
+    "group": "Wrist",
+    "made": 254065,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      205,
+      220,
+      235,
+      250
+    ],
+    "reagents": [
+      [
+        4339,
+        18
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        7077,
+        10
+      ],
+      [
+        11175,
+        4
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257457,
+    "name": "Netherfroth Cuffs",
+    "group": "Wrist",
+    "made": 254063,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      205,
+      220,
+      235,
+      250
+    ],
+    "reagents": [
+      [
+        4339,
+        18
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        7079,
+        10
+      ],
+      [
+        11175,
+        4
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257456,
+    "name": "Nethergeld Cuffs",
+    "group": "Wrist",
+    "made": 254061,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      205,
+      220,
+      235,
+      250
+    ],
+    "reagents": [
+      [
+        4339,
+        18
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        3577,
+        10
+      ],
+      [
+        11175,
+        4
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257461,
+    "name": "Netherlight Cuffs",
+    "group": "Wrist",
+    "made": 254071,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      205,
+      220,
+      235,
+      250
+    ],
+    "reagents": [
+      [
+        4339,
+        18
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        11178,
+        10
+      ],
+      [
+        11175,
+        4
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257459,
+    "name": "Netherpearl Cuffs",
+    "group": "Wrist",
+    "made": 254067,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      205,
+      220,
+      235,
+      250
+    ],
+    "reagents": [
+      [
+        4339,
+        18
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        7971,
+        10
+      ],
+      [
+        11175,
+        4
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257460,
+    "name": "Nethershine Cuffs",
+    "group": "Wrist",
+    "made": 254069,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      205,
+      220,
+      235,
+      250
+    ],
+    "reagents": [
+      [
+        4339,
+        18
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        13926,
+        10
+      ],
+      [
+        11175,
+        4
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257487,
+    "name": "Runecloth Cuffs",
+    "group": "Wrist",
+    "made": 254123,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      250,
+      265,
+      280,
+      295
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        14227,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Vendor: Pexmit",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257491,
+    "name": "Earthenweave Cuffs",
+    "group": "Wrist",
+    "made": 254131,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      255,
+      270,
+      285,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        7076,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 22759,
+    "name": "Flarecore Wraps",
+    "group": "Wrist",
+    "made": 18263,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      320,
+      335,
+      350
+    ],
+    "reagents": [
+      [
+        14342,
+        6
+      ],
+      [
+        17010,
+        8
+      ],
+      [
+        7078,
+        2
+      ],
+      [
+        12810,
+        6
+      ],
+      [
+        14341,
+        4
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": true
+  },
+  {
+    "id": 28209,
+    "name": "Glacial Wrists",
+    "group": "Wrist",
+    "made": 22655,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        22682,
+        4
+      ],
+      [
+        14048,
+        2
+      ],
+      [
+        7080,
+        2
+      ],
+      [
+        14227,
+        4
+      ]
+    ],
+    "source": "Quest",
+    "unconfirmed": false
+  },
+  {
+    "id": 3840,
+    "name": "Heavy Linen Gloves",
+    "group": "Hands",
+    "made": 4307,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      25,
+      50,
+      67,
+      85
+    ],
+    "reagents": [
+      [
+        2996,
+        2
+      ],
+      [
+        2320,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301465,
+    "name": "Azure Stormsewn Handwraps",
+    "group": "Hands",
+    "made": 277036,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      55,
+      60,
+      62,
+      65
+    ],
+    "reagents": [
+      [
+        2996,
+        4
+      ],
+      [
+        2320,
+        4
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301441,
+    "name": "Cloudy Stormsewn Handwraps",
+    "group": "Hands",
+    "made": 277012,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      55,
+      60,
+      62,
+      65
+    ],
+    "reagents": [
+      [
+        2996,
+        4
+      ],
+      [
+        2320,
+        4
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257384,
+    "name": "Flame Gloves",
+    "group": "Hands",
+    "made": 253917,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      100,
+      117,
+      135
+    ],
+    "reagents": [
+      [
+        2997,
+        6
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        6371,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257386,
+    "name": "Pearly Gloves",
+    "group": "Hands",
+    "made": 253921,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      100,
+      117,
+      135
+    ],
+    "reagents": [
+      [
+        2997,
+        6
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        5498,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257382,
+    "name": "Pristine Gloves",
+    "group": "Hands",
+    "made": 253913,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      100,
+      117,
+      135
+    ],
+    "reagents": [
+      [
+        2997,
+        6
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        249427,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257385,
+    "name": "Shadow Gloves",
+    "group": "Hands",
+    "made": 253919,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      100,
+      117,
+      135
+    ],
+    "reagents": [
+      [
+        2997,
+        6
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        1210,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257387,
+    "name": "Shining Gloves",
+    "group": "Hands",
+    "made": 253923,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      100,
+      117,
+      135
+    ],
+    "reagents": [
+      [
+        2997,
+        6
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        249391,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257383,
+    "name": "Silky Gloves",
+    "group": "Hands",
+    "made": 253915,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      75,
+      100,
+      117,
+      135
+    ],
+    "reagents": [
+      [
+        2997,
+        6
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        3182,
+        2
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 3843,
+    "name": "Heavy Woolen Gloves",
+    "group": "Hands",
+    "made": 4310,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      60,
+      85,
+      102,
+      120
+    ],
+    "reagents": [
+      [
+        2997,
+        3
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3868,
+    "name": "Phoenix Gloves",
+    "group": "Hands",
+    "made": 4331,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      100,
+      125,
+      142,
+      160
+    ],
+    "reagents": [
+      [
+        2997,
+        4
+      ],
+      [
+        5500,
+        1
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        2324,
+        2
+      ]
+    ],
+    "source": "Drop: Defias Magician",
+    "unconfirmed": false
+  },
+  {
+    "id": 3854,
+    "name": "Azure Silk Gloves",
+    "group": "Hands",
+    "made": 4319,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      120,
+      140,
+      155,
+      170
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        4234,
+        2
+      ],
+      [
+        6260,
+        2
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": "Vendor: Wenna Silkbeard +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 8780,
+    "name": "Hands of Darkness",
+    "group": "Hands",
+    "made": 7047,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      120,
+      140,
+      155,
+      170
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        4234,
+        2
+      ],
+      [
+        6048,
+        2
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": "Drop: Rot Hide Bruiser",
+    "unconfirmed": false
+  },
+  {
+    "id": 3852,
+    "name": "Gloves of Meditation",
+    "group": "Hands",
+    "made": 4318,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      105,
+      125,
+      140,
+      155
+    ],
+    "reagents": [
+      [
+        2997,
+        4
+      ],
+      [
+        2321,
+        3
+      ],
+      [
+        3383,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8782,
+    "name": "Truefaith Gloves",
+    "group": "Hands",
+    "made": 7049,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      125,
+      145,
+      160,
+      175
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        4234,
+        2
+      ],
+      [
+        929,
+        4
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Drop: Swinegart Spearhide",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257434,
+    "name": "Earthen Silk Gloves",
+    "group": "Hands",
+    "made": 254017,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      160,
+      180,
+      195,
+      210
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        7067,
+        2
+      ],
+      [
+        4291,
+        2
+      ]
+    ],
+    "source": "Drop: Bloodscalp Mystic",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257439,
+    "name": "Black Handwraps",
+    "group": "Hands",
+    "made": 254027,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      165,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        12
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        1
+      ],
+      [
+        7971,
+        4
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257438,
+    "name": "Fiery Handwraps",
+    "group": "Hands",
+    "made": 254025,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      165,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        12
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        1
+      ],
+      [
+        7077,
+        4
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257437,
+    "name": "Frothing Handwraps",
+    "group": "Hands",
+    "made": 254023,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      165,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        12
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        1
+      ],
+      [
+        7079,
+        4
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257436,
+    "name": "Gilded Handwraps",
+    "group": "Hands",
+    "made": 254021,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      165,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        12
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        1
+      ],
+      [
+        3577,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257440,
+    "name": "Golden Handwraps",
+    "group": "Hands",
+    "made": 254029,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      165,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        12
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        1
+      ],
+      [
+        13926,
+        4
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257441,
+    "name": "Radiant Handwraps",
+    "group": "Hands",
+    "made": 254031,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      165,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        12
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        1
+      ],
+      [
+        11178,
+        4
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 12063,
+    "name": "Stormcloth Gloves",
+    "group": "Hands",
+    "made": 10011,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      185,
+      200,
+      215,
+      230
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        7079,
+        2
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Vendor: Gorhak",
+    "unconfirmed": false
+  },
+  {
+    "id": 8804,
+    "name": "Crimson Silk Gloves",
+    "group": "Hands",
+    "made": 7064,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      175,
+      190,
+      205,
+      220
+    ],
+    "reagents": [
+      [
+        4305,
+        6
+      ],
+      [
+        7068,
+        2
+      ],
+      [
+        6371,
+        2
+      ],
+      [
+        4304,
+        2
+      ],
+      [
+        2604,
+        4
+      ],
+      [
+        4291,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12066,
+    "name": "Red Mageweave Gloves",
+    "group": "Hands",
+    "made": 10018,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      205,
+      220,
+      235
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Drop: Warleader Krazzilak",
+    "unconfirmed": true
+  },
+  {
+    "id": 12053,
+    "name": "Black Mageweave Gloves",
+    "group": "Hands",
+    "made": 10003,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      180,
+      195,
+      210,
+      225
+    ],
+    "reagents": [
+      [
+        4339,
+        2
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12067,
+    "name": "Dreamweave Gloves",
+    "group": "Hands",
+    "made": 10019,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      205,
+      220,
+      235
+    ],
+    "reagents": [
+      [
+        4339,
+        4
+      ],
+      [
+        8153,
+        4
+      ],
+      [
+        10286,
+        2
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12071,
+    "name": "Shadoweave Gloves",
+    "group": "Hands",
+    "made": 10023,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      205,
+      220,
+      235
+    ],
+    "reagents": [
+      [
+        4339,
+        5
+      ],
+      [
+        10285,
+        5
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257463,
+    "name": "Earthenweave Gloves",
+    "group": "Hands",
+    "made": 254075,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        7076,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 18411,
+    "name": "Frostweave Gloves",
+    "group": "Hands",
+    "made": 13870,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        3
+      ],
+      [
+        7080,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: High Priestess Hai'watna",
+    "unconfirmed": true
+  },
+  {
+    "id": 18415,
+    "name": "Brightcloth Gloves",
+    "group": "Hands",
+    "made": 14101,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      225,
+      240,
+      255,
+      270
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        3577,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Spellmaw",
+    "unconfirmed": true
+  },
+  {
+    "id": 18412,
+    "name": "Cindercloth Gloves",
+    "group": "Hands",
+    "made": 14043,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      225,
+      240,
+      255,
+      270
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        7077,
+        3
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Twilight Fire Guard",
+    "unconfirmed": true
+  },
+  {
+    "id": 18413,
+    "name": "Ghostweave Gloves",
+    "group": "Hands",
+    "made": 14142,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      225,
+      240,
+      255,
+      270
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        9210,
+        2
+      ],
+      [
+        14227,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Lingering Highborne",
+    "unconfirmed": true
+  },
+  {
+    "id": 18417,
+    "name": "Runecloth Gloves",
+    "group": "Hands",
+    "made": 13863,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      230,
+      245,
+      260,
+      275
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        8170,
+        4
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Vendor: Qia",
+    "unconfirmed": true
+  },
+  {
+    "id": 1257476,
+    "name": "Black Gloves",
+    "group": "Hands",
+    "made": 254101,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      240,
+      240,
+      240
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        7971,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257475,
+    "name": "Fiery Gloves",
+    "group": "Hands",
+    "made": 254099,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      240,
+      240,
+      240
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        7077,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257474,
+    "name": "Frothing Gloves",
+    "group": "Hands",
+    "made": 254097,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      240,
+      240,
+      240
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        7079,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257473,
+    "name": "Gilded Gloves",
+    "group": "Hands",
+    "made": 254095,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      240,
+      240,
+      240
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        3577,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257477,
+    "name": "Golden Gloves",
+    "group": "Hands",
+    "made": 254103,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      240,
+      240,
+      240
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        13926,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257478,
+    "name": "Radiant Gloves",
+    "group": "Hands",
+    "made": 254105,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      240,
+      240,
+      240
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        11178,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 22867,
+    "name": "Felcloth Gloves",
+    "group": "Hands",
+    "made": 18407,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      280,
+      295,
+      310,
+      325
+    ],
+    "reagents": [
+      [
+        14048,
+        12
+      ],
+      [
+        14256,
+        20
+      ],
+      [
+        12662,
+        6
+      ],
+      [
+        12808,
+        8
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Drop: Gordok Reaver",
+    "unconfirmed": true
+  },
+  {
+    "id": 22868,
+    "name": "Inferno Gloves",
+    "group": "Hands",
+    "made": 18408,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      280,
+      295,
+      310,
+      325
+    ],
+    "reagents": [
+      [
+        14048,
+        12
+      ],
+      [
+        7078,
+        10
+      ],
+      [
+        7910,
+        2
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Drop: Gordok Reaver",
+    "unconfirmed": true
+  },
+  {
+    "id": 22869,
+    "name": "Mooncloth Gloves",
+    "group": "Hands",
+    "made": 18409,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      280,
+      295,
+      310,
+      325
+    ],
+    "reagents": [
+      [
+        14048,
+        12
+      ],
+      [
+        14342,
+        6
+      ],
+      [
+        13926,
+        2
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Container",
+    "unconfirmed": false
+  },
+  {
+    "id": 1297123,
+    "name": "Swarmtender's Gloves",
+    "group": "Hands",
+    "made": 275607,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      285,
+      290,
+      292,
+      295
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        14343,
+        1
+      ],
+      [
+        7080,
+        3
+      ],
+      [
+        14341,
+        6
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1297120,
+    "name": "Venomspew Gloves",
+    "group": "Hands",
+    "made": 275604,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      285,
+      290,
+      292,
+      295
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        14343,
+        1
+      ],
+      [
+        7082,
+        3
+      ],
+      [
+        14341,
+        6
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 18454,
+    "name": "Gloves of Spell Mastery",
+    "group": "Hands",
+    "made": 14146,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      295,
+      310,
+      325,
+      340
+    ],
+    "reagents": [
+      [
+        14048,
+        10
+      ],
+      [
+        14342,
+        8
+      ],
+      [
+        9210,
+        8
+      ],
+      [
+        13926,
+        4
+      ],
+      [
+        12364,
+        4
+      ],
+      [
+        12810,
+        6
+      ],
+      [
+        14341,
+        2
+      ],
+      [
+        249431,
+        10
+      ]
+    ],
+    "source": "Drop: Tomb Horror",
+    "unconfirmed": true
+  },
+  {
+    "id": 20849,
+    "name": "Flarecore Gloves",
+    "group": "Hands",
+    "made": 16979,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        17010,
+        6
+      ],
+      [
+        7078,
+        4
+      ],
+      [
+        12810,
+        2
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Vendor: Lokhtos Darkbargainer",
+    "unconfirmed": true
+  },
+  {
+    "id": 1292978,
+    "name": "Demonheart Gloves",
+    "group": "Hands",
+    "made": 273941,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292958,
+    "name": "Gloves of Conviction",
+    "group": "Hands",
+    "made": 273921,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292962,
+    "name": "Handguards of Conviction",
+    "group": "Hands",
+    "made": 273925,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292942,
+    "name": "Manaflare Gloves",
+    "group": "Hands",
+    "made": 273905,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 28205,
+    "name": "Glacial Gloves",
+    "group": "Hands",
+    "made": 22654,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        22682,
+        5
+      ],
+      [
+        14048,
+        4
+      ],
+      [
+        7080,
+        4
+      ],
+      [
+        14227,
+        4
+      ]
+    ],
+    "source": "Quest",
+    "unconfirmed": false
+  },
+  {
+    "id": 8776,
+    "name": "Linen Belt",
+    "group": "Waist",
+    "made": 7026,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      10,
+      50,
+      67,
+      85
+    ],
+    "reagents": [
+      [
+        2996,
+        1
+      ],
+      [
+        2320,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301466,
+    "name": "Azure Stormsewn Cord",
+    "group": "Waist",
+    "made": 277037,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      50,
+      55,
+      57,
+      60
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        3
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301442,
+    "name": "Cloudy Stormsewn Cord",
+    "group": "Waist",
+    "made": 277013,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      50,
+      55,
+      57,
+      60
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        3
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257368,
+    "name": "Novice Arcanist's Sash",
+    "group": "Waist",
+    "made": 253885,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      50,
+      55,
+      55,
+      55
+    ],
+    "reagents": [
+      [
+        2996,
+        8
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        2455,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257369,
+    "name": "Novice Ardent's Sash",
+    "group": "Waist",
+    "made": 253887,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      50,
+      55,
+      55,
+      55
+    ],
+    "reagents": [
+      [
+        2996,
+        12
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        118,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257390,
+    "name": "Flame Sash",
+    "group": "Waist",
+    "made": 253929,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      85,
+      110,
+      127,
+      145
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        6371,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257392,
+    "name": "Pearly Sash",
+    "group": "Waist",
+    "made": 253933,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      85,
+      110,
+      127,
+      145
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        5498,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257388,
+    "name": "Pristine Sash",
+    "group": "Waist",
+    "made": 253925,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      85,
+      110,
+      127,
+      145
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        249427,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257391,
+    "name": "Shadow Sash",
+    "group": "Waist",
+    "made": 253931,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      85,
+      110,
+      127,
+      145
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        1210,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257393,
+    "name": "Shining Sash",
+    "group": "Waist",
+    "made": 253935,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      85,
+      110,
+      127,
+      145
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        249391,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257389,
+    "name": "Silky Sash",
+    "group": "Waist",
+    "made": 253927,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      85,
+      110,
+      127,
+      145
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        3
+      ],
+      [
+        3182,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 3863,
+    "name": "Spider Belt",
+    "group": "Waist",
+    "made": 4328,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      145,
+      165,
+      180,
+      195
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        4337,
+        2
+      ],
+      [
+        7071,
+        1
+      ]
+    ],
+    "source": "Drop: Syndicate Highwayman",
+    "unconfirmed": false
+  },
+  {
+    "id": 8766,
+    "name": "Azure Silk Belt",
+    "group": "Waist",
+    "made": 7052,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      160,
+      175,
+      190
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        7070,
+        1
+      ],
+      [
+        6260,
+        2
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        7071,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8772,
+    "name": "Crimson Silk Belt",
+    "group": "Waist",
+    "made": 7055,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      160,
+      175,
+      190
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        7071,
+        1
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8797,
+    "name": "Earthen Silk Belt",
+    "group": "Waist",
+    "made": 7061,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      160,
+      180,
+      195,
+      210
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        7067,
+        4
+      ],
+      [
+        4234,
+        4
+      ],
+      [
+        7071,
+        1
+      ],
+      [
+        4291,
+        2
+      ]
+    ],
+    "source": "Drop: Carnivorous Weed",
+    "unconfirmed": false
+  },
+  {
+    "id": 3864,
+    "name": "Star Belt",
+    "group": "Waist",
+    "made": 4329,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      165,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        4
+      ],
+      [
+        4234,
+        4
+      ],
+      [
+        3864,
+        1
+      ],
+      [
+        7071,
+        1
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": "Drop: Lord Sakrasis",
+    "unconfirmed": true
+  },
+  {
+    "id": 1257447,
+    "name": "Black Cord",
+    "group": "Waist",
+    "made": 254043,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      190,
+      195,
+      195,
+      195
+    ],
+    "reagents": [
+      [
+        4339,
+        28
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        7971,
+        12
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257446,
+    "name": "Fiery Cord",
+    "group": "Waist",
+    "made": 254041,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      190,
+      195,
+      195,
+      195
+    ],
+    "reagents": [
+      [
+        4339,
+        28
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        7077,
+        12
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257445,
+    "name": "Frothing Cord",
+    "group": "Waist",
+    "made": 254039,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      190,
+      195,
+      195,
+      195
+    ],
+    "reagents": [
+      [
+        4339,
+        28
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        7079,
+        12
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257444,
+    "name": "Gilded Cord",
+    "group": "Waist",
+    "made": 254037,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      190,
+      195,
+      195,
+      195
+    ],
+    "reagents": [
+      [
+        4339,
+        28
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        3577,
+        12
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257448,
+    "name": "Golden Cord",
+    "group": "Waist",
+    "made": 254045,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      190,
+      195,
+      195,
+      195
+    ],
+    "reagents": [
+      [
+        4339,
+        28
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        13926,
+        12
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257449,
+    "name": "Radiant Cord",
+    "group": "Waist",
+    "made": 254047,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      190,
+      195,
+      195,
+      195
+    ],
+    "reagents": [
+      [
+        4339,
+        28
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        6
+      ],
+      [
+        249409,
+        4
+      ],
+      [
+        11178,
+        12
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257469,
+    "name": "Black Waistcord",
+    "group": "Waist",
+    "made": 254087,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        8
+      ],
+      [
+        249409,
+        5
+      ],
+      [
+        7971,
+        12
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257464,
+    "name": "Earthenweave Cord",
+    "group": "Waist",
+    "made": 254077,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        7076,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Vilebranch Soothsayer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257468,
+    "name": "Fiery Waistcord",
+    "group": "Waist",
+    "made": 254085,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        8
+      ],
+      [
+        249409,
+        5
+      ],
+      [
+        7077,
+        12
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257467,
+    "name": "Frothing Waistcord",
+    "group": "Waist",
+    "made": 254083,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        8
+      ],
+      [
+        249409,
+        5
+      ],
+      [
+        7079,
+        12
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257462,
+    "name": "Ghostweave Cord",
+    "group": "Waist",
+    "made": 254073,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        9210,
+        1
+      ],
+      [
+        14227,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Haldarr Trickster",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257466,
+    "name": "Gilded Waistcord",
+    "group": "Waist",
+    "made": 254081,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        8
+      ],
+      [
+        249409,
+        5
+      ],
+      [
+        3577,
+        12
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257470,
+    "name": "Golden Waistcord",
+    "group": "Waist",
+    "made": 254089,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        8
+      ],
+      [
+        249409,
+        5
+      ],
+      [
+        13926,
+        12
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257471,
+    "name": "Radiant Waistcord",
+    "group": "Waist",
+    "made": 254091,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        8
+      ],
+      [
+        249409,
+        5
+      ],
+      [
+        11178,
+        12
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 18410,
+    "name": "Ghostweave Belt",
+    "group": "Waist",
+    "made": 14143,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      220,
+      235,
+      250,
+      265
+    ],
+    "reagents": [
+      [
+        14048,
+        3
+      ],
+      [
+        9210,
+        2
+      ],
+      [
+        14227,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Lingering Highborne",
+    "unconfirmed": true
+  },
+  {
+    "id": 18402,
+    "name": "Runecloth Belt",
+    "group": "Waist",
+    "made": 13856,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      210,
+      225,
+      240,
+      255
+    ],
+    "reagents": [
+      [
+        14048,
+        3
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 23662,
+    "name": "Wisdom of the Timbermaw",
+    "group": "Waist",
+    "made": 19047,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      255,
+      270,
+      285,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        7076,
+        3
+      ],
+      [
+        12803,
+        3
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Vendor: Meilosh",
+    "unconfirmed": true
+  },
+  {
+    "id": 24902,
+    "name": "Runed Stygian Belt",
+    "group": "Waist",
+    "made": 20539,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      285,
+      300,
+      315,
+      330
+    ],
+    "reagents": [
+      [
+        14048,
+        2
+      ],
+      [
+        20520,
+        6
+      ],
+      [
+        14256,
+        2
+      ],
+      [
+        12810,
+        2
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Container",
+    "unconfirmed": false
+  },
+  {
+    "id": 1297124,
+    "name": "Swarmtender's Cord",
+    "group": "Waist",
+    "made": 275608,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      290,
+      295,
+      297,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        14343,
+        1
+      ],
+      [
+        7080,
+        3
+      ],
+      [
+        14341,
+        6
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1297121,
+    "name": "Venomspew Cord",
+    "group": "Waist",
+    "made": 275605,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      290,
+      295,
+      297,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        14343,
+        1
+      ],
+      [
+        7082,
+        3
+      ],
+      [
+        14341,
+        6
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 22866,
+    "name": "Belt of the Archmage",
+    "group": "Waist",
+    "made": 18405,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      295,
+      310,
+      325,
+      340
+    ],
+    "reagents": [
+      [
+        14048,
+        16
+      ],
+      [
+        9210,
+        8
+      ],
+      [
+        14342,
+        8
+      ],
+      [
+        7080,
+        10
+      ],
+      [
+        7078,
+        10
+      ],
+      [
+        14344,
+        4
+      ],
+      [
+        14341,
+        6
+      ],
+      [
+        249431,
+        10
+      ]
+    ],
+    "source": "Drop: Gordok Reaver",
+    "unconfirmed": true
+  },
+  {
+    "id": 1306541,
+    "name": "Mana-infused Cord",
+    "group": "Waist",
+    "made": 279267,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      317,
+      325
+    ],
+    "reagents": [
+      [
+        274030,
+        2
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        7
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 12044,
+    "name": "Simple Linen Pants",
+    "group": "Legs",
+    "made": 10045,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      1,
+      40,
+      50,
+      60
+    ],
+    "reagents": [
+      [
+        2996,
+        1
+      ],
+      [
+        2320,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3914,
+    "name": "Brown Linen Pants",
+    "group": "Legs",
+    "made": 4343,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      25,
+      50,
+      67,
+      85
+    ],
+    "reagents": [
+      [
+        2996,
+        2
+      ],
+      [
+        2320,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301468,
+    "name": "Azure Stormsewn Leggings",
+    "group": "Legs",
+    "made": 277038,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      60,
+      65,
+      67,
+      70
+    ],
+    "reagents": [
+      [
+        2996,
+        5
+      ],
+      [
+        2320,
+        2
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301443,
+    "name": "Cloudy Stormsewn Leggings",
+    "group": "Legs",
+    "made": 277014,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      60,
+      65,
+      67,
+      70
+    ],
+    "reagents": [
+      [
+        2996,
+        5
+      ],
+      [
+        2320,
+        2
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 3842,
+    "name": "Handstitched Linen Britches",
+    "group": "Legs",
+    "made": 4309,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      45,
+      70,
+      87,
+      105
+    ],
+    "reagents": [
+      [
+        2996,
+        4
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12047,
+    "name": "Colorful Kilt",
+    "group": "Legs",
+    "made": 10048,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      70,
+      95,
+      112,
+      130
+    ],
+    "reagents": [
+      [
+        2997,
+        5
+      ],
+      [
+        2604,
+        3
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Drop: Hecklefang Snarler",
+    "unconfirmed": false
+  },
+  {
+    "id": 12046,
+    "name": "Simple Kilt",
+    "group": "Legs",
+    "made": 10047,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      50,
+      75,
+      92,
+      110
+    ],
+    "reagents": [
+      [
+        2996,
+        4
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257396,
+    "name": "Filigreed Flame Leggings",
+    "group": "Legs",
+    "made": 253941,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      105,
+      105,
+      105
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        6371,
+        4
+      ]
+    ],
+    "source": "Drop: Lady Sarevess",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257398,
+    "name": "Filigreed Pearly Leggings",
+    "group": "Legs",
+    "made": 253945,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      105,
+      105,
+      105
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        5498,
+        4
+      ]
+    ],
+    "source": "Drop: Shadow Charger",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257394,
+    "name": "Filigreed Pristine Leggings",
+    "group": "Legs",
+    "made": 253937,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      105,
+      105,
+      105
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        249427,
+        4
+      ]
+    ],
+    "source": "Drop: Ghamoo-ra",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257397,
+    "name": "Filigreed Shadow Leggings",
+    "group": "Legs",
+    "made": 253943,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      105,
+      105,
+      105
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        1210,
+        4
+      ]
+    ],
+    "source": "Drop: Lady Sarevess",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257399,
+    "name": "Filigreed Shining Leggings",
+    "group": "Legs",
+    "made": 253947,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      105,
+      105,
+      105
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        249391,
+        4
+      ]
+    ],
+    "source": "Drop: Shadow Charger",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257395,
+    "name": "Filigreed Silky Leggings",
+    "group": "Legs",
+    "made": 253939,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      100,
+      105,
+      105,
+      105
+    ],
+    "reagents": [
+      [
+        4305,
+        8
+      ],
+      [
+        2321,
+        4
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        3182,
+        4
+      ]
+    ],
+    "source": "Drop: Ghamoo-ra",
+    "unconfirmed": false
+  },
+  {
+    "id": 3851,
+    "name": "Phoenix Pants",
+    "group": "Legs",
+    "made": 4317,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      100,
+      125,
+      142,
+      160
+    ],
+    "reagents": [
+      [
+        2997,
+        6
+      ],
+      [
+        5500,
+        1
+      ],
+      [
+        2321,
+        3
+      ]
+    ],
+    "source": "Drop: Defias Watchman",
+    "unconfirmed": false
+  },
+  {
+    "id": 3850,
+    "name": "Heavy Woolen Pants",
+    "group": "Legs",
+    "made": 4316,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      85,
+      110,
+      127,
+      145
+    ],
+    "reagents": [
+      [
+        2997,
+        5
+      ],
+      [
+        2321,
+        4
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257421,
+    "name": "Flame Leggings",
+    "group": "Legs",
+    "made": 253991,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      145,
+      160,
+      175
+    ],
+    "reagents": [
+      [
+        4305,
+        14
+      ],
+      [
+        2321,
+        3
+      ],
+      [
+        249409,
+        8
+      ],
+      [
+        6371,
+        8
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257423,
+    "name": "Pearly Leggings",
+    "group": "Legs",
+    "made": 253995,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      145,
+      160,
+      175
+    ],
+    "reagents": [
+      [
+        4305,
+        14
+      ],
+      [
+        2321,
+        3
+      ],
+      [
+        249409,
+        8
+      ],
+      [
+        5498,
+        8
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257419,
+    "name": "Pristine Leggings",
+    "group": "Legs",
+    "made": 253987,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      145,
+      160,
+      175
+    ],
+    "reagents": [
+      [
+        4305,
+        14
+      ],
+      [
+        2321,
+        3
+      ],
+      [
+        249409,
+        8
+      ],
+      [
+        249427,
+        8
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257422,
+    "name": "Shadow Leggings",
+    "group": "Legs",
+    "made": 253993,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      145,
+      160,
+      175
+    ],
+    "reagents": [
+      [
+        4305,
+        14
+      ],
+      [
+        2321,
+        3
+      ],
+      [
+        249409,
+        8
+      ],
+      [
+        1210,
+        8
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257424,
+    "name": "Shining Leggings",
+    "group": "Legs",
+    "made": 253997,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      145,
+      160,
+      175
+    ],
+    "reagents": [
+      [
+        4305,
+        14
+      ],
+      [
+        2321,
+        3
+      ],
+      [
+        249409,
+        8
+      ],
+      [
+        249391,
+        8
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257420,
+    "name": "Silky Leggings",
+    "group": "Legs",
+    "made": 253989,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      145,
+      160,
+      175
+    ],
+    "reagents": [
+      [
+        4305,
+        14
+      ],
+      [
+        2321,
+        3
+      ],
+      [
+        249409,
+        8
+      ],
+      [
+        3182,
+        8
+      ],
+      [
+        2842,
+        2
+      ],
+      [
+        11082,
+        3
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 8758,
+    "name": "Azure Silk Pants",
+    "group": "Legs",
+    "made": 7046,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      115,
+      135,
+      150,
+      165
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        6260,
+        2
+      ],
+      [
+        2321,
+        3
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257425,
+    "name": "Earthen Leggings",
+    "group": "Legs",
+    "made": 253999,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      140,
+      160,
+      175,
+      190
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        7067,
+        1
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 12089,
+    "name": "Tuxedo Pants",
+    "group": "Legs",
+    "made": 10035,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      205,
+      210,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        4
+      ],
+      [
+        8343,
+        3
+      ]
+    ],
+    "source": "Vendor: Outfitter Eric +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 8799,
+    "name": "Crimson Silk Pantaloons",
+    "group": "Legs",
+    "made": 7062,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      160,
+      180,
+      190,
+      200
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        4291,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12060,
+    "name": "Red Mageweave Pants",
+    "group": "Legs",
+    "made": 10009,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      180,
+      195,
+      210,
+      225
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        8343,
+        1
+      ]
+    ],
+    "source": "Drop: Crushridge Mauler",
+    "unconfirmed": false
+  },
+  {
+    "id": 12049,
+    "name": "Black Mageweave Leggings",
+    "group": "Legs",
+    "made": 9999,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      170,
+      185,
+      200,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        2
+      ],
+      [
+        4291,
+        3
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12062,
+    "name": "Stormcloth Pants",
+    "group": "Legs",
+    "made": 10010,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      185,
+      200,
+      215,
+      230
+    ],
+    "reagents": [
+      [
+        4339,
+        4
+      ],
+      [
+        7079,
+        2
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 12052,
+    "name": "Shadoweave Pants",
+    "group": "Legs",
+    "made": 10002,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      175,
+      190,
+      205,
+      220
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        10285,
+        2
+      ],
+      [
+        8343,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 18419,
+    "name": "Felcloth Pants",
+    "group": "Legs",
+    "made": 14107,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      230,
+      245,
+      260,
+      275
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        14256,
+        4
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Vendor: Lorelae Wintersong",
+    "unconfirmed": false
+  },
+  {
+    "id": 18421,
+    "name": "Wizardweave Leggings",
+    "group": "Legs",
+    "made": 14132,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      230,
+      245,
+      260,
+      275
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        11176,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Dark Summoner",
+    "unconfirmed": true
+  },
+  {
+    "id": 18434,
+    "name": "Cindercloth Pants",
+    "group": "Legs",
+    "made": 14045,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      235,
+      250,
+      265,
+      280
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        7078,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Thaurissan Firewalker",
+    "unconfirmed": true
+  },
+  {
+    "id": 18424,
+    "name": "Frostweave Pants",
+    "group": "Legs",
+    "made": 13871,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      235,
+      250,
+      265,
+      280
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        7080,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Frenzied Pterrordax",
+    "unconfirmed": false
+  },
+  {
+    "id": 18438,
+    "name": "Runecloth Pants",
+    "group": "Legs",
+    "made": 13865,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      240,
+      255,
+      270,
+      285
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        14227,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Immolatus",
+    "unconfirmed": true
+  },
+  {
+    "id": 18439,
+    "name": "Brightcloth Pants",
+    "group": "Legs",
+    "made": 14104,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      245,
+      260,
+      275,
+      290
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        3577,
+        4
+      ],
+      [
+        14227,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Verdantine Tree Warder",
+    "unconfirmed": true
+  },
+  {
+    "id": 1257488,
+    "name": "Earthenweave Leggings",
+    "group": "Legs",
+    "made": 254125,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      245,
+      260,
+      275,
+      290
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        7076,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 18441,
+    "name": "Ghostweave Pants",
+    "group": "Legs",
+    "made": 14144,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      245,
+      260,
+      275,
+      290
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        9210,
+        4
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Spectral Citizen",
+    "unconfirmed": true
+  },
+  {
+    "id": 18440,
+    "name": "Mooncloth Leggings",
+    "group": "Legs",
+    "made": 14137,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      245,
+      270,
+      285,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        14342,
+        4
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Black Wyrmkin",
+    "unconfirmed": true
+  },
+  {
+    "id": 24901,
+    "name": "Runed Stygian Leggings",
+    "group": "Legs",
+    "made": 20538,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      285,
+      300,
+      315,
+      330
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        20520,
+        8
+      ],
+      [
+        14256,
+        6
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Drop: Twilight Geolord",
+    "unconfirmed": true
+  },
+  {
+    "id": 24092,
+    "name": "Bloodvine Leggings",
+    "group": "Legs",
+    "made": 19683,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14342,
+        4
+      ],
+      [
+        19726,
+        4
+      ],
+      [
+        12804,
+        4
+      ],
+      [
+        14048,
+        4
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Vendor: Rin'wosho the Trader",
+    "unconfirmed": true
+  },
+  {
+    "id": 23667,
+    "name": "Flarecore Leggings",
+    "group": "Legs",
+    "made": 19165,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14342,
+        8
+      ],
+      [
+        17010,
+        5
+      ],
+      [
+        17011,
+        3
+      ],
+      [
+        7078,
+        10
+      ],
+      [
+        14227,
+        4
+      ]
+    ],
+    "source": "Vendor: Lokhtos Darkbargainer",
+    "unconfirmed": true
+  },
+  {
+    "id": 1292977,
+    "name": "Demonheart Leggings",
+    "group": "Legs",
+    "made": 273940,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        5
+      ],
+      [
+        14342,
+        3
+      ],
+      [
+        14048,
+        22
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292961,
+    "name": "Leggings of Conviction",
+    "group": "Legs",
+    "made": 273924,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        5
+      ],
+      [
+        14342,
+        3
+      ],
+      [
+        14048,
+        22
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292941,
+    "name": "Manaflare Pants",
+    "group": "Legs",
+    "made": 273904,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        5
+      ],
+      [
+        14342,
+        3
+      ],
+      [
+        14048,
+        22
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292957,
+    "name": "Pants of Conviction",
+    "group": "Legs",
+    "made": 273920,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        5
+      ],
+      [
+        14342,
+        3
+      ],
+      [
+        14048,
+        22
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 12045,
+    "name": "Simple Linen Boots",
+    "group": "Feet",
+    "made": 10046,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      20,
+      50,
+      67,
+      85
+    ],
+    "reagents": [
+      [
+        2996,
+        2
+      ],
+      [
+        2318,
+        1
+      ],
+      [
+        2320,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301469,
+    "name": "Azure Stormsewn Shoes",
+    "group": "Feet",
+    "made": 277039,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      55,
+      60,
+      62,
+      65
+    ],
+    "reagents": [
+      [
+        2996,
+        4
+      ],
+      [
+        2320,
+        3
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 1301444,
+    "name": "Cloudy Stormsewn Shoes",
+    "group": "Feet",
+    "made": 277015,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      55,
+      60,
+      62,
+      65
+    ],
+    "reagents": [
+      [
+        2996,
+        4
+      ],
+      [
+        2320,
+        3
+      ]
+    ],
+    "source": "Vendor: Vayn Moongaze",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257372,
+    "name": "Flame Boots",
+    "group": "Feet",
+    "made": 253893,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      60,
+      85,
+      102,
+      120
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        6371,
+        1
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257374,
+    "name": "Pearly Boots",
+    "group": "Feet",
+    "made": 253897,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      60,
+      85,
+      102,
+      120
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        5498,
+        1
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257370,
+    "name": "Pristine Boots",
+    "group": "Feet",
+    "made": 253889,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      60,
+      85,
+      102,
+      120
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        249427,
+        1
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257373,
+    "name": "Shadow Boots",
+    "group": "Feet",
+    "made": 253895,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      60,
+      85,
+      102,
+      120
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        1210,
+        1
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257375,
+    "name": "Shining Boots",
+    "group": "Feet",
+    "made": 253899,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      60,
+      85,
+      102,
+      120
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        249391,
+        1
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257371,
+    "name": "Silky Boots",
+    "group": "Feet",
+    "made": 253891,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      60,
+      85,
+      102,
+      120
+    ],
+    "reagents": [
+      [
+        2997,
+        8
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        3182,
+        1
+      ]
+    ],
+    "source": "30 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 2386,
+    "name": "Linen Boots",
+    "group": "Feet",
+    "made": 2569,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      40,
+      65,
+      82,
+      100
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        1
+      ],
+      [
+        2318,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3847,
+    "name": "Red Woolen Boots",
+    "group": "Feet",
+    "made": 4313,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      75,
+      80,
+      97,
+      115
+    ],
+    "reagents": [
+      [
+        2997,
+        4
+      ],
+      [
+        2318,
+        2
+      ],
+      [
+        2321,
+        1
+      ],
+      [
+        2604,
+        2
+      ]
+    ],
+    "source": "Drop: Foreststrider Fledgling",
+    "unconfirmed": false
+  },
+  {
+    "id": 3845,
+    "name": "Soft-soled Linen Boots",
+    "group": "Feet",
+    "made": 4312,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      55,
+      80,
+      97,
+      115
+    ],
+    "reagents": [
+      [
+        2996,
+        5
+      ],
+      [
+        2318,
+        2
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 2401,
+    "name": "Woolen Boots",
+    "group": "Feet",
+    "made": 2583,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      70,
+      95,
+      112,
+      130
+    ],
+    "reagents": [
+      [
+        2997,
+        4
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        2318,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3856,
+    "name": "Spider Silk Slippers",
+    "group": "Feet",
+    "made": 4321,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      115,
+      135,
+      147,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        3182,
+        1
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": "Drop: Tor'gan",
+    "unconfirmed": false
+  },
+  {
+    "id": 3855,
+    "name": "Spidersilk Boots",
+    "group": "Feet",
+    "made": 4320,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      100,
+      125,
+      142,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        2
+      ],
+      [
+        2319,
+        4
+      ],
+      [
+        3182,
+        4
+      ],
+      [
+        5500,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8778,
+    "name": "Boots of Darkness",
+    "group": "Feet",
+    "made": 7027,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      120,
+      135,
+      150,
+      165
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        2319,
+        2
+      ],
+      [
+        6048,
+        1
+      ],
+      [
+        2321,
+        2
+      ]
+    ],
+    "source": "Quest",
+    "unconfirmed": false
+  },
+  {
+    "id": 3860,
+    "name": "Boots of the Enchanter",
+    "group": "Feet",
+    "made": 4325,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      160,
+      175,
+      190
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        4291,
+        1
+      ],
+      [
+        4337,
+        2
+      ]
+    ],
+    "source": "Drop: Cenarion Vindicator",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257432,
+    "name": "Earthen Silk Slippers",
+    "group": "Feet",
+    "made": 254013,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      145,
+      165,
+      180,
+      195
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        7067,
+        1
+      ],
+      [
+        2321,
+        2
+      ],
+      [
+        4234,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257429,
+    "name": "Black Slippers",
+    "group": "Feet",
+    "made": 254007,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      150,
+      145,
+      145,
+      145
+    ],
+    "reagents": [
+      [
+        4339,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        7971,
+        2
+      ]
+    ],
+    "source": "Sold by trainers",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257428,
+    "name": "Fiery Slippers",
+    "group": "Feet",
+    "made": 254005,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      150,
+      145,
+      145,
+      145
+    ],
+    "reagents": [
+      [
+        4339,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        7077,
+        2
+      ]
+    ],
+    "source": "Sold by trainers",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257427,
+    "name": "Frothing Slippers",
+    "group": "Feet",
+    "made": 254003,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      150,
+      145,
+      145,
+      145
+    ],
+    "reagents": [
+      [
+        4339,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        7079,
+        2
+      ]
+    ],
+    "source": "Sold by trainers",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257426,
+    "name": "Gilded Slippers",
+    "group": "Feet",
+    "made": 254001,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      150,
+      145,
+      145,
+      145
+    ],
+    "reagents": [
+      [
+        4339,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        3577,
+        2
+      ]
+    ],
+    "source": "Sold by trainers",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257430,
+    "name": "Golden Slippers",
+    "group": "Feet",
+    "made": 254009,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      150,
+      145,
+      145,
+      145
+    ],
+    "reagents": [
+      [
+        4339,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        13926,
+        2
+      ]
+    ],
+    "source": "Sold by trainers",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257431,
+    "name": "Radiant Slippers",
+    "group": "Feet",
+    "made": 254011,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      150,
+      145,
+      145,
+      145
+    ],
+    "reagents": [
+      [
+        4339,
+        8
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        2
+      ],
+      [
+        11178,
+        2
+      ]
+    ],
+    "source": "Sold by trainers",
+    "unconfirmed": false
+  },
+  {
+    "id": 12073,
+    "name": "Black Mageweave Boots",
+    "group": "Feet",
+    "made": 10026,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      205,
+      220,
+      235
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        8343,
+        2
+      ],
+      [
+        4304,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12090,
+    "name": "Stormcloth Boots",
+    "group": "Feet",
+    "made": 10039,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      205,
+      220,
+      235,
+      250
+    ],
+    "reagents": [
+      [
+        4339,
+        6
+      ],
+      [
+        7079,
+        6
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        4304,
+        2
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 12088,
+    "name": "Cindercloth Boots",
+    "group": "Feet",
+    "made": 10044,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      215,
+      230,
+      245
+    ],
+    "reagents": [
+      [
+        4339,
+        5
+      ],
+      [
+        7077,
+        1
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        4304,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12082,
+    "name": "Shadoweave Boots",
+    "group": "Feet",
+    "made": 10031,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      215,
+      230,
+      245
+    ],
+    "reagents": [
+      [
+        4339,
+        6
+      ],
+      [
+        10285,
+        6
+      ],
+      [
+        8343,
+        3
+      ],
+      [
+        4304,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257472,
+    "name": "Earthenweave Boots",
+    "group": "Feet",
+    "made": 254093,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      225,
+      240,
+      255,
+      270
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        7076,
+        2
+      ],
+      [
+        8170,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257482,
+    "name": "Black Sandals",
+    "group": "Feet",
+    "made": 254113,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      250,
+      265,
+      280
+    ],
+    "reagents": [
+      [
+        14048,
+        10
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        10
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        7971,
+        14
+      ],
+      [
+        249427,
+        4
+      ]
+    ],
+    "source": "90 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257481,
+    "name": "Fiery Sandals",
+    "group": "Feet",
+    "made": 254111,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      250,
+      265,
+      280
+    ],
+    "reagents": [
+      [
+        14048,
+        10
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        10
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        7077,
+        14
+      ],
+      [
+        249427,
+        4
+      ]
+    ],
+    "source": "90 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257480,
+    "name": "Frothing Sandals",
+    "group": "Feet",
+    "made": 254109,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      250,
+      265,
+      280
+    ],
+    "reagents": [
+      [
+        14048,
+        10
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        10
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        7079,
+        14
+      ],
+      [
+        249427,
+        4
+      ]
+    ],
+    "source": "90 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257479,
+    "name": "Gilded Sandals",
+    "group": "Feet",
+    "made": 254107,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      250,
+      265,
+      280
+    ],
+    "reagents": [
+      [
+        14048,
+        10
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        10
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        3577,
+        14
+      ],
+      [
+        249427,
+        4
+      ]
+    ],
+    "source": "90 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257483,
+    "name": "Golden Sandals",
+    "group": "Feet",
+    "made": 254115,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      250,
+      265,
+      280
+    ],
+    "reagents": [
+      [
+        14048,
+        10
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        10
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        13926,
+        14
+      ],
+      [
+        249427,
+        4
+      ]
+    ],
+    "source": "90 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257484,
+    "name": "Radiant Sandals",
+    "group": "Feet",
+    "made": 254117,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      235,
+      250,
+      265,
+      280
+    ],
+    "reagents": [
+      [
+        14048,
+        10
+      ],
+      [
+        8343,
+        4
+      ],
+      [
+        249430,
+        10
+      ],
+      [
+        249409,
+        6
+      ],
+      [
+        11178,
+        14
+      ],
+      [
+        249427,
+        4
+      ]
+    ],
+    "source": "90 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 18423,
+    "name": "Runecloth Boots",
+    "group": "Feet",
+    "made": 13864,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      235,
+      250,
+      265,
+      280
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        14227,
+        2
+      ],
+      [
+        8170,
+        4
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Vendor: Darnall",
+    "unconfirmed": false
+  },
+  {
+    "id": 18437,
+    "name": "Felcloth Boots",
+    "group": "Feet",
+    "made": 14108,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      240,
+      255,
+      270,
+      285
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        14256,
+        4
+      ],
+      [
+        8170,
+        4
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Drop: Demetria",
+    "unconfirmed": true
+  },
+  {
+    "id": 1257490,
+    "name": "Ghostweave Boots",
+    "group": "Feet",
+    "made": 254129,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      255,
+      265,
+      280,
+      295
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        9210,
+        2
+      ],
+      [
+        14227,
+        1
+      ],
+      [
+        8170,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 23664,
+    "name": "Argent Boots",
+    "group": "Feet",
+    "made": 19056,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      255,
+      270,
+      285,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        12810,
+        4
+      ],
+      [
+        13926,
+        2
+      ],
+      [
+        12809,
+        2
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Vendor: Quartermaster Miranda Breechlock +2",
+    "unconfirmed": true
+  },
+  {
+    "id": 19435,
+    "name": "Mooncloth Boots",
+    "group": "Feet",
+    "made": 15802,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      270,
+      285,
+      300,
+      315
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        14342,
+        4
+      ],
+      [
+        7971,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Quest",
+    "unconfirmed": false
+  },
+  {
+    "id": 24903,
+    "name": "Runed Stygian Boots",
+    "group": "Feet",
+    "made": 20537,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      285,
+      300,
+      315,
+      330
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        20520,
+        6
+      ],
+      [
+        14256,
+        4
+      ],
+      [
+        12810,
+        2
+      ],
+      [
+        14227,
+        2
+      ]
+    ],
+    "source": "Container",
+    "unconfirmed": false
+  },
+  {
+    "id": 1297125,
+    "name": "Swarmtender's Footpads",
+    "group": "Feet",
+    "made": 275609,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      295,
+      295,
+      297,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        14343,
+        1
+      ],
+      [
+        7080,
+        3
+      ],
+      [
+        14341,
+        6
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1297122,
+    "name": "Venomspew Footpads",
+    "group": "Feet",
+    "made": 275606,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      295,
+      295,
+      297,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        14343,
+        1
+      ],
+      [
+        7082,
+        3
+      ],
+      [
+        14341,
+        6
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1306542,
+    "name": "Rime-encrusted Boots",
+    "group": "Feet",
+    "made": 279268,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      317,
+      325
+    ],
+    "reagents": [
+      [
+        274030,
+        2
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        7
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 24093,
+    "name": "Bloodvine Boots",
+    "group": "Feet",
+    "made": 19684,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14342,
+        3
+      ],
+      [
+        19726,
+        3
+      ],
+      [
+        12810,
+        4
+      ],
+      [
+        14048,
+        4
+      ],
+      [
+        14227,
+        4
+      ]
+    ],
+    "source": "Vendor: Rin'wosho the Trader",
+    "unconfirmed": true
+  },
+  {
+    "id": 1292964,
+    "name": "Boots of Conviction",
+    "group": "Feet",
+    "made": 273927,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292980,
+    "name": "Demonheart Boots",
+    "group": "Feet",
+    "made": 273943,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292944,
+    "name": "Manaflare Boots",
+    "group": "Feet",
+    "made": 273907,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 1292960,
+    "name": "Treads of Conviction",
+    "group": "Feet",
+    "made": 273923,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      320,
+      325,
+      330
+    ],
+    "reagents": [
+      [
+        274030,
+        3
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        14048,
+        16
+      ],
+      [
+        14341,
+        8
+      ]
+    ],
+    "source": "Vendor: Aisarra Nightmeadow",
+    "unconfirmed": false
+  },
+  {
+    "id": 3915,
+    "name": "Brown Linen Shirt",
+    "group": "Shirts",
+    "made": 4344,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      1,
+      35,
+      47,
+      60
+    ],
+    "reagents": [
+      [
+        2996,
+        1
+      ],
+      [
+        2320,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 2393,
+    "name": "White Linen Shirt",
+    "group": "Shirts",
+    "made": 2576,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      1,
+      35,
+      47,
+      60
+    ],
+    "reagents": [
+      [
+        2996,
+        1
+      ],
+      [
+        2320,
+        1
+      ],
+      [
+        2324,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 2394,
+    "name": "Blue Linen Shirt",
+    "group": "Shirts",
+    "made": 2577,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      25,
+      50,
+      67,
+      85
+    ],
+    "reagents": [
+      [
+        2996,
+        2
+      ],
+      [
+        2320,
+        1
+      ],
+      [
+        6260,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 2392,
+    "name": "Red Linen Shirt",
+    "group": "Shirts",
+    "made": 2575,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      25,
+      50,
+      67,
+      85
+    ],
+    "reagents": [
+      [
+        2996,
+        2
+      ],
+      [
+        2320,
+        1
+      ],
+      [
+        2604,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 2396,
+    "name": "Green Linen Shirt",
+    "group": "Shirts",
+    "made": 2579,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      40,
+      65,
+      82,
+      100
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2321,
+        1
+      ],
+      [
+        2605,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 2406,
+    "name": "Gray Woolen Shirt",
+    "group": "Shirts",
+    "made": 2587,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      80,
+      90,
+      100,
+      110
+    ],
+    "reagents": [
+      [
+        2997,
+        2
+      ],
+      [
+        2321,
+        1
+      ],
+      [
+        4340,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 7892,
+    "name": "Stylish Blue Shirt",
+    "group": "Shirts",
+    "made": 6384,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      95,
+      120,
+      137,
+      155
+    ],
+    "reagents": [
+      [
+        2997,
+        4
+      ],
+      [
+        6260,
+        2
+      ],
+      [
+        4340,
+        1
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Drop: Moonrage Watcher",
+    "unconfirmed": false
+  },
+  {
+    "id": 7893,
+    "name": "Stylish Green Shirt",
+    "group": "Shirts",
+    "made": 6385,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      95,
+      120,
+      137,
+      155
+    ],
+    "reagents": [
+      [
+        2997,
+        4
+      ],
+      [
+        2605,
+        2
+      ],
+      [
+        4340,
+        1
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Drop: Theramore Preserver",
+    "unconfirmed": false
+  },
+  {
+    "id": 3866,
+    "name": "Stylish Red Shirt",
+    "group": "Shirts",
+    "made": 4330,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      85,
+      110,
+      127,
+      145
+    ],
+    "reagents": [
+      [
+        2997,
+        3
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3869,
+    "name": "Bright Yellow Shirt",
+    "group": "Shirts",
+    "made": 4332,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      110,
+      120,
+      125,
+      130
+    ],
+    "reagents": [
+      [
+        4305,
+        1
+      ],
+      [
+        4341,
+        1
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Vendor: Danielle Zipstitch",
+    "unconfirmed": false
+  },
+  {
+    "id": 3870,
+    "name": "Dark Silk Shirt",
+    "group": "Shirts",
+    "made": 4333,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      120,
+      130,
+      135,
+      140
+    ],
+    "reagents": [
+      [
+        4305,
+        2
+      ],
+      [
+        4340,
+        2
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Vendor: Sheri Zipstitch +2",
+    "unconfirmed": false
+  },
+  {
+    "id": 8483,
+    "name": "White Swashbuckler's Shirt",
+    "group": "Shirts",
+    "made": 6795,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      125,
+      135,
+      140,
+      145
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        2324,
+        2
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3871,
+    "name": "Formal White Shirt",
+    "group": "Shirts",
+    "made": 4334,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      135,
+      145,
+      150,
+      155
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        2324,
+        2
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 8489,
+    "name": "Red Swashbuckler's Shirt",
+    "group": "Shirts",
+    "made": 6796,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      150,
+      155,
+      160
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3872,
+    "name": "Rich Purple Silk Shirt",
+    "group": "Shirts",
+    "made": 4335,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      150,
+      160,
+      165,
+      170
+    ],
+    "reagents": [
+      [
+        4305,
+        4
+      ],
+      [
+        4342,
+        1
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": "Drop: Daggerspine Raider",
+    "unconfirmed": true
+  },
+  {
+    "id": 21945,
+    "name": "Green Holiday Shirt",
+    "group": "Shirts",
+    "made": 17723,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      155,
+      165,
+      170,
+      175
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        2605,
+        4
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 3873,
+    "name": "Black Swashbuckler's Shirt",
+    "group": "Shirts",
+    "made": 4336,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      165,
+      175,
+      180,
+      185
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        2325,
+        1
+      ],
+      [
+        4291,
+        1
+      ]
+    ],
+    "source": "Vendor: Narkk",
+    "unconfirmed": false
+  },
+  {
+    "id": 12061,
+    "name": "Orange Mageweave Shirt",
+    "group": "Shirts",
+    "made": 10056,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      180,
+      185,
+      190,
+      195
+    ],
+    "reagents": [
+      [
+        4339,
+        1
+      ],
+      [
+        6261,
+        1
+      ],
+      [
+        8343,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12064,
+    "name": "Orange Martial Shirt",
+    "group": "Shirts",
+    "made": 10052,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      185,
+      190,
+      195,
+      200
+    ],
+    "reagents": [
+      [
+        4339,
+        2
+      ],
+      [
+        6261,
+        2
+      ],
+      [
+        8343,
+        1
+      ]
+    ],
+    "source": "Vendor: Elynna +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 12075,
+    "name": "Lavender Mageweave Shirt",
+    "group": "Shirts",
+    "made": 10054,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      195,
+      200,
+      205
+    ],
+    "reagents": [
+      [
+        4339,
+        2
+      ],
+      [
+        4342,
+        2
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Vendor: Outfitter Eric +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 12080,
+    "name": "Pink Mageweave Shirt",
+    "group": "Shirts",
+    "made": 10055,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      195,
+      200,
+      205,
+      210
+    ],
+    "reagents": [
+      [
+        4339,
+        3
+      ],
+      [
+        10290,
+        1
+      ],
+      [
+        8343,
+        1
+      ]
+    ],
+    "source": "Vendor: Outfitter Eric +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 12085,
+    "name": "Tuxedo Shirt",
+    "group": "Shirts",
+    "made": 10034,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      200,
+      205,
+      210,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        4
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Vendor: Outfitter Eric +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 26403,
+    "name": "Festival Dress",
+    "group": "Shirts",
+    "made": 21154,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      205,
+      220,
+      235,
+      250
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        4625,
+        2
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Quest: Festive Recipes",
+    "unconfirmed": true
+  },
+  {
+    "id": 26407,
+    "name": "Festival Suit",
+    "group": "Shirts",
+    "made": 21542,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      205,
+      220,
+      235,
+      250
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        4625,
+        2
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Quest: Festive Recipes",
+    "unconfirmed": true
+  },
+  {
+    "id": 44950,
+    "name": "Green Winter Clothes",
+    "group": "Shirts",
+    "made": 34087,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      250,
+      250,
+      252,
+      255
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        2997,
+        1
+      ],
+      [
+        2605,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 44958,
+    "name": "Red Winter Clothes",
+    "group": "Shirts",
+    "made": 34085,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      250,
+      250,
+      252,
+      255
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        2997,
+        1
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 1257013,
+    "name": "Linen Reagent Bag",
+    "group": "Bags",
+    "made": 253664,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      5,
+      30,
+      47,
+      65
+    ],
+    "reagents": [
+      [
+        2996,
+        6
+      ],
+      [
+        2320,
+        6
+      ]
+    ],
+    "source": "Vendor: Dani'ill +36",
+    "unconfirmed": false
+  },
+  {
+    "id": 3755,
+    "name": "Linen Bag",
+    "group": "Bags",
+    "made": 4238,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      5,
+      30,
+      47,
+      65
+    ],
+    "reagents": [
+      [
+        2996,
+        3
+      ],
+      [
+        2320,
+        3
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 6686,
+    "name": "Red Linen Bag",
+    "group": "Bags",
+    "made": 5762,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      50,
+      75,
+      92,
+      110
+    ],
+    "reagents": [
+      [
+        2996,
+        4
+      ],
+      [
+        2321,
+        1
+      ],
+      [
+        2604,
+        1
+      ]
+    ],
+    "source": "Vendor: Valdaron +3 \u00b7 Drop: Defias Looter",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257017,
+    "name": "Woolen Reagent Bag",
+    "group": "Bags",
+    "made": 253667,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      70,
+      75,
+      92,
+      110
+    ],
+    "reagents": [
+      [
+        2997,
+        3
+      ],
+      [
+        2321,
+        1
+      ],
+      [
+        249409,
+        1
+      ]
+    ],
+    "source": "Vendor: Dani'ill +36",
+    "unconfirmed": false
+  },
+  {
+    "id": 3757,
+    "name": "Woolen Bag",
+    "group": "Bags",
+    "made": 4240,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      50,
+      75,
+      92,
+      110
+    ],
+    "reagents": [
+      [
+        2997,
+        3
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3758,
+    "name": "Green Woolen Bag",
+    "group": "Bags",
+    "made": 4241,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      75,
+      100,
+      117,
+      135
+    ],
+    "reagents": [
+      [
+        2997,
+        5
+      ],
+      [
+        2605,
+        1
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Drop: Kolkar Pack Runner",
+    "unconfirmed": false
+  },
+  {
+    "id": 6688,
+    "name": "Red Woolen Bag",
+    "group": "Bags",
+    "made": 5763,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      90,
+      115,
+      132,
+      150
+    ],
+    "reagents": [
+      [
+        2997,
+        5
+      ],
+      [
+        2604,
+        1
+      ],
+      [
+        2321,
+        1
+      ]
+    ],
+    "source": "Vendor: Valdaron +10 \u00b7 Drop: Defias Renegade Mage",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257412,
+    "name": "Silk Reagent Bag",
+    "group": "Bags",
+    "made": 253973,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      125,
+      135,
+      137,
+      140
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        4234,
+        2
+      ],
+      [
+        2321,
+        3
+      ],
+      [
+        249409,
+        3
+      ]
+    ],
+    "source": "Vendor: Gorhak",
+    "unconfirmed": false
+  },
+  {
+    "id": 6693,
+    "name": "Green Silk Pack",
+    "group": "Bags",
+    "made": 5764,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      160,
+      175,
+      190
+    ],
+    "reagents": [
+      [
+        4305,
+        5
+      ],
+      [
+        4234,
+        3
+      ],
+      [
+        2321,
+        3
+      ],
+      [
+        2605,
+        1
+      ]
+    ],
+    "source": "Drop: Besseleth",
+    "unconfirmed": false
+  },
+  {
+    "id": 3813,
+    "name": "Small Silk Pack",
+    "group": "Bags",
+    "made": 4245,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      125,
+      145,
+      160,
+      175
+    ],
+    "reagents": [
+      [
+        4305,
+        3
+      ],
+      [
+        4234,
+        2
+      ],
+      [
+        2321,
+        3
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 6695,
+    "name": "Black Silk Pack",
+    "group": "Bags",
+    "made": 5765,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      150,
+      170,
+      185,
+      200
+    ],
+    "reagents": [
+      [
+        4305,
+        6
+      ],
+      [
+        2325,
+        1
+      ],
+      [
+        2321,
+        4
+      ]
+    ],
+    "source": "Drop: Syndicate Spy",
+    "unconfirmed": true
+  },
+  {
+    "id": 27658,
+    "name": "Enchanted Mageweave Pouch",
+    "group": "Bags",
+    "made": 22246,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      205,
+      220,
+      235
+    ],
+    "reagents": [
+      [
+        4339,
+        4
+      ],
+      [
+        11137,
+        4
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Vendor: Vaean +10",
+    "unconfirmed": false
+  },
+  {
+    "id": 1257443,
+    "name": "Mageweave Reagent Bag",
+    "group": "Bags",
+    "made": 254035,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      190,
+      205,
+      210,
+      215
+    ],
+    "reagents": [
+      [
+        4339,
+        4
+      ],
+      [
+        8343,
+        2
+      ],
+      [
+        249430,
+        1
+      ],
+      [
+        249409,
+        1
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 12065,
+    "name": "Mageweave Bag",
+    "group": "Bags",
+    "made": 10050,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      190,
+      205,
+      220,
+      235
+    ],
+    "reagents": [
+      [
+        4339,
+        4
+      ],
+      [
+        4291,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 12079,
+    "name": "Red Mageweave Bag",
+    "group": "Bags",
+    "made": 10051,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      195,
+      210,
+      225,
+      240
+    ],
+    "reagents": [
+      [
+        4339,
+        5
+      ],
+      [
+        2604,
+        2
+      ],
+      [
+        8343,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 18405,
+    "name": "Runecloth Bag",
+    "group": "Bags",
+    "made": 14046,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        8170,
+        2
+      ],
+      [
+        14341,
+        1
+      ],
+      [
+        249430,
+        4
+      ],
+      [
+        249409,
+        2
+      ]
+    ],
+    "source": "Vendor: Qia",
+    "unconfirmed": true
+  },
+  {
+    "id": 1257465,
+    "name": "Runecloth Reagent Bag",
+    "group": "Bags",
+    "made": 254079,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        8170,
+        2
+      ],
+      [
+        14341,
+        1
+      ],
+      [
+        249431,
+        1
+      ]
+    ],
+    "source": "60 Favor",
+    "unconfirmed": false
+  },
+  {
+    "id": 26085,
+    "name": "Soul Pouch",
+    "group": "Bags",
+    "made": 21340,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      215,
+      230,
+      245,
+      260
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        8170,
+        4
+      ],
+      [
+        7972,
+        2
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Vendor: Stitch Pinwizzle +1",
+    "unconfirmed": false
+  },
+  {
+    "id": 27724,
+    "name": "Cenarion Herb Bag",
+    "group": "Bags",
+    "made": 22251,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      230,
+      245,
+      260,
+      275
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        8831,
+        10
+      ],
+      [
+        11040,
+        8
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Vendor: Mishta",
+    "unconfirmed": true
+  },
+  {
+    "id": 27659,
+    "name": "Enchanted Runecloth Bag",
+    "group": "Bags",
+    "made": 22248,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      230,
+      245,
+      260,
+      275
+    ],
+    "reagents": [
+      [
+        14048,
+        5
+      ],
+      [
+        16203,
+        2
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Vendor: Kania",
+    "unconfirmed": true
+  },
+  {
+    "id": 27660,
+    "name": "Big Bag of Enchantment",
+    "group": "Bags",
+    "made": 22249,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      255,
+      270,
+      285,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        14344,
+        4
+      ],
+      [
+        12810,
+        4
+      ],
+      [
+        14227,
+        4
+      ]
+    ],
+    "source": "Drop: Magister Kalendris",
+    "unconfirmed": true
+  },
+  {
+    "id": 18445,
+    "name": "Mooncloth Bag",
+    "group": "Bags",
+    "made": 14155,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      255,
+      270,
+      285,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        14342,
+        1
+      ],
+      [
+        14341,
+        1
+      ],
+      [
+        249431,
+        10
+      ],
+      [
+        249430,
+        2
+      ],
+      [
+        249409,
+        4
+      ]
+    ],
+    "source": "Drop: Hive'Regal Burrower",
+    "unconfirmed": true
+  },
+  {
+    "id": 1257492,
+    "name": "Mooncloth Reagent Bag",
+    "group": "Bags",
+    "made": 254133,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      255,
+      270,
+      285,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        4
+      ],
+      [
+        14342,
+        1
+      ],
+      [
+        14341,
+        1
+      ],
+      [
+        249431,
+        10
+      ],
+      [
+        249430,
+        1
+      ],
+      [
+        249409,
+        1
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 27725,
+    "name": "Satchel of Cenarius",
+    "group": "Bags",
+    "made": 22252,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      255,
+      270,
+      285,
+      300
+    ],
+    "reagents": [
+      [
+        14048,
+        6
+      ],
+      [
+        14342,
+        2
+      ],
+      [
+        13468,
+        1
+      ],
+      [
+        14227,
+        4
+      ]
+    ],
+    "source": "Vendor: Mishta",
+    "unconfirmed": true
+  },
+  {
+    "id": 26086,
+    "name": "Felcloth Bag",
+    "group": "Bags",
+    "made": 21341,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      245,
+      260,
+      275,
+      290
+    ],
+    "reagents": [
+      [
+        14256,
+        12
+      ],
+      [
+        12810,
+        6
+      ],
+      [
+        20520,
+        2
+      ],
+      [
+        14227,
+        4
+      ]
+    ],
+    "source": "Quest",
+    "unconfirmed": false
+  },
+  {
+    "id": 1306545,
+    "name": "Felblood Soul Bag",
+    "group": "Bags",
+    "made": 279271,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      310,
+      317,
+      325
+    ],
+    "reagents": [
+      [
+        14256,
+        8
+      ],
+      [
+        14048,
+        6
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 18455,
+    "name": "Bottomless Bag",
+    "group": "Bags",
+    "made": 14156,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        14342,
+        12
+      ],
+      [
+        14344,
+        2
+      ],
+      [
+        249429,
+        5
+      ],
+      [
+        249428,
+        5
+      ],
+      [
+        249431,
+        8
+      ],
+      [
+        14341,
+        2
+      ]
+    ],
+    "source": "Drop: Dreamroarer",
+    "unconfirmed": true
+  },
+  {
+    "id": 1257495,
+    "name": "Bottomless Reagent Bag",
+    "group": "Bags",
+    "made": 254139,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14048,
+        8
+      ],
+      [
+        14342,
+        12
+      ],
+      [
+        14344,
+        2
+      ],
+      [
+        249427,
+        5
+      ],
+      [
+        14341,
+        2
+      ],
+      [
+        249428,
+        5
+      ],
+      [
+        249429,
+        5
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  },
+  {
+    "id": 26087,
+    "name": "Core Felcloth Bag",
+    "group": "Bags",
+    "made": 21342,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      300,
+      315,
+      330,
+      345
+    ],
+    "reagents": [
+      [
+        14256,
+        20
+      ],
+      [
+        17012,
+        16
+      ],
+      [
+        19726,
+        8
+      ],
+      [
+        7078,
+        4
+      ],
+      [
+        14227,
+        4
+      ]
+    ],
+    "source": "World drop",
+    "unconfirmed": true
+  },
+  {
+    "id": 2963,
+    "name": "Bolt of Linen Cloth",
+    "group": "Cloth",
+    "made": 2996,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      1,
+      25,
+      37,
+      50
+    ],
+    "reagents": [
+      [
+        2589,
+        2
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 2964,
+    "name": "Bolt of Woolen Cloth",
+    "group": "Cloth",
+    "made": 2997,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      55,
+      70,
+      77,
+      85
+    ],
+    "reagents": [
+      [
+        2592,
+        3
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3839,
+    "name": "Bolt of Silk Cloth",
+    "group": "Cloth",
+    "made": 4305,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      100,
+      110,
+      115,
+      120
+    ],
+    "reagents": [
+      [
+        4306,
+        4
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 3865,
+    "name": "Bolt of Mageweave",
+    "group": "Cloth",
+    "made": 4339,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      140,
+      145,
+      147,
+      150
+    ],
+    "reagents": [
+      [
+        4338,
+        5
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 18401,
+    "name": "Bolt of Runecloth",
+    "group": "Cloth",
+    "made": 14048,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      205,
+      210,
+      212,
+      215
+    ],
+    "reagents": [
+      [
+        14047,
+        5
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 18560,
+    "name": "Mooncloth",
+    "group": "Cloth",
+    "made": 14342,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      230,
+      270,
+      285,
+      300
+    ],
+    "reagents": [
+      [
+        14256,
+        2
+      ]
+    ],
+    "source": "Vendor: Qia",
+    "unconfirmed": true
+  },
+  {
+    "id": 1263425,
+    "name": "Faction Banner",
+    "group": "Other",
+    "made": 279973,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      20,
+      20,
+      22,
+      25
+    ],
+    "reagents": [
+      [
+        2996,
+        1
+      ],
+      [
+        2320,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 22813,
+    "name": "Gordok Ogre Suit",
+    "group": "Other",
+    "made": 18258,
+    "makes": 1,
+    "isNew": false,
+    "skill": [
+      270,
+      285,
+      290,
+      295
+    ],
+    "reagents": [
+      [
+        14048,
+        2
+      ],
+      [
+        8170,
+        4
+      ],
+      [
+        18240,
+        1
+      ],
+      [
+        14341,
+        1
+      ]
+    ],
+    "source": "Quest",
+    "unconfirmed": false
+  },
+  {
+    "id": 1229504,
+    "name": "Faction Banner",
+    "group": "Camp",
+    "made": 279972,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      20,
+      20,
+      22,
+      25
+    ],
+    "reagents": [
+      [
+        2996,
+        1
+      ],
+      [
+        2320,
+        1
+      ]
+    ],
+    "source": "Trainer",
+    "unconfirmed": false
+  },
+  {
+    "id": 1263032,
+    "name": "Spinning Wheel",
+    "group": "Camp",
+    "made": 279943,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      140,
+      140,
+      142,
+      145
+    ],
+    "reagents": [
+      [
+        4470,
+        2
+      ],
+      [
+        4305,
+        5
+      ],
+      [
+        2321,
+        3
+      ]
+    ],
+    "source": "Drop: Unstable Sentinel",
+    "unconfirmed": false
+  },
+  {
+    "id": 1263080,
+    "name": "Loom",
+    "group": "Camp",
+    "made": 279959,
+    "makes": 1,
+    "isNew": true,
+    "skill": [
+      300,
+      300,
+      300,
+      300
+    ],
+    "reagents": [
+      [
+        273131,
+        1
+      ],
+      [
+        14048,
+        4
+      ],
+      [
+        4470,
+        4
+      ]
+    ],
+    "source": null,
+    "unconfirmed": false
+  }
+]
