@@ -1101,6 +1101,42 @@
           `;
         }
 
+        // Build per-item recipe breakdown (reagents and costs for 1 craft)
+        let recipeBreakdownHtml = '';
+        if (step.reagents_per_craft && step.reagents_per_craft.length > 0) {
+          const rgRows = step.reagents_per_craft.map(rg => {
+            const isV = rg.is_vendor;
+            const tagStyle = isV 
+              ? 'bg-blue-500/10 text-blue-400 border-blue-500/30' 
+              : 'bg-slate-800 text-slate-300 border-slate-700';
+            return `
+              <div class="flex items-center justify-between py-1 px-2.5 bg-slate-900/90 rounded border border-slate-800/80 text-[11px]">
+                <div class="flex items-center gap-1.5">
+                  <span class="font-mono font-bold text-amber-300">${rg.count}x</span>
+                  <span class="text-slate-200 font-medium">${rg.item}</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="text-slate-500 text-[10px]">(${formatMoney(rg.unit_price)} ea)</span>
+                  <span class="font-mono font-semibold text-slate-300 text-[10px]">${formatMoney(rg.total_copper)}</span>
+                  <span class="px-1.5 py-0.2 rounded border text-[9px] font-semibold uppercase tracking-wider ${tagStyle}">${rg.source}</span>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+          recipeBreakdownHtml = `
+            <div class="mt-2.5 p-2 bg-slate-950/40 rounded-lg border border-slate-800/80">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5 flex items-center justify-between">
+                <span class="flex items-center gap-1"><span>📜</span> Recipe Reagents (1x craft):</span>
+                <span class="font-mono text-amber-300 font-bold">Unit Cost: ${formatMoney(step.unit_craft_cost || 0)}</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                ${rgRows}
+              </div>
+            </div>
+          `;
+        }
+
         const row = document.createElement("div");
         row.className = "p-3 bg-slate-950/60 rounded-xl border border-slate-800/80 text-xs";
         row.innerHTML = `
@@ -1123,6 +1159,7 @@
             </div>
             <span class="px-2 py-0.5 rounded border text-[11px] font-medium whitespace-nowrap ml-2 ${badgeColor}">${step.action}</span>
           </div>
+          ${recipeBreakdownHtml}
           ${alternativesHtml}
           ${financesBarHtml}
           ${returnDescHtml}
@@ -1264,6 +1301,42 @@
           `;
         }
 
+        // Build per-item recipe breakdown (reagents and costs for 1 enchant cast)
+        let recipeBreakdownHtmlE = '';
+        if (step.reagents_per_craft && step.reagents_per_craft.length > 0) {
+          const rgRowsE = step.reagents_per_craft.map(rg => {
+            const isV = rg.is_vendor;
+            const tagStyle = isV 
+              ? 'bg-blue-500/10 text-blue-400 border-blue-500/30' 
+              : 'bg-cyan-500/10 text-cyan-400 border-cyan-500/30';
+            return `
+              <div class="flex items-center justify-between py-1 px-2.5 bg-slate-900/90 rounded border border-slate-800/80 text-[11px]">
+                <div class="flex items-center gap-1.5">
+                  <span class="font-mono font-bold text-cyan-300">${rg.count}x</span>
+                  <span class="text-slate-200 font-medium">${rg.item}</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="text-slate-500 text-[10px]">(${formatMoney(rg.unit_price)} ea)</span>
+                  <span class="font-mono font-semibold text-slate-300 text-[10px]">${formatMoney(rg.total_copper)}</span>
+                  <span class="px-1.5 py-0.2 rounded border text-[9px] font-semibold uppercase tracking-wider ${tagStyle}">${rg.source}</span>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+          recipeBreakdownHtmlE = `
+            <div class="mt-2.5 p-2 bg-slate-950/40 rounded-lg border border-slate-800/80">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5 flex items-center justify-between">
+                <span class="flex items-center gap-1"><span>📜</span> Enchant Reagents (1x cast):</span>
+                <span class="font-mono text-cyan-300 font-bold">Reagents Cost: ${formatMoney(step.unit_craft_cost || 0)}</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                ${rgRowsE}
+              </div>
+            </div>
+          `;
+        }
+
         const row = document.createElement("div");
         row.className = "p-3 bg-slate-950/60 rounded-xl border border-slate-800/80 text-xs";
         row.innerHTML = `
@@ -1286,6 +1359,7 @@
             </div>
             ${badge}
           </div>
+          ${recipeBreakdownHtmlE}
           ${alternativesHtmlE}
           ${financesBarHtmlE}
           ${returnDescHtmlE}

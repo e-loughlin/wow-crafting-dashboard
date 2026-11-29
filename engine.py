@@ -324,15 +324,39 @@ class CraftingEngine:
                 if 0 < raw_craft_price < unit_price or unit_price == 0:
                     unit_price = raw_craft_price
 
+            is_v = self.is_vendor(item_name)
             cost = count * unit_price
             total_cost += cost
             reagents_breakdown.append({
                 "item": item_name,
                 "count": count,
                 "unit_price": unit_price,
-                "total_copper": cost
+                "total_copper": cost,
+                "is_vendor": is_v,
+                "source": "Vendor" if is_v else ("Crafted / AH" if item_name in BOLT_TO_CLOTH_MAP else "AH / Farm")
             })
 
+        return total_cost, reagents_breakdown
+
+    def calculate_enchant_cost(self, recipe: Dict[str, Any]) -> Tuple[int, List[Dict[str, Any]]]:
+        """Calculates total craft cost in copper and reagent breakdown for an enchanting recipe."""
+        total_cost = 0
+        reagents_breakdown = []
+        for r in recipe.get("reagents", []):
+            item_name = r["item"]
+            count = r["count"]
+            unit_price = self.get_price(item_name)
+            cost = count * unit_price
+            total_cost += cost
+            is_v = self.is_vendor(item_name)
+            reagents_breakdown.append({
+                "item": item_name,
+                "count": count,
+                "unit_price": unit_price,
+                "total_copper": cost,
+                "is_vendor": is_v,
+                "source": "Vendor" if is_v else "AH / Disenchant"
+            })
         return total_cost, reagents_breakdown
 
     def get_stage_alternatives(
@@ -362,12 +386,12 @@ class CraftingEngine:
             if prob_start <= 0.0:
                 continue
 
-            # Unit craft cost
+            # Unit craft cost and reagents
             if profession.lower() == "tailoring":
-                u_cost, _ = self.calculate_craft_cost(r)
+                u_cost, r_breakdown = self.calculate_craft_cost(r)
                 is_wand = False
             else:
-                u_cost = sum(rg["count"] * self.get_price(rg["item"]) for rg in r.get("reagents", []))
+                u_cost, r_breakdown = self.calculate_enchant_cost(r)
                 is_wand = r.get("type") == "Crafted Item"
 
             capped_target = min(to_skill, grey)
@@ -431,6 +455,7 @@ class CraftingEngine:
                 "grey": grey,
                 "greys_early": (grey < to_skill),
                 "unit_craft_cost": u_cost,
+                "reagents_per_craft": r_breakdown,
                 "crafts_needed": crafts_needed,
                 "total_cost": total_craft_cost,
                 "action": action,
@@ -1036,11 +1061,8 @@ class CraftingEngine:
                 total_tailor_sales_revenue += tot_v
                 earnings_type = "Vendor Sale" if vendor_unit > 0 else "Keep / Use"
                 earnings_desc = f"Vendor for {self.format_money_simple(tot_v)} (Guaranteed instant cash &bull; {liq['badge']})" if vendor_unit > 0 else "Personal gear / craft use"
-                note = f"Vendor for {self.format_money_simple(tot_v)} (Guaranteed instant cash)" if vendor_unit > 0 else ""
-
             net_copper = est_earnings - step_out_of_pocket
-
-            u_cost, _ = self.calculate_craft_cost(recipe)
+            u_cost, reagents_per_craft = self.calculate_craft_cost(recipe)
 
             tailor_plan.append({
                 "from_skill": current_tailor,
@@ -1048,6 +1070,7 @@ class CraftingEngine:
                 "recipe_name": recipe["name"],
                 "source": recipe.get("source", "Trainer (Major Cities)"),
                 "unit_craft_cost": u_cost,
+                "reagents_per_craft": reagents_per_craft,
                 "crafts": crafts_needed,
                 "item_quality": recipe.get("quality", "common"),
                 "total_copper": step_out_of_pocket,
@@ -1226,8 +1249,7 @@ class CraftingEngine:
                 earnings_desc_e = f"Sell on AH for ~{self.format_money_simple(wand_rev)} (apx ~{self.format_money_simple(best_e['ah_sale'])} ea net)"
 
             net_e = est_earnings_e - step_extra_cost
-
-            u_cost_e = sum(rg["count"] * self.get_price(rg["item"]) for rg in recipe_e.get("reagents", []))
+            u_cost_e, reagents_per_craft_e = self.calculate_enchant_cost(recipe_e)
 
             enchant_plan.append({
                 "from_skill": current_enchant,
@@ -1235,6 +1257,7 @@ class CraftingEngine:
                 "recipe_name": recipe_e["name"],
                 "source": recipe_e.get("source", "Trainer (Major Cities)"),
                 "unit_craft_cost": u_cost_e,
+                "reagents_per_craft": reagents_per_craft_e,
                 "crafts": crafts_needed_e,
                 "action": "Sell Wand on AH" if best_e["is_wand"] else "Skill-up Training",
                 "is_wand": best_e["is_wand"],
