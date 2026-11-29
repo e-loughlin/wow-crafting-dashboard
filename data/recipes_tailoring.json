@@ -16,9 +16,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 10,
     "slot": "Trade Goods",
-    "vendor_price": 10,
+    "vendor_price": 40,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -42,9 +42,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 7,
     "slot": "Shirts",
-    "vendor_price": 50,
+    "vendor_price": 11,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -68,9 +68,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 5,
+    "ilvl": 6,
     "slot": "Back",
-    "vendor_price": 300,
+    "vendor_price": 11,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -94,9 +94,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 5,
+    "ilvl": 7,
     "slot": "Legs",
-    "vendor_price": 500,
+    "vendor_price": 23,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -124,9 +124,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 7,
     "slot": "Shirts",
-    "vendor_price": 50,
+    "vendor_price": 75,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -150,9 +150,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 5,
     "slot": "Bag",
-    "vendor_price": 50,
+    "vendor_price": 200,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -202,9 +202,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 15,
+    "ilvl": 8,
     "slot": "Chest",
-    "vendor_price": 900,
+    "vendor_price": 31,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -228,9 +228,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 8,
+    "ilvl": 9,
     "slot": "Waist",
-    "vendor_price": 300,
+    "vendor_price": 22,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -312,7 +312,7 @@
     "yield_count": 1,
     "ilvl": 9,
     "slot": "Feet",
-    "vendor_price": 405,
+    "vendor_price": 32,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -340,9 +340,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 10,
     "slot": "Shirts",
-    "vendor_price": 50,
+    "vendor_price": 75,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -366,9 +366,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 30,
+    "ilvl": 10,
     "slot": "Legs",
-    "vendor_price": 1800,
+    "vendor_price": 60,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -392,9 +392,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 30,
+    "ilvl": 10,
     "slot": "Chest",
-    "vendor_price": 1800,
+    "vendor_price": 98,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -418,9 +418,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 12,
+    "ilvl": 10,
     "slot": "Hands",
-    "vendor_price": 540,
+    "vendor_price": 29,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -448,9 +448,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 15,
+    "ilvl": 10,
     "slot": "Chest",
-    "vendor_price": 900,
+    "vendor_price": 99,
     "source": "Drop: Bloodfeather Fury"
   },
   {
@@ -478,9 +478,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 10,
     "slot": "Shirts",
-    "vendor_price": 50,
+    "vendor_price": 25,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -512,9 +512,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 30,
+    "ilvl": 10,
     "slot": "Chest",
-    "vendor_price": 1800,
+    "vendor_price": 59,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -542,9 +542,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 30,
+    "ilvl": 10,
     "slot": "Chest",
-    "vendor_price": 1800,
+    "vendor_price": 99,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -572,9 +572,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 40,
+    "ilvl": 12,
     "slot": "Wrist",
-    "vendor_price": 1200,
+    "vendor_price": 45,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -598,9 +598,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 15,
+    "ilvl": 12,
     "slot": "Back",
-    "vendor_price": 450,
+    "vendor_price": 67,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -628,9 +628,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 45,
+    "ilvl": 14,
     "slot": "Chest",
-    "vendor_price": 2700,
+    "vendor_price": 224,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -658,9 +658,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 14,
     "slot": "Shirts",
-    "vendor_price": 50,
+    "vendor_price": 37,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -688,9 +688,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 45,
+    "ilvl": 13,
     "slot": "Feet",
-    "vendor_price": 2025,
+    "vendor_price": 87,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -714,9 +714,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 50,
+    "ilvl": 14,
     "slot": "Legs",
-    "vendor_price": 3000,
+    "vendor_price": 226,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -744,9 +744,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 5,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 250,
     "source": "Vendor: Valdaron (Lakeshire, Redridge)"
   },
   {
@@ -770,9 +770,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 18,
+    "ilvl": 15,
     "slot": "Legs",
-    "vendor_price": 120,
+    "vendor_price": 164,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -796,9 +796,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 15,
     "slot": "Bag",
-    "vendor_price": 100,
+    "vendor_price": 300,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -818,9 +818,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 25,
     "slot": "Trade Goods",
-    "vendor_price": 25,
+    "vendor_price": 100,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -848,9 +848,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 60,
+    "ilvl": 16,
     "slot": "Feet",
-    "vendor_price": 2700,
+    "vendor_price": 237,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -874,9 +874,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 19,
+    "ilvl": 16,
     "slot": "Back",
-    "vendor_price": 570,
+    "vendor_price": 142,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -904,9 +904,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 65,
+    "ilvl": 17,
     "slot": "Chest",
-    "vendor_price": 3900,
+    "vendor_price": 216,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -930,9 +930,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 65,
+    "ilvl": 17,
     "slot": "Hands",
-    "vendor_price": 2925,
+    "vendor_price": 180,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -990,9 +990,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 17,
+    "ilvl": 19,
     "slot": "Back",
-    "vendor_price": 510,
+    "vendor_price": 370,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1020,9 +1020,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 17,
+    "ilvl": 19,
     "slot": "Feet",
-    "vendor_price": 765,
+    "vendor_price": 359,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1050,9 +1050,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 15,
     "slot": "Bag",
-    "vendor_price": 100,
+    "vendor_price": 450,
     "source": "Drop: Kolkar Pack Runner"
   },
   {
@@ -1080,9 +1080,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 20,
     "slot": "Shirt",
-    "vendor_price": 100,
+    "vendor_price": 200,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1112,7 +1112,7 @@
     "yield_count": 1,
     "ilvl": 21,
     "slot": "Chest",
-    "vendor_price": 160,
+    "vendor_price": 638,
     "source": "Drop: Raging Cliff Stormer"
   },
   {
@@ -1138,7 +1138,7 @@
     "yield_count": 1,
     "ilvl": 22,
     "slot": "Shoulder",
-    "vendor_price": 180,
+    "vendor_price": 331,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1162,9 +1162,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 20,
+    "ilvl": 22,
     "slot": "Legs",
-    "vendor_price": 1200,
+    "vendor_price": 743,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1192,9 +1192,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 22,
     "slot": "Shirts",
-    "vendor_price": 50,
+    "vendor_price": 250,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1222,9 +1222,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 20,
+    "ilvl": 22,
     "slot": "Chest",
-    "vendor_price": 1200,
+    "vendor_price": 466,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1252,9 +1252,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 15,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 700,
     "source": "Vendor: Valdaron (Lakeshire, Redridge)"
   },
   {
@@ -1274,9 +1274,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 35,
     "slot": "Trade Goods",
-    "vendor_price": 60,
+    "vendor_price": 600,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1308,9 +1308,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 23,
+    "ilvl": 25,
     "slot": "Feet",
-    "vendor_price": 1035,
+    "vendor_price": 979,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1338,9 +1338,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 24,
+    "ilvl": 26,
     "slot": "Hands",
-    "vendor_price": 1080,
+    "vendor_price": 610,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1368,9 +1368,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 25,
+    "ilvl": 27,
     "slot": "Chest",
-    "vendor_price": 1500,
+    "vendor_price": 1338,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1398,9 +1398,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 26,
+    "ilvl": 28,
     "slot": "Legs",
-    "vendor_price": 1560,
+    "vendor_price": 1494,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1428,9 +1428,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 26,
+    "ilvl": 29,
     "slot": "Head",
-    "vendor_price": 250,
+    "vendor_price": 745,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1488,9 +1488,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 28,
+    "ilvl": 32,
     "slot": "Head",
-    "vendor_price": 320,
+    "vendor_price": 999,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1518,9 +1518,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 32,
     "slot": "Shirts",
-    "vendor_price": 50,
+    "vendor_price": 500,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1544,9 +1544,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 27,
+    "ilvl": 30,
     "slot": "Chest",
-    "vendor_price": 1620,
+    "vendor_price": 1874,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1574,9 +1574,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 25,
     "slot": "Bag",
-    "vendor_price": 300,
+    "vendor_price": 2000,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1604,9 +1604,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 34,
     "slot": "Shirts",
-    "vendor_price": 50,
+    "vendor_price": 550,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1634,9 +1634,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 29,
+    "ilvl": 34,
     "slot": "Chest",
-    "vendor_price": 1740,
+    "vendor_price": 2696,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1656,9 +1656,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 45,
     "slot": "Trade Goods",
-    "vendor_price": 120,
+    "vendor_price": 1250,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1686,9 +1686,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 35,
     "slot": "Shirts",
-    "vendor_price": 50,
+    "vendor_price": 750,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1724,9 +1724,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 30,
+    "ilvl": 35,
     "slot": "Waist",
-    "vendor_price": 900,
+    "vendor_price": 1488,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1754,9 +1754,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 30,
+    "ilvl": 35,
     "slot": "Back",
-    "vendor_price": 380,
+    "vendor_price": 2240,
     "source": "Vendor: Brienna Starglow (Feathermoon Stronghold, Feralas)"
   },
   {
@@ -1788,9 +1788,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 30,
+    "ilvl": 35,
     "slot": "Waist",
-    "vendor_price": 900,
+    "vendor_price": 1503,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1822,9 +1822,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 25,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 3000,
     "source": "Drop: Besseleth"
   },
   {
@@ -1856,9 +1856,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 35,
+    "ilvl": 36,
     "slot": "Back",
-    "vendor_price": 420,
+    "vendor_price": 2314,
     "source": "Vendor: Super-Seller 680 (Desolace)"
   },
   {
@@ -1882,9 +1882,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 31,
+    "ilvl": 36,
     "slot": "Shoulder",
-    "vendor_price": 1395,
+    "vendor_price": 2323,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1912,9 +1912,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 33,
+    "ilvl": 37,
     "slot": "Chest",
-    "vendor_price": 480,
+    "vendor_price": 2052,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -1942,9 +1942,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 25,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 4000,
     "source": "Drop: Syndicate Spy"
   },
   {
@@ -1972,9 +1972,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 32,
+    "ilvl": 37,
     "slot": "Back",
-    "vendor_price": 960,
+    "vendor_price": 2496,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2014,9 +2014,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 33,
+    "ilvl": 38,
     "slot": "Chest",
-    "vendor_price": 1980,
+    "vendor_price": 4700,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2044,9 +2044,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 37,
+    "ilvl": 39,
     "slot": "Legs",
-    "vendor_price": 520,
+    "vendor_price": 2430,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2070,9 +2070,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 34,
+    "ilvl": 41,
     "slot": "Legs",
-    "vendor_price": 450,
+    "vendor_price": 4832,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2096,9 +2096,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 36,
+    "ilvl": 41,
     "slot": "Chest",
-    "vendor_price": 2160,
+    "vendor_price": 4815,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2122,9 +2122,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 37,
+    "ilvl": 42,
     "slot": "Chest",
-    "vendor_price": 2220,
+    "vendor_price": 5257,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2164,9 +2164,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 37,
+    "ilvl": 42,
     "slot": "Hands",
-    "vendor_price": 1665,
+    "vendor_price": 2569,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2194,9 +2194,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 37,
+    "ilvl": 42,
     "slot": "Legs",
-    "vendor_price": 2220,
+    "vendor_price": 5276,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2224,9 +2224,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 43,
     "slot": "Shirts",
-    "vendor_price": 50,
+    "vendor_price": 1500,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2250,9 +2250,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 38,
+    "ilvl": 43,
     "slot": "Hands",
-    "vendor_price": 1710,
+    "vendor_price": 2859,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2280,9 +2280,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 41,
+    "ilvl": 43,
     "slot": "Legs",
-    "vendor_price": 600,
+    "vendor_price": 5284,
     "source": "Drop: Crushridge Mauler"
   },
   {
@@ -2310,9 +2310,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 38,
+    "ilvl": 43,
     "slot": "Chest",
-    "vendor_price": 2280,
+    "vendor_price": 5738,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2376,7 +2376,7 @@
     "yield_count": 1,
     "ilvl": 46,
     "slot": "Feet",
-    "vendor_price": 700,
+    "vendor_price": 5459,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2400,9 +2400,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 39,
+    "ilvl": 46,
     "slot": "Head",
-    "vendor_price": 1755,
+    "vendor_price": 5421,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2426,9 +2426,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 38,
+    "ilvl": 46,
     "slot": "Shoulder",
-    "vendor_price": 550,
+    "vendor_price": 5479,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2456,9 +2456,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 39,
+    "ilvl": 45,
     "slot": "Chest",
-    "vendor_price": 2340,
+    "vendor_price": 6644,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2490,9 +2490,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 39,
+    "ilvl": 45,
     "slot": "Hands",
-    "vendor_price": 1755,
+    "vendor_price": 3944,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2524,9 +2524,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 39,
+    "ilvl": 45,
     "slot": "Chest",
-    "vendor_price": 2340,
+    "vendor_price": 7946,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2554,9 +2554,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 45,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 2500,
     "source": "Vendor: Vaean (Southshore, Hillsbrad)"
   },
   {
@@ -2580,9 +2580,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 35,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 2500,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2610,9 +2610,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 43,
+    "ilvl": 45,
     "slot": "Hands",
-    "vendor_price": 620,
+    "vendor_price": 3275,
     "source": "Drop: Warleader Krazzilak"
   },
   {
@@ -2640,9 +2640,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 39,
+    "ilvl": 45,
     "slot": "Hands",
-    "vendor_price": 1755,
+    "vendor_price": 3334,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2674,9 +2674,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 40,
+    "ilvl": 47,
     "slot": "Chest",
-    "vendor_price": 2400,
+    "vendor_price": 4499,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2704,9 +2704,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 35,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 2500,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2734,9 +2734,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 40,
+    "ilvl": 47,
     "slot": "Shoulder",
-    "vendor_price": 1800,
+    "vendor_price": 5938,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2768,9 +2768,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 41,
+    "ilvl": 49,
     "slot": "Feet",
-    "vendor_price": 1845,
+    "vendor_price": 6765,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2802,9 +2802,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 41,
+    "ilvl": 48,
     "slot": "Feet",
-    "vendor_price": 1845,
+    "vendor_price": 6030,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2824,9 +2824,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 55,
     "slot": "Trade Goods",
-    "vendor_price": 250,
+    "vendor_price": 2000,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2866,9 +2866,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 42,
+    "ilvl": 50,
     "slot": "Head",
-    "vendor_price": 1890,
+    "vendor_price": 8593,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2892,9 +2892,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 46,
+    "ilvl": 51,
     "slot": "Waist",
-    "vendor_price": 650,
+    "vendor_price": 5112,
     "source": "Trainer (Major Cities)"
   },
   {
@@ -2930,9 +2930,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 52,
     "slot": "Bag",
-    "vendor_price": 1000,
+    "vendor_price": 5000,
     "source": "Vendor: Qia (Everlook, Winterspring)"
   },
   {
@@ -2998,9 +2998,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 52,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 5000,
     "source": "Vendor: Stitch Pinwizzle (Gadgetzan, Tanaris)"
   },
   {
@@ -3030,7 +3030,7 @@
     "yield_count": 1,
     "ilvl": 53,
     "slot": "Back",
-    "vendor_price": 850,
+    "vendor_price": 8741,
     "source": "Vendor: Darnall (Moonglade)"
   },
   {
@@ -3062,9 +3062,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 55,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 10000,
     "source": "Vendor: Mishta (Cenarion Hold, Silithus)"
   },
   {
@@ -3092,9 +3092,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 55,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 10000,
     "source": "Vendor: Kania (Cenarion Hold, Silithus)"
   },
   {
@@ -3124,7 +3124,7 @@
     "yield_count": 1,
     "ilvl": 55,
     "slot": "Hands",
-    "vendor_price": 950,
+    "vendor_price": 6617,
     "source": "Vendor: Qia (Everlook, Winterspring)"
   },
   {
@@ -3144,9 +3144,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 55,
     "slot": "Trade Goods",
-    "vendor_price": 2000,
+    "vendor_price": 4000,
     "source": "Vendor: Qia (Everlook, Winterspring)"
   },
   {
@@ -3180,7 +3180,7 @@
     "yield_count": 1,
     "ilvl": 56,
     "slot": "Feet",
-    "vendor_price": 1050,
+    "vendor_price": 9553,
     "source": "Vendor: Darnall (Moonglade)"
   },
   {
@@ -3210,7 +3210,7 @@
     "yield_count": 1,
     "ilvl": 57,
     "slot": "Legs",
-    "vendor_price": 1200,
+    "vendor_price": 13555,
     "source": "Drop: Immolatus"
   },
   {
@@ -3242,9 +3242,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 57,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 20000,
     "source": "Quest"
   },
   {
@@ -3276,9 +3276,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 65,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 30000,
     "source": "Drop: Magister Kalendris"
   },
   {
@@ -3318,9 +3318,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 60,
     "slot": "Bag",
-    "vendor_price": 3000,
+    "vendor_price": 20000,
     "source": "Drop: Hive'Regal Burrower"
   },
   {
@@ -3394,9 +3394,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 65,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 30000,
     "source": "Vendor: Mishta (Cenarion Hold, Silithus)"
   },
   {
@@ -3466,9 +3466,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 62,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 40000,
     "source": "Drop: Dreamroarer"
   },
   {
@@ -3550,9 +3550,9 @@
       }
     ],
     "yield_count": 1,
-    "ilvl": 0,
+    "ilvl": 60,
     "slot": "Bags",
-    "vendor_price": 50,
+    "vendor_price": 80000,
     "source": "World Drop"
   }
 ]

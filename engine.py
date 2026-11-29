@@ -407,10 +407,20 @@ class CraftingEngine:
                 est_salvage = self.get_price(r_name) * crafts_needed
                 earnings_desc = "Stash in bags for upcoming recipes"
             elif is_green and profession.lower() == "tailoring":
-                action = "Disenchant for Mats"
                 de_val = self.calculate_disenchant_value(r.get("ilvl", 0), r.get("quality", "common"), "armor")["edv"]
-                est_salvage = de_val * crafts_needed
-                earnings_desc = f"Disenchant for ~{self.format_money_simple(est_salvage)} in mats"
+                v_unit = r.get("vendor_price", 0)
+                if de_val > v_unit:
+                    action = "Disenchant for Mats"
+                    est_salvage = de_val * crafts_needed
+                    earnings_desc = f"Disenchant for ~{self.format_money_simple(est_salvage)} in mats"
+                elif v_unit > 0:
+                    action = "Vendor"
+                    est_salvage = v_unit * crafts_needed
+                    earnings_desc = f"Vendor for {self.format_money_simple(est_salvage)} (Beats Disenchant)"
+                else:
+                    action = "Keep / Use"
+                    est_salvage = 0
+                    earnings_desc = "Personal gear / craft use"
             elif is_wand:
                 action = "Sell Wand on AH"
                 wand_unit = int(self.get_price(r_name) * (1.0 - ah_cut))
@@ -1036,7 +1046,7 @@ class CraftingEngine:
                 action_type = "Sell on AH"
                 earnings_desc = f"Sell on AH for ~{self.format_money_simple(tot_ah)} (apx ~{self.format_money_simple(unit_ah_net)} ea net &bull; {liq['badge']})"
                 note = f"Sell on AH for ~{self.format_money_simple(unit_ah_net)} each ({liq['badge']})"
-            elif best["is_green"]:
+            elif best["is_green"] and best["edv"] > vendor_unit:
                 tailored_greens.append({
                     "name": recipe["name"],
                     "ilvl": recipe.get("ilvl", 15),
@@ -1060,7 +1070,15 @@ class CraftingEngine:
                 est_earnings = tot_v
                 total_tailor_sales_revenue += tot_v
                 earnings_type = "Vendor Sale" if vendor_unit > 0 else "Keep / Use"
-                earnings_desc = f"Vendor for {self.format_money_simple(tot_v)} (Guaranteed instant cash &bull; {liq['badge']})" if vendor_unit > 0 else "Personal gear / craft use"
+                if best["is_green"] and vendor_unit >= best["edv"] and best["edv"] > 0:
+                    earnings_desc = f"Vendor for {self.format_money_simple(tot_v)} (Vendor beats Disenchant by +{self.format_money_simple(tot_v - best['edv']*crafts_needed)} &bull; {liq['badge']})"
+                    note = f"Vendor for {self.format_money_simple(tot_v)} (Beats Disenchant by +{self.format_money_simple(tot_v - best['edv']*crafts_needed)})"
+                elif vendor_unit > 0:
+                    earnings_desc = f"Vendor for {self.format_money_simple(tot_v)} (Guaranteed instant cash &bull; {liq['badge']})"
+                    note = f"Vendor for {self.format_money_simple(tot_v)} (Guaranteed instant cash)"
+                else:
+                    earnings_desc = "Personal gear / craft use"
+                    note = ""
             net_copper = est_earnings - step_out_of_pocket
             u_cost, reagents_per_craft = self.calculate_craft_cost(recipe)
 
