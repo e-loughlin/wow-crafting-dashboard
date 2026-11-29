@@ -1,7 +1,7 @@
 import json
 import os
 import math
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Tuple, Set
 
 class CraftingEngine:
     def __init__(self, data_dir: Optional[str] = None):
@@ -303,21 +303,23 @@ class CraftingEngine:
         total_cost = 0
         reagents_breakdown = []
 
+        BOLT_TO_CLOTH_MAP = {
+            "Bolt of Linen Cloth": ("Linen Cloth", 2),
+            "Bolt of Woolen Cloth": ("Wool Cloth", 3),
+            "Bolt of Silk Cloth": ("Silk Cloth", 4),
+            "Bolt of Mageweave": ("Mageweave Cloth", 5),
+            "Bolt of Runecloth": ("Runecloth", 5),
+        }
+
         for r in recipe.get("reagents", []):
             item_name = r["item"]
             count = r["count"]
             unit_price = self.get_price(item_name)
             
             # Special check: If reagent is a Bolt of Cloth, compare direct bolt price vs crafting from raw cloth
-            if item_name.startswith("Bolt of ") and not item_name.endswith("Silk Cloth"):
-                cloth_name = item_name.replace("Bolt of ", "")
+            if item_name in BOLT_TO_CLOTH_MAP:
+                cloth_name, cloth_mult = BOLT_TO_CLOTH_MAP[item_name]
                 cloth_price = self.get_price(cloth_name)
-                # Bolts: Linen = 2 cloth, Wool = 3 cloth, Silk = 4 cloth, Mageweave = 4 cloth, Runecloth = 5 cloth
-                cloth_mult = 2
-                if "Wool" in item_name: cloth_mult = 3
-                elif "Silk" in item_name or "Mageweave" in item_name: cloth_mult = 4
-                elif "Runecloth" in item_name: cloth_mult = 5
-                
                 raw_craft_price = cloth_price * cloth_mult
                 if 0 < raw_craft_price < unit_price or unit_price == 0:
                     unit_price = raw_craft_price
@@ -332,6 +334,120 @@ class CraftingEngine:
             })
 
         return total_cost, reagents_breakdown
+
+    def get_stage_alternatives(
+        self,
+        profession: str,
+        from_skill: int,
+        to_skill: int,
+        current_recipe_name: str,
+        excluded_recipes: Optional[Set[str]] = None,
+        ah_cut: float = 0.05
+    ) -> List[Dict[str, Any]]:
+        """
+        Finds all viable alternative recipes covering the given skill range [from_skill, to_skill],
+        along with unit craft cost, source, crafts needed, and estimated net return.
+        """
+        excluded = excluded_recipes or set()
+        pool = self.tailoring_recipes if profession.lower() == "tailoring" else self.enchanting_recipes
+        alternatives = []
+
+        for r in pool:
+            r_name = r["name"]
+            req = r.get("skill_req", 0)
+            grey = r.get("grey", req + 30)
+            if not (req <= from_skill < grey):
+                continue
+            prob_start = self.get_skillup_probability(r, from_skill)
+            if prob_start <= 0.0:
+                continue
+
+            # Unit craft cost
+            if profession.lower() == "tailoring":
+                u_cost, _ = self.calculate_craft_cost(r)
+                is_wand = False
+            else:
+                u_cost = sum(rg["count"] * self.get_price(rg["item"]) for rg in r.get("reagents", []))
+                is_wand = r.get("type") == "Crafted Item"
+
+            capped_target = min(to_skill, grey)
+            crafts_needed = self.calculate_crafts_for_range(r, from_skill, capped_target)
+            total_craft_cost = u_cost * crafts_needed
+
+            is_bolt = r_name.startswith("Bolt of ")
+            is_green = r.get("quality") in ["uncommon", "rare"]
+            cand_liq = self.get_liquidity_profile(r_name, r)
+
+            if is_bolt:
+                action = "Stash Reagents"
+                est_salvage = self.get_price(r_name) * crafts_needed
+                earnings_desc = "Stash in bags for upcoming recipes"
+            elif is_green and profession.lower() == "tailoring":
+                action = "Disenchant for Mats"
+                de_val = self.calculate_disenchant_value(r.get("ilvl", 0), r.get("quality", "common"), "armor")["edv"]
+                est_salvage = de_val * crafts_needed
+                earnings_desc = f"Disenchant for ~{self.format_money_simple(est_salvage)} in mats"
+            elif is_wand:
+                action = "Sell Wand on AH"
+                wand_unit = int(self.get_price(r_name) * (1.0 - ah_cut))
+                est_salvage = wand_unit * crafts_needed
+                earnings_desc = f"Sell on AH for ~{self.format_money_simple(est_salvage)}"
+            elif cand_liq.get("can_rely_on_ah", False):
+                action = "Sell on AH"
+                ah_unit = int(self.get_price(r_name) * (1.0 - ah_cut))
+                est_salvage = ah_unit * crafts_needed
+                earnings_desc = f"Sell on AH for ~{self.format_money_simple(est_salvage)}"
+            else:
+                v_unit = r.get("vendor_price", 0)
+                if v_unit > 0:
+                    action = "Vendor"
+                    est_salvage = v_unit * crafts_needed
+                    earnings_desc = f"Vendor for {self.format_money_simple(est_salvage)}"
+                else:
+                    action = "Keep / Training"
+                    est_salvage = 0
+                    earnings_desc = "Personal gear / craft use"
+
+            net_copper = est_salvage - total_craft_cost
+
+            if from_skill < r.get("yellow", from_skill + 10):
+                color = "orange"
+            elif from_skill < r.get("green", from_skill + 10):
+                color = "yellow"
+            else:
+                color = "green"
+
+            alternatives.append({
+                "recipe_name": r_name,
+                "is_current": (r_name == current_recipe_name),
+                "is_excluded": (r_name in excluded),
+                "source": r.get("source", "Trainer (Major Cities)"),
+                "quality": r.get("quality", "common"),
+                "color": color,
+                "skill_req": req,
+                "orange": r.get("orange", req),
+                "yellow": r.get("yellow", req + 10),
+                "green": r.get("green", req + 20),
+                "grey": grey,
+                "greys_early": (grey < to_skill),
+                "unit_craft_cost": u_cost,
+                "crafts_needed": crafts_needed,
+                "total_cost": total_craft_cost,
+                "action": action,
+                "estimated_earnings": est_salvage,
+                "earnings_desc": earnings_desc,
+                "net_copper": net_copper,
+                "prob_start": round(prob_start, 2)
+            })
+
+        alternatives.sort(key=lambda a: (
+            not a["is_current"],
+            a["is_excluded"],
+            a["greys_early"],
+            -a["net_copper"]
+        ))
+        return alternatives
+
 
     def get_liquidity_profile(self, item_name: str, recipe: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
         """
@@ -639,7 +755,9 @@ class CraftingEngine:
         enchant_start: int = 1,
         enchant_target: int = 300,
         policy: str = "balanced_profit",
-        ah_cut: float = 0.05
+        ah_cut: float = 0.05,
+        excluded_recipes: Optional[List[str]] = None,
+        recipe_overrides: Optional[Dict[str, str]] = None
     ) -> Dict[str, Any]:
         """
         Solves the dual-profession path with authentic WoW skill-up probabilities:
@@ -648,6 +766,9 @@ class CraftingEngine:
         3. Uses those materials to power Enchanting progression strictly respecting grey limits.
         4. Calculates excess mats to sell or deficits to buy.
         """
+        excluded_recipes_set = set(excluded_recipes or [])
+        recipe_overrides = recipe_overrides or {}
+
         tailor_plan = []
         current_tailor = tailor_start
         total_tailor_cost = 0
@@ -669,9 +790,15 @@ class CraftingEngine:
 
         # 1. Tailoring Path Planner with Accrual & Intermediate Inventory
         while current_tailor < tailor_target:
+            override_name = (
+                recipe_overrides.get(f"tailor:{current_tailor}") or 
+                recipe_overrides.get(str(current_tailor))
+            )
+
             candidates = [
                 r for r in self.tailoring_recipes
-                if r["skill_req"] <= current_tailor < r.get("grey", r["skill_req"] + 30)
+                if (r["name"] not in excluded_recipes_set or r["name"] == override_name)
+                and r["skill_req"] <= current_tailor < r.get("grey", r["skill_req"] + 30)
             ]
             if not candidates:
                 break
@@ -689,8 +816,8 @@ class CraftingEngine:
                 if prob <= 0.0 or current_tailor >= r.get("grey", 0):
                     continue
 
-                # Strict Classic Rule: Never level on Green if Orange or Yellow recipes exist!
-                if prob < 0.40 and has_orange_or_yellow:
+                # Strict Classic Rule: Never level on Green if Orange or Yellow recipes exist (unless explicitly overridden)!
+                if prob < 0.40 and has_orange_or_yellow and r["name"] != override_name:
                     continue
 
                 # Calculate marginal out-of-pocket cost per craft using current inventory
@@ -773,7 +900,14 @@ class CraftingEngine:
                 break
 
             scored_candidates.sort(key=lambda x: x["eff_cost_per_point"])
-            best = scored_candidates[0]
+            best = None
+            if override_name:
+                for sc in scored_candidates:
+                    if sc["recipe"]["name"] == override_name:
+                        best = sc
+                        break
+            if not best:
+                best = scored_candidates[0]
             recipe = best["recipe"]
 
             # Advance by skill step up to next color threshold or next trainer unlock
@@ -906,10 +1040,14 @@ class CraftingEngine:
 
             net_copper = est_earnings - step_out_of_pocket
 
+            u_cost, _ = self.calculate_craft_cost(recipe)
+
             tailor_plan.append({
                 "from_skill": current_tailor,
                 "to_skill": current_tailor + points_to_do,
                 "recipe_name": recipe["name"],
+                "source": recipe.get("source", "Trainer (Major Cities)"),
+                "unit_craft_cost": u_cost,
                 "crafts": crafts_needed,
                 "item_quality": recipe.get("quality", "common"),
                 "total_copper": step_out_of_pocket,
@@ -945,9 +1083,15 @@ class CraftingEngine:
         shopping_enchanting: Dict[str, int] = {}
 
         while current_enchant < enchant_target:
+            override_name_e = (
+                recipe_overrides.get(f"enchant:{current_enchant}") or 
+                recipe_overrides.get(str(current_enchant))
+            )
+
             candidates = [
                 r for r in self.enchanting_recipes
-                if r["skill_req"] <= current_enchant < r.get("grey", r["skill_req"] + 30)
+                if (r["name"] not in excluded_recipes_set or r["name"] == override_name_e)
+                and r["skill_req"] <= current_enchant < r.get("grey", r["skill_req"] + 30)
             ]
             if not candidates:
                 break
@@ -965,8 +1109,8 @@ class CraftingEngine:
                 if prob <= 0.0 or current_enchant >= r.get("grey", 0):
                     continue
 
-                # Strict Classic Rule: Never level on Green if Orange or Yellow recipes exist!
-                if prob < 0.40 and has_orange_or_yellow_e:
+                # Strict Classic Rule: Never level on Green if Orange or Yellow recipes exist (unless explicitly overridden)!
+                if prob < 0.40 and has_orange_or_yellow_e and r["name"] != override_name_e:
                     continue
 
                 r_cost = 0
@@ -1006,7 +1150,14 @@ class CraftingEngine:
                 break
 
             scored_enchants.sort(key=lambda x: x["eff_cost_pt"])
-            best_e = scored_enchants[0]
+            best_e = None
+            if override_name_e:
+                for se in scored_enchants:
+                    if se["recipe"]["name"] == override_name_e:
+                        best_e = se
+                        break
+            if not best_e:
+                best_e = scored_enchants[0]
             recipe_e = best_e["recipe"]
 
             if current_enchant < recipe_e.get("yellow", current_enchant + 10):
@@ -1076,10 +1227,14 @@ class CraftingEngine:
 
             net_e = est_earnings_e - step_extra_cost
 
+            u_cost_e = sum(rg["count"] * self.get_price(rg["item"]) for rg in recipe_e.get("reagents", []))
+
             enchant_plan.append({
                 "from_skill": current_enchant,
                 "to_skill": current_enchant + pts_to_do,
                 "recipe_name": recipe_e["name"],
+                "source": recipe_e.get("source", "Trainer (Major Cities)"),
+                "unit_craft_cost": u_cost_e,
                 "crafts": crafts_needed_e,
                 "action": "Sell Wand on AH" if best_e["is_wand"] else "Skill-up Training",
                 "is_wand": best_e["is_wand"],
@@ -1145,6 +1300,27 @@ class CraftingEngine:
         # Consolidate consecutive steps of identical recipes into cohesive stages
         tailor_plan = self._consolidate_plan_steps(tailor_plan)
         enchant_plan = self._consolidate_plan_steps(enchant_plan)
+
+        # Attach viable alternative recipes to each consolidated stage
+        for st in tailor_plan:
+            st["alternatives"] = self.get_stage_alternatives(
+                profession="Tailoring",
+                from_skill=st["from_skill"],
+                to_skill=st["to_skill"],
+                current_recipe_name=st["recipe_name"],
+                excluded_recipes=excluded_recipes_set,
+                ah_cut=ah_cut
+            )
+
+        for st in enchant_plan:
+            st["alternatives"] = self.get_stage_alternatives(
+                profession="Enchanting",
+                from_skill=st["from_skill"],
+                to_skill=st["to_skill"],
+                current_recipe_name=st["recipe_name"],
+                excluded_recipes=excluded_recipes_set,
+                ah_cut=ah_cut
+            )
 
         return {
             "tailor_range": [tailor_start, tailor_target],

@@ -18,7 +18,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7421,
@@ -43,7 +44,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 1245320,
@@ -64,7 +66,8 @@
     "yield_count": 3,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 1245321,
@@ -89,7 +92,8 @@
     "yield_count": 1,
     "type": "Crafted Item",
     "slot": "Wand",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7420,
@@ -110,7 +114,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7418,
@@ -131,7 +136,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 1230643,
@@ -156,7 +162,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7428,
@@ -177,7 +184,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7426,
@@ -198,7 +206,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7454,
@@ -223,7 +232,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7457,
@@ -244,7 +254,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7748,
@@ -269,7 +280,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 14293,
@@ -294,7 +306,8 @@
     "yield_count": 1,
     "type": "Crafted Item",
     "slot": "Wand",
-    "vendor_price": 38
+    "vendor_price": 38,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7779,
@@ -319,7 +332,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7788,
@@ -348,7 +362,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7745,
@@ -373,7 +388,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13378,
@@ -398,7 +414,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 14807,
@@ -423,7 +440,8 @@
     "yield_count": 1,
     "type": "Crafted Item",
     "slot": "Wand",
-    "vendor_price": 150
+    "vendor_price": 150,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13421,
@@ -448,7 +466,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7857,
@@ -473,7 +492,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7861,
@@ -498,7 +518,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 7795,
@@ -531,7 +552,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13501,
@@ -552,7 +574,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13485,
@@ -577,7 +600,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13536,
@@ -598,7 +622,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Vendor: Dalria (Astranaar, Ashenvale)"
   },
   {
     "id": 13538,
@@ -627,7 +652,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13503,
@@ -652,7 +678,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13529,
@@ -677,7 +704,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13607,
@@ -698,7 +726,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13622,
@@ -719,7 +748,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13626,
@@ -748,7 +778,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13635,
@@ -773,7 +804,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13631,
@@ -794,7 +826,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13637,
@@ -815,7 +848,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13640,
@@ -836,7 +870,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13642,
@@ -857,7 +892,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13644,
@@ -878,7 +914,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13648,
@@ -899,7 +936,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 14809,
@@ -924,7 +962,8 @@
     "yield_count": 1,
     "type": "Crafted Item",
     "slot": "Wand",
-    "vendor_price": 500
+    "vendor_price": 500,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13628,
@@ -957,7 +996,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13657,
@@ -982,7 +1022,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13661,
@@ -1003,7 +1044,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13659,
@@ -1028,7 +1070,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13663,
@@ -1049,7 +1092,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 1248461,
@@ -1078,7 +1122,8 @@
     "yield_count": 1,
     "type": "Crafted Item",
     "slot": "Wand",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13693,
@@ -1103,7 +1148,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13695,
@@ -1128,7 +1174,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13700,
@@ -1157,7 +1204,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13746,
@@ -1178,7 +1226,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13794,
@@ -1199,7 +1248,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13822,
@@ -1220,7 +1270,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13815,
@@ -1241,7 +1292,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 1248509,
@@ -1270,7 +1322,8 @@
     "yield_count": 1,
     "type": "Crafted Item",
     "slot": "Wand",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13836,
@@ -1291,7 +1344,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13702,
@@ -1324,7 +1378,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13858,
@@ -1345,7 +1400,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13890,
@@ -1374,7 +1430,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13887,
@@ -1399,7 +1456,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13917,
@@ -1420,7 +1478,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13905,
@@ -1445,7 +1504,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13935,
@@ -1466,7 +1526,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13937,
@@ -1491,7 +1552,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 1248500,
@@ -1516,7 +1578,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13939,
@@ -1541,7 +1604,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13945,
@@ -1562,7 +1626,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Drop: Enslaved Archaeologist"
   },
   {
     "id": 13941,
@@ -1591,7 +1656,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13943,
@@ -1616,7 +1682,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 1248505,
@@ -1645,7 +1712,8 @@
     "yield_count": 1,
     "type": "Crafted Item",
     "slot": "Wand",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 17181,
@@ -1670,7 +1738,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 17180,
@@ -1695,7 +1764,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 13948,
@@ -1720,7 +1790,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 20008,
@@ -1741,7 +1812,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Drop: Vilebranch Shadowcaster"
   },
   {
     "id": 1248515,
@@ -1770,7 +1842,8 @@
     "yield_count": 1,
     "type": "Crafted Item",
     "slot": "Wand",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 1248650,
@@ -1803,7 +1876,8 @@
     "yield_count": 1,
     "type": "Crafted Item",
     "slot": "Wand",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Rep / Favor (180 Favor)"
   },
   {
     "id": 1248599,
@@ -1832,7 +1906,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Trainer (Major Cities)"
   },
   {
     "id": 20011,
@@ -1853,7 +1928,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Drop: Nathanos Blightcaller"
   },
   {
     "id": 20025,
@@ -1882,7 +1958,8 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Drop: Hive'Regal Hive Lord"
   },
   {
     "id": 20034,
@@ -1907,6 +1984,7 @@
     "yield_count": 1,
     "type": "Enchant",
     "slot": "Enchant",
-    "vendor_price": 0
+    "vendor_price": 0,
+    "source": "Drop: Scarlet Spellbinder"
   }
 ]

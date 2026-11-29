@@ -1,87 +1,87 @@
 {
   "Linen Cloth": {
     "id": 2589,
-    "price": 27,
+    "price": 26,
     "is_vendor": false,
     "category": "Cloth",
-    "quantity": 20213
+    "quantity": 52251
   },
   "Wool Cloth": {
     "id": 2592,
-    "price": 131,
+    "price": 125,
     "is_vendor": false,
     "category": "Cloth",
-    "quantity": 14301
+    "quantity": 15308
   },
   "Silk Cloth": {
     "id": 4306,
-    "price": 208,
+    "price": 206,
     "is_vendor": false,
     "category": "Cloth",
-    "quantity": 10363
+    "quantity": 12191
   },
   "Mageweave Cloth": {
     "id": 4338,
-    "price": 536,
+    "price": 596,
     "is_vendor": false,
     "category": "Cloth",
-    "quantity": 3895
+    "quantity": 2893
   },
   "Runecloth": {
     "id": 14047,
-    "price": 537,
+    "price": 518,
     "is_vendor": false,
     "category": "Cloth",
-    "quantity": 13814
+    "quantity": 9694
   },
   "Felcloth": {
     "id": 14227,
-    "price": 8691,
+    "price": 9689,
     "is_vendor": false,
     "category": "Cloth",
-    "quantity": 892
+    "quantity": 482
   },
   "Mooncloth": {
     "id": 14342,
-    "price": 500000,
+    "price": 589999,
     "is_vendor": false,
     "category": "Cloth",
-    "quantity": 11
+    "quantity": 82
   },
   "Bolt of Linen Cloth": {
     "id": 2996,
-    "price": 54,
+    "price": 55,
     "is_vendor": false,
     "category": "Crafted Reagent",
-    "quantity": 2084
+    "quantity": 2467
   },
   "Bolt of Woolen Cloth": {
     "id": 2997,
-    "price": 420,
+    "price": 386,
     "is_vendor": false,
     "category": "Crafted Reagent",
-    "quantity": 936
+    "quantity": 1387
   },
   "Bolt of Silk Cloth": {
     "id": 4305,
-    "price": 884,
+    "price": 875,
     "is_vendor": false,
     "category": "Crafted Reagent",
-    "quantity": 686
+    "quantity": 1508
   },
   "Bolt of Mageweave": {
     "id": 10285,
-    "price": 1000,
+    "price": 1011,
     "is_vendor": false,
     "category": "Crafted Reagent",
-    "quantity": 718
+    "quantity": 1369
   },
   "Bolt of Runecloth": {
     "id": 14256,
-    "price": 4285,
+    "price": 6666,
     "is_vendor": false,
     "category": "Crafted Reagent",
-    "quantity": 764
+    "quantity": 1458
   },
   "Coarse Thread": {
     "id": 2320,
@@ -145,220 +145,220 @@
   },
   "Light Leather": {
     "id": 2318,
-    "price": 42,
+    "price": 52,
     "is_vendor": false,
     "category": "Leather",
-    "quantity": 16606
+    "quantity": 10216
   },
   "Thick Leather": {
     "id": 4304,
-    "price": 653,
+    "price": 698,
     "is_vendor": false,
     "category": "Leather",
-    "quantity": 4681
+    "quantity": 3778
   },
   "Rugged Leather": {
     "id": 8170,
-    "price": 1778,
+    "price": 1766,
     "is_vendor": false,
     "category": "Leather",
-    "quantity": 5944
+    "quantity": 4606
   },
   "Strange Dust": {
     "id": 10940,
-    "price": 106,
+    "price": 103,
     "is_vendor": false,
     "category": "Enchanting Dust",
-    "quantity": 8800
+    "quantity": 4376
   },
   "Soul Dust": {
     "id": 11083,
-    "price": 433,
+    "price": 394,
     "is_vendor": false,
     "category": "Enchanting Dust",
-    "quantity": 1715
+    "quantity": 4546
   },
   "Vision Dust": {
     "id": 11137,
-    "price": 975,
+    "price": 810,
     "is_vendor": false,
     "category": "Enchanting Dust",
-    "quantity": 4360
+    "quantity": 3228
   },
   "Dream Dust": {
     "id": 11176,
-    "price": 2033,
+    "price": 1800,
     "is_vendor": false,
     "category": "Enchanting Dust",
-    "quantity": 3047
+    "quantity": 6062
   },
   "Illusion Dust": {
     "id": 16204,
-    "price": 2745,
+    "price": 2269,
     "is_vendor": false,
     "category": "Enchanting Dust",
-    "quantity": 1686
+    "quantity": 1781
   },
   "Lesser Magic Essence": {
     "id": 10938,
-    "price": 187,
+    "price": 126,
     "is_vendor": false,
     "category": "Enchanting Essence",
-    "quantity": 4748
+    "quantity": 9110
   },
   "Greater Magic Essence": {
     "id": 10939,
-    "price": 524,
+    "price": 369,
     "is_vendor": false,
     "category": "Enchanting Essence",
-    "quantity": 1693
+    "quantity": 1236
   },
   "Lesser Astral Essence": {
     "id": 10998,
-    "price": 593,
+    "price": 573,
     "is_vendor": false,
     "category": "Enchanting Essence",
-    "quantity": 1878
+    "quantity": 3391
   },
   "Greater Astral Essence": {
     "id": 11082,
-    "price": 1736,
+    "price": 1697,
     "is_vendor": false,
     "category": "Enchanting Essence",
-    "quantity": 993
+    "quantity": 1522
   },
   "Lesser Mystic Essence": {
     "id": 11134,
-    "price": 837,
+    "price": 1499,
     "is_vendor": false,
     "category": "Enchanting Essence",
-    "quantity": 563
+    "quantity": 977
   },
   "Greater Mystic Essence": {
     "id": 11135,
-    "price": 2432,
+    "price": 2856,
     "is_vendor": false,
     "category": "Enchanting Essence",
-    "quantity": 625
+    "quantity": 572
   },
   "Lesser Nether Essence": {
     "id": 11174,
-    "price": 4000,
+    "price": 4882,
     "is_vendor": false,
     "category": "Enchanting Essence",
-    "quantity": 99
+    "quantity": 592
   },
   "Greater Nether Essence": {
     "id": 11175,
-    "price": 10940,
+    "price": 15100,
     "is_vendor": false,
     "category": "Enchanting Essence",
-    "quantity": 305
+    "quantity": 402
   },
   "Lesser Eternal Essence": {
     "id": 16202,
-    "price": 9900,
+    "price": 10638,
     "is_vendor": false,
     "category": "Enchanting Essence",
-    "quantity": 318
+    "quantity": 1588
   },
   "Greater Eternal Essence": {
     "id": 16203,
-    "price": 29283,
+    "price": 31068,
     "is_vendor": false,
     "category": "Enchanting Essence",
-    "quantity": 457
+    "quantity": 363
   },
   "Small Glimmering Shard": {
     "id": 10978,
-    "price": 534,
+    "price": 760,
     "is_vendor": false,
     "category": "Enchanting Shard",
-    "quantity": 266
+    "quantity": 2326
   },
   "Large Glimmering Shard": {
     "id": 11084,
-    "price": 3864,
+    "price": 3789,
     "is_vendor": false,
     "category": "Enchanting Shard",
-    "quantity": 824
+    "quantity": 1442
   },
   "Small Glowing Shard": {
     "id": 11138,
-    "price": 1217,
+    "price": 2180,
     "is_vendor": false,
     "category": "Enchanting Shard",
-    "quantity": 514
+    "quantity": 1899
   },
   "Large Glowing Shard": {
     "id": 11139,
-    "price": 3568,
+    "price": 3539,
     "is_vendor": false,
     "category": "Enchanting Shard",
-    "quantity": 266
+    "quantity": 692
   },
   "Small Radiant Shard": {
     "id": 11177,
-    "price": 6994,
+    "price": 6814,
     "is_vendor": false,
     "category": "Enchanting Shard",
-    "quantity": 334
+    "quantity": 948
   },
   "Large Radiant Shard": {
     "id": 11178,
-    "price": 20555,
+    "price": 18850,
     "is_vendor": false,
     "category": "Enchanting Shard",
-    "quantity": 255
+    "quantity": 521
   },
   "Small Brilliant Shard": {
     "id": 14343,
-    "price": 6767,
+    "price": 14529,
     "is_vendor": false,
     "category": "Enchanting Shard",
-    "quantity": 229
+    "quantity": 859
   },
   "Large Brilliant Shard": {
     "id": 14344,
-    "price": 26834,
+    "price": 28274,
     "is_vendor": false,
     "category": "Enchanting Shard",
-    "quantity": 201
+    "quantity": 574
   },
   "Righteous Orb": {
     "id": 12811,
-    "price": 70118,
+    "price": 73508,
     "is_vendor": false,
     "category": "High End Reagent",
-    "quantity": 75
+    "quantity": 125
   },
   "Aquamarine": {
     "id": 7909,
-    "price": 1419,
+    "price": 1585,
     "is_vendor": false,
     "category": "Gem",
-    "quantity": 229
+    "quantity": 321
   },
   "Lesser Magic Wand": {
     "id": 11287,
-    "price": 137,
+    "price": 129,
     "is_vendor": false,
     "category": "Crafted Item",
-    "quantity": 128
+    "quantity": 282
   },
   "Greater Magic Wand": {
     "id": 11288,
-    "price": 214,
+    "price": 218,
     "is_vendor": false,
     "category": "Crafted Item",
-    "quantity": 111
+    "quantity": 233
   },
   "Lesser Mystic Wand": {
     "id": 11289,
-    "price": 3750,
+    "price": 2950,
     "is_vendor": false,
     "category": "Crafted Item",
-    "quantity": 77
+    "quantity": 68
   },
   "Greater Mystic Wand": {
     "id": 11290,
@@ -371,21 +371,21 @@
     "price": 199,
     "is_vendor": false,
     "category": "Bag",
-    "quantity": 342
+    "quantity": 294
   },
   "Woolen Bag": {
     "id": 4240,
-    "price": 408,
+    "price": 465,
     "is_vendor": false,
     "category": "Bag",
-    "quantity": 73
+    "quantity": 219
   },
   "Small Silk Pack": {
     "id": 4315,
-    "price": 2500,
+    "price": 3800,
     "is_vendor": false,
     "category": "Bag",
-    "quantity": 6
+    "quantity": 10
   },
   "Runecloth Bag": {
     "id": 14000,
@@ -401,31 +401,31 @@
   },
   "Reinforced Linen Boots": {
     "id": 2969,
-    "price": 389,
+    "price": 383,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 19
+    "quantity": 33
   },
   "Red Linen Robe": {
     "id": 2972,
-    "price": 78,
+    "price": 82,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 12
+    "quantity": 41
   },
   "Double-stitched Woolen Shoulders": {
     "id": 4242,
-    "price": 353,
+    "price": 350,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 96
+    "quantity": 59
   },
   "Azure Silk Hood": {
     "id": 7026,
     "price": 22,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 189
+    "quantity": 181
   },
   "Silk Headband": {
     "id": 7033,
@@ -435,17 +435,17 @@
   },
   "Azure Silk Cloak": {
     "id": 7047,
-    "price": 3256,
+    "price": 3339,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 85
+    "quantity": 54
   },
   "Crimson Silk Vest": {
     "id": 7050,
-    "price": 1480,
+    "price": 1463,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 170
+    "quantity": 102
   },
   "Crimson Silk Pantaloons": {
     "id": 7054,
@@ -455,66 +455,66 @@
   },
   "Crimson Silk Cloak": {
     "id": 7062,
-    "price": 2443,
+    "price": 2429,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 115
+    "quantity": 142
   },
   "Red Mageweave Pants": {
     "id": 10001,
-    "price": 5259,
+    "price": 5279,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 33
+    "quantity": 27
   },
   "Red Mageweave Gloves": {
     "id": 10003,
-    "price": 3906,
+    "price": 4042,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 111
+    "quantity": 185
   },
   "Black Mageweave Leggings": {
     "id": 10008,
-    "price": 5100,
+    "price": 4913,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 31
+    "quantity": 94
   },
   "Black Mageweave Boots": {
     "id": 10009,
-    "price": 13800,
+    "price": 9000,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 25
+    "quantity": 117
   },
   "Black Mageweave Shoulders": {
     "id": 10011,
-    "price": 17000,
+    "price": 15885,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 17
+    "quantity": 14
   },
   "Runecloth Belt": {
     "id": 14046,
-    "price": 44500,
+    "price": 61050,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 12
+    "quantity": 54
   },
   "Runecloth Cloak": {
     "id": 14047,
-    "price": 537,
+    "price": 518,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 13814
+    "quantity": 9694
   },
   "Runecloth Gloves": {
     "id": 14048,
-    "price": 3107,
+    "price": 2907,
     "is_vendor": false,
     "category": "Crafted Armor",
-    "quantity": 889
+    "quantity": 1937
   },
   "Runecloth Boots": {
     "id": 14049,
@@ -536,9 +536,9 @@
   },
   "Green Woolen Bag": {
     "id": 4241,
-    "price": 2165,
+    "price": 2145,
     "is_vendor": false,
     "category": "Bag",
-    "quantity": 66
+    "quantity": 100
   }
 }

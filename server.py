@@ -195,6 +195,8 @@ class DashboardRequestHandler(SimpleHTTPRequestHandler):
             enchant_target = int(payload.get("enchant_target", 300))
             policy = payload.get("policy", "balanced_profit")
             ah_cut = float(payload.get("ah_cut", 0.05))
+            excluded_recipes = payload.get("excluded_recipes", [])
+            recipe_overrides = payload.get("recipe_overrides", {})
 
             result = engine.optimize_dual_leveling(
                 tailor_start=tailor_start,
@@ -202,7 +204,9 @@ class DashboardRequestHandler(SimpleHTTPRequestHandler):
                 enchant_start=enchant_start,
                 enchant_target=enchant_target,
                 policy=policy,
-                ah_cut=ah_cut
+                ah_cut=ah_cut,
+                excluded_recipes=excluded_recipes,
+                recipe_overrides=recipe_overrides
             )
             self.send_json(result)
         elif path == "/api/upload_lua":

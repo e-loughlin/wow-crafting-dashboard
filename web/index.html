@@ -187,6 +187,15 @@
           </div>
         </div>
 
+        <!-- Active Exclusions / Overrides Toolbar -->
+        <div id="recipe-overrides-bar" class="hidden mt-4 p-3 bg-slate-900/90 rounded-xl border border-slate-800 text-xs flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-slate-400 font-semibold flex items-center gap-1"><span>⚙️</span> Custom Recipe Choices:</span>
+            <div id="overrides-chips-list" class="flex flex-wrap items-center gap-1.5"></div>
+          </div>
+          <button onclick="clearAllOverrides()" class="text-[11px] text-amber-400 hover:text-amber-300 underline font-medium">Reset All to Optimal</button>
+        </div>
+
         <div class="mt-6 flex justify-end">
           <button onclick="runOptimization()" class="px-6 py-2.5 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold rounded-xl shadow-lg transition-transform active:scale-95 flex items-center gap-2">
             <span>⚡ Recalculate Optimal Policy</span>
@@ -817,6 +826,82 @@
       document.getElementById("enchant-range-label").textContent = `${es} → ${et}`;
     }
 
+    // Global overrides & exclusion state
+    let excludedRecipes = new Set();
+    let recipeOverrides = {};
+
+    function toggleExcludeRecipe(recipeName) {
+      if (!recipeName) return;
+      if (excludedRecipes.has(recipeName)) {
+        excludedRecipes.delete(recipeName);
+      } else {
+        excludedRecipes.add(recipeName);
+        for (const k in recipeOverrides) {
+          if (recipeOverrides[k] === recipeName) delete recipeOverrides[k];
+        }
+      }
+      renderOverridesToolbar();
+      runOptimization();
+    }
+
+    function setRecipeOverride(stageKey, recipeName) {
+      if (!recipeName || recipeName === "optimal") {
+        delete recipeOverrides[stageKey];
+      } else {
+        recipeOverrides[stageKey] = recipeName;
+        excludedRecipes.delete(recipeName);
+      }
+      renderOverridesToolbar();
+      runOptimization();
+    }
+
+    function clearAllOverrides() {
+      excludedRecipes.clear();
+      recipeOverrides = {};
+      renderOverridesToolbar();
+      runOptimization();
+    }
+
+    function renderOverridesToolbar() {
+      const bar = document.getElementById("recipe-overrides-bar");
+      const list = document.getElementById("overrides-chips-list");
+      if (!bar || !list) return;
+
+      const hasEx = excludedRecipes.size > 0;
+      const hasOv = Object.keys(recipeOverrides).length > 0;
+
+      if (!hasEx && !hasOv) {
+        bar.classList.add("hidden");
+        list.innerHTML = "";
+        return;
+      }
+
+      bar.classList.remove("hidden");
+      let chips = [];
+
+      excludedRecipes.forEach(rec => {
+        const safeRec = rec.replace(/'/g, "\\'");
+        chips.push(`
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/30 text-[11px]">
+            <span>✕ Excluded: <strong>${rec}</strong></span>
+            <button onclick="toggleExcludeRecipe('${safeRec}')" class="hover:text-white font-bold ml-1 text-xs">×</button>
+          </span>
+        `);
+      });
+
+      for (const [stKey, rec] of Object.entries(recipeOverrides)) {
+        const safeKey = stKey.replace(/'/g, "\\'");
+        chips.push(`
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 text-[11px]">
+            <span>📌 Override (${stKey}): <strong>${rec}</strong></span>
+            <button onclick="setRecipeOverride('${safeKey}', 'optimal')" class="hover:text-white font-bold ml-1 text-xs">×</button>
+          </span>
+        `);
+      }
+
+      list.innerHTML = chips.join("");
+    }
+
     // Optimization Call
     async function runOptimization() {
       const tailorStart = parseInt(document.getElementById("tailor-start").value) || 1;
@@ -835,12 +920,15 @@
             enchant_start: enchantStart,
             enchant_target: enchantTarget,
             policy: policy,
-            ah_cut: 0.05
+            ah_cut: 0.05,
+            excluded_recipes: Array.from(excludedRecipes),
+            recipe_overrides: recipeOverrides
           })
         });
 
         const data = await resp.json();
         renderOptimizationResults(data);
+        renderOverridesToolbar();
       } catch (err) {
         console.error("Optimization failed:", err);
       }
@@ -980,21 +1068,62 @@
           `;
         }
 
+        // Build alternative recipe options dropdown
+        let alternativesHtml = '';
+        if (step.alternatives && step.alternatives.length > 0) {
+          const others = step.alternatives.filter(a => a.recipe_name !== step.recipe_name);
+          const safeRecipeName = step.recipe_name.replace(/'/g, "\\'");
+          const isOverridden = recipeOverrides[`tailor:${step.from_skill}`] === step.recipe_name;
+          
+          let optionsHtml = `<option value="${step.recipe_name}" selected>⭐ ${isOverridden ? 'Chosen: ' : 'Optimal: '} ${step.recipe_name} (${formatMoney(step.unit_craft_cost || 0)}/ea • ${step.source || 'Trainer'})</option>`;
+          if (others.length > 0) {
+            optionsHtml += others.map(a => {
+              const greyNotice = a.greys_early ? ` [Greys early @ ${a.grey}]` : '';
+              const safeAltName = a.recipe_name.replace(/"/g, '&quot;');
+              return `<option value="${safeAltName}">Option: ${a.recipe_name} (${formatMoney(a.unit_craft_cost)}/ea • ~${a.crafts_needed}x • ${a.source}${greyNotice})</option>`;
+            }).join('');
+          }
+          
+          alternativesHtml = `
+            <div class="mt-2.5 p-2 bg-slate-900/70 rounded-lg border border-slate-800/80">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <span class="text-[10px] uppercase font-semibold text-slate-400 flex items-center gap-1">
+                  <span>🔄</span> Recipe Options for ${step.from_skill} → ${step.to_skill} (${others.length + 1}):
+                </span>
+                <button onclick="toggleExcludeRecipe('${safeRecipeName}')" class="text-[10px] px-2 py-0.5 rounded bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 border border-rose-500/30 transition-colors flex items-center gap-1 font-medium">
+                  <span>✕</span> Don't Have (Exclude)
+                </button>
+              </div>
+              <select onchange="setRecipeOverride('tailor:${step.from_skill}', this.value)" class="w-full bg-slate-950 text-slate-200 border border-slate-700/80 rounded px-2.5 py-1.5 text-[11px] focus:outline-none focus:border-amber-400 font-mono">
+                ${optionsHtml}
+              </select>
+            </div>
+          `;
+        }
+
         const row = document.createElement("div");
         row.className = "p-3 bg-slate-950/60 rounded-xl border border-slate-800/80 text-xs";
         row.innerHTML = `
-          <div class="flex items-center justify-between">
+          <div class="flex items-start justify-between gap-2">
             <div>
               <div class="flex items-center gap-2">
                 <span class="font-mono text-amber-400 font-bold text-sm">${step.from_skill} → ${step.to_skill}</span>
                 <span class="font-semibold text-sm ${qualityClass}">${step.recipe_name}</span>
               </div>
-              <div class="text-slate-400 text-[11px] mt-0.5">
-                Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span>
+              <div class="text-slate-400 text-[11px] mt-0.5 flex flex-wrap items-center gap-2">
+                <span>Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span></span>
+                <span class="text-slate-600">•</span>
+                <span>Unit Cost: <span class="font-mono font-bold text-amber-300">${formatMoney(step.unit_craft_cost || 0)}</span> / craft</span>
+              </div>
+              <div class="mt-1 flex items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-300 border border-indigo-500/30 text-[11px] font-medium flex items-center gap-1">
+                  <span>📍</span> <span>${step.source || 'Trainer (Major Cities)'}</span>
+                </span>
               </div>
             </div>
             <span class="px-2 py-0.5 rounded border text-[11px] font-medium whitespace-nowrap ml-2 ${badgeColor}">${step.action}</span>
           </div>
+          ${alternativesHtml}
           ${financesBarHtml}
           ${returnDescHtml}
           ${bagsListHtml}
@@ -1102,21 +1231,62 @@
           `;
         }
 
+        // Build alternative enchant options dropdown
+        let alternativesHtmlE = '';
+        if (step.alternatives && step.alternatives.length > 0) {
+          const othersE = step.alternatives.filter(a => a.recipe_name !== step.recipe_name);
+          const safeRecipeNameE = step.recipe_name.replace(/'/g, "\\'");
+          const isOverriddenE = recipeOverrides[`enchant:${step.from_skill}`] === step.recipe_name;
+          
+          let optionsHtmlE = `<option value="${step.recipe_name}" selected>⭐ ${isOverriddenE ? 'Chosen: ' : 'Optimal: '} ${step.recipe_name} (${formatMoney(step.unit_craft_cost || 0)}/ea • ${step.source || 'Trainer'})</option>`;
+          if (othersE.length > 0) {
+            optionsHtmlE += othersE.map(a => {
+              const greyNotice = a.greys_early ? ` [Greys early @ ${a.grey}]` : '';
+              const safeAltName = a.recipe_name.replace(/"/g, '&quot;');
+              return `<option value="${safeAltName}">Option: ${a.recipe_name} (${formatMoney(a.unit_craft_cost)}/ea • ~${a.crafts_needed}x • ${a.source}${greyNotice})</option>`;
+            }).join('');
+          }
+          
+          alternativesHtmlE = `
+            <div class="mt-2.5 p-2 bg-slate-900/70 rounded-lg border border-slate-800/80">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <span class="text-[10px] uppercase font-semibold text-slate-400 flex items-center gap-1">
+                  <span>🔄</span> Enchant Options for ${step.from_skill} → ${step.to_skill} (${othersE.length + 1}):
+                </span>
+                <button onclick="toggleExcludeRecipe('${safeRecipeNameE}')" class="text-[10px] px-2 py-0.5 rounded bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 border border-rose-500/30 transition-colors flex items-center gap-1 font-medium">
+                  <span>✕</span> Don't Have (Exclude)
+                </button>
+              </div>
+              <select onchange="setRecipeOverride('enchant:${step.from_skill}', this.value)" class="w-full bg-slate-950 text-slate-200 border border-slate-700/80 rounded px-2.5 py-1.5 text-[11px] focus:outline-none focus:border-cyan-400 font-mono">
+                ${optionsHtmlE}
+              </select>
+            </div>
+          `;
+        }
+
         const row = document.createElement("div");
         row.className = "p-3 bg-slate-950/60 rounded-xl border border-slate-800/80 text-xs";
         row.innerHTML = `
-          <div class="flex items-center justify-between">
+          <div class="flex items-start justify-between gap-2">
             <div>
               <div class="flex items-center gap-2">
                 <span class="font-mono text-cyan-400 font-bold text-sm">${step.from_skill} → ${step.to_skill}</span>
                 <span class="font-semibold text-white text-sm">${step.recipe_name}</span>
               </div>
-              <div class="text-slate-400 text-[11px] mt-0.5">
-                Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span>
+              <div class="text-slate-400 text-[11px] mt-0.5 flex flex-wrap items-center gap-2">
+                <span>Craft: <span class="font-mono font-bold text-white">${step.crafts}x</span></span>
+                <span class="text-slate-600">•</span>
+                <span>Reagents Cost: <span class="font-mono font-bold text-cyan-300">${formatMoney(step.unit_craft_cost || 0)}</span> / craft</span>
+              </div>
+              <div class="mt-1 flex items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-300 border border-indigo-500/30 text-[11px] font-medium flex items-center gap-1">
+                  <span>📍</span> <span>${step.source || 'Trainer (Major Cities)'}</span>
+                </span>
               </div>
             </div>
             ${badge}
           </div>
+          ${alternativesHtmlE}
           ${financesBarHtmlE}
           ${returnDescHtmlE}
           ${poolListHtml}
