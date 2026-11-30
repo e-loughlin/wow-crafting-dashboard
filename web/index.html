@@ -2278,7 +2278,9 @@
         const drawerId = `cat-drawer-${idx}`;
 
         let recBadgeClass = "bg-slate-800 text-slate-400 border border-slate-700";
-        if (item.recommendation === "Craft & Sell on AH") {
+        if (item.is_cooldown || (item.recommendation && item.recommendation.includes("Cooldown"))) {
+          recBadgeClass = "bg-purple-500/10 text-purple-300 border border-purple-500/30 font-semibold";
+        } else if (item.recommendation === "Craft & Sell on AH") {
           recBadgeClass = "bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 font-semibold";
         } else if (item.recommendation === "Craft & Disenchant" || item.recommendation.includes("Disenchant")) {
           recBadgeClass = "bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 font-semibold";
@@ -2307,6 +2309,7 @@
               <div>
                 <div class="flex items-center gap-2">
                   <span class="font-semibold ${qualityClass}">${item.name}</span>
+                  ${item.is_cooldown ? `<span class="px-1.5 py-0.2 rounded text-[9px] bg-purple-500/20 text-purple-300 border border-purple-500/40 font-mono">⏳ 4-Day CD</span>` : ''}
                   <span class="text-[10px] font-mono ${item.ah_quantity > 0 ? 'text-amber-400 font-semibold' : 'text-slate-500'}">${item.ah_quantity > 0 ? `${item.ah_quantity.toLocaleString()} on AH` : '0 on AH'}</span>
                 </div>
                 <div class="flex items-center gap-1.5 mt-0.5">

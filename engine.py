@@ -382,6 +382,8 @@ class CraftingEngine:
             grey = r.get("grey", req + 30)
             if not (req <= from_skill < grey):
                 continue
+            if r.get("is_cooldown") or r.get("cooldown_seconds", 0) > 0 or r_name == "Mooncloth":
+                continue
             prob_start = self.get_skillup_probability(r, from_skill)
             if prob_start <= 0.0:
                 continue
@@ -620,6 +622,8 @@ class CraftingEngine:
         for recipe in self.tailoring_recipes:
             if recipe.get("quality") not in ["uncommon", "rare"] or recipe.get("ilvl", 0) <= 0:
                 continue
+            if recipe.get("is_cooldown") or recipe.get("cooldown_seconds", 0) > 0 or recipe["name"] == "Mooncloth":
+                continue
             if recipe.get("skill_req", 0) > max_skill:
                 continue
 
@@ -699,7 +703,9 @@ class CraftingEngine:
 
             # Determine best strategy recommendation
             recommendation = "Craft For Skill"
-            if net_ah_profit > 0 and net_ah_profit >= net_de_profit:
+            if recipe.get("is_cooldown"):
+                recommendation = f"Craft on Cooldown ({recipe.get('cooldown_desc', '4-day CD')})"
+            elif net_ah_profit > 0 and net_ah_profit >= net_de_profit:
                 if liq["can_rely_on_ah"]:
                     recommendation = "Craft & Sell on AH"
                 elif is_green and net_de_profit > 0:
@@ -727,6 +733,8 @@ class CraftingEngine:
                 "quality": recipe.get("quality", "common"),
                 "slot": recipe.get("slot", recipe.get("type", "General")),
                 "ilvl": recipe.get("ilvl", 0),
+                "is_cooldown": recipe.get("is_cooldown", False),
+                "cooldown_desc": recipe.get("cooldown_desc", ""),
                 "reagents": reagents,
                 "craft_cost": craft_cost,
                 "ah_buyout": ah_buyout,
@@ -833,6 +841,9 @@ class CraftingEngine:
             candidates = [
                 r for r in self.tailoring_recipes
                 if (r["name"] not in excluded_recipes_set or r["name"] == override_name)
+                and not r.get("is_cooldown")
+                and r.get("cooldown_seconds", 0) == 0
+                and r["name"] != "Mooncloth"
                 and r["skill_req"] <= current_tailor < r.get("grey", r["skill_req"] + 30)
             ]
             if not candidates:
@@ -912,10 +923,13 @@ class CraftingEngine:
 
                 # Heavily penalize leveling recipes that require rare mob drops/gems/pearls/elixirs instead of standard cloth + vendor reagents:
                 rare_mats = [
-                    "Spider's Silk", "Ironweb Spider Silk", "Iridescent Pearl", "Shadowgem", "Jade", 
+                    "Mooncloth", "Morrowgrain", "Purple Lotus", "Golden Sansam", "Mountain Silversage", "Black Lotus",
+                    "Dreamfoil", "Icecap", "Spider's Silk", "Ironweb Spider Silk", "Iridescent Pearl", "Shadowgem", "Jade", 
                     "Fire Oil", "Elixir of Lesser Agility", "Golden Pearl", "Black Pearl", 
                     "Elixir of Wisdom", "Elemental Earth", "Elemental Fire", "Heart of Fire", 
-                    "Globe of Water", "Breath of Wind", "Ichor of Undeath", "Ghost Dye", "Small Lustrous Pearl"
+                    "Globe of Water", "Breath of Wind", "Ichor of Undeath", "Ghost Dye", "Small Lustrous Pearl",
+                    "Essence of Fire", "Essence of Water", "Essence of Earth", "Essence of Air", "Essence of Undeath", "Living Essence",
+                    "Core of Earth", "Heart of the Wild", "Bloodvine"
                 ]
                 if any(rg.get("item") in rare_mats for rg in r.get("reagents", [])):
                     eff_cost_per_point += 100000
