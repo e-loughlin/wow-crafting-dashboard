@@ -1398,6 +1398,58 @@ class CraftingEngine:
                 ah_cut=ah_cut
             )
 
+        # 6. Build Combined Master Shopping List (Tailoring + Enchanting totaled)
+        all_mat_names = set(shopping_tailoring.keys()) | set(shopping_enchanting.keys())
+        shopping_combined = []
+        ah_total_cost = 0
+        vendor_total_cost = 0
+        total_mat_units = 0
+
+        for mat_name in all_mat_names:
+            t_qty = int(shopping_tailoring.get(mat_name, 0))
+            e_qty = int(shopping_enchanting.get(mat_name, 0))
+            tot_qty = t_qty + e_qty
+            if tot_qty <= 0:
+                continue
+            u_price = self.get_price(mat_name)
+            tot_cost = tot_qty * u_price
+            is_v = self.is_vendor(mat_name)
+            if is_v:
+                vendor_total_cost += tot_cost
+            else:
+                ah_total_cost += tot_cost
+            total_mat_units += tot_qty
+
+            if t_qty > 0 and e_qty > 0:
+                prof_label = "Both"
+            elif t_qty > 0:
+                prof_label = "Tailoring"
+            else:
+                prof_label = "Enchanting"
+
+            shopping_combined.append({
+                "item": mat_name,
+                "tailoring_qty": t_qty,
+                "enchanting_qty": e_qty,
+                "total_qty": tot_qty,
+                "profession": prof_label,
+                "unit_price": u_price,
+                "total_cost": tot_cost,
+                "is_vendor": is_v,
+                "source": "Vendor" if is_v else "AH / Farm"
+            })
+
+        shopping_combined.sort(key=lambda x: (-x["total_cost"], x["item"]))
+        shopping_totals = {
+            "unique_items": len(shopping_combined),
+            "total_units": total_mat_units,
+            "ah_cost": ah_total_cost,
+            "vendor_cost": vendor_total_cost,
+            "tailoring_cost": total_tailor_cost,
+            "enchanting_cost": total_enchant_extra_cost,
+            "grand_total_cost": ah_total_cost + vendor_total_cost
+        }
+
         return {
             "tailor_range": [tailor_start, tailor_target],
             "enchant_range": [enchant_start, enchant_target],
@@ -1408,6 +1460,8 @@ class CraftingEngine:
             "accrued_intermediates": accrued_intermediates,
             "shopping_tailoring": shopping_tailoring,
             "shopping_enchanting": shopping_enchanting,
+            "shopping_combined": shopping_combined,
+            "shopping_totals": shopping_totals,
             "finances": {
                 "tailor_crafting_cost": total_tailor_cost,
                 "enchanting_deficit_cost": total_enchant_extra_cost,

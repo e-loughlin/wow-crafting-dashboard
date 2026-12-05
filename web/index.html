@@ -267,37 +267,9 @@
         </div>
       </div>
 
-      <!-- Shopping List, Accrued Intermediates & Disenchant Salvage Breakdown -->
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Accrued Intermediates & Disenchant Salvage Breakdown -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         
-        <!-- Shopping List -->
-        <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5">
-          <h3 class="font-warcraft text-sm font-bold text-slate-300 mb-1 flex items-center gap-2">
-            <span>🛒</span> Materials Shopping List
-          </h3>
-          <p class="text-[11px] text-slate-400 mb-3">Raw farmable cloth & vendor items (zero pre-made bolts required).</p>
-          <div class="overflow-x-auto">
-            <table id="shopping-table" class="w-full text-xs text-left">
-              <thead>
-                <tr class="text-slate-500 border-b border-slate-800 pb-2">
-                  <th onclick="sortTableByColumn(this, 'text')" class="pb-2 cursor-pointer hover:text-amber-300 select-none transition-colors">
-                    Material <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
-                  </th>
-                  <th onclick="sortTableByColumn(this, 'number')" class="pb-2 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
-                    Qty <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
-                  </th>
-                  <th onclick="sortTableByColumn(this, 'currency')" class="pb-2 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
-                    Est. Cost <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
-                  </th>
-                </tr>
-              </thead>
-              <tbody id="shopping-list-body" class="divide-y divide-slate-800/50">
-                <!-- Shopping rows -->
-              </tbody>
-            </table>
-          </div>
-        </div>
-
         <!-- Accrued Intermediate Reagents (Bolts) -->
         <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5">
           <h3 class="font-warcraft text-sm font-bold text-slate-300 mb-1 flex items-center gap-2">
@@ -353,10 +325,95 @@
               <tbody id="surplus-list-body" class="divide-y divide-slate-800/50">
                 <!-- Surplus rows -->
               </tbody>
+              <tfoot id="surplus-list-foot" class="border-t border-slate-700/80 font-mono text-xs">
+              </tfoot>
             </table>
           </div>
         </div>
 
+      </div>
+
+      <!-- Master Materials Shopping List (All Policy Mats Totaled) -->
+      <div class="bg-slate-900/95 border border-amber-500/30 rounded-2xl p-5 shadow-xl">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-4 border-b border-slate-800 mb-4">
+          <div>
+            <h3 class="font-warcraft text-base font-bold text-amber-300 flex items-center gap-2">
+              <span>🛒</span> Master Materials Shopping List (All Policy Mats Totaled)
+            </h3>
+            <p class="text-xs text-slate-400 mt-0.5">
+              Every raw material needed across both Tailoring &amp; Enchanting stages combined — zero pre-made bolts required. Check items off as you buy them.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="flex items-center bg-slate-950 rounded-lg p-1 border border-slate-800 text-[11px] font-medium" id="shopping-filter-bar">
+              <button onclick="setShoppingFilter('all')" data-filter="all" class="shop-filter-btn px-2.5 py-1 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">All</button>
+              <button onclick="setShoppingFilter('ah')" data-filter="ah" class="shop-filter-btn px-2.5 py-1 rounded text-slate-400 hover:text-slate-200">AH / Farm</button>
+              <button onclick="setShoppingFilter('vendor')" data-filter="vendor" class="shop-filter-btn px-2.5 py-1 rounded text-slate-400 hover:text-slate-200">Vendor</button>
+              <button onclick="setShoppingFilter('tailoring')" data-filter="tailoring" class="shop-filter-btn px-2.5 py-1 rounded text-slate-400 hover:text-slate-200">Tailoring</button>
+              <button onclick="setShoppingFilter('enchanting')" data-filter="enchanting" class="shop-filter-btn px-2.5 py-1 rounded text-slate-400 hover:text-slate-200">Enchanting</button>
+            </div>
+            <button onclick="copyShoppingList()" id="btn-copy-shopping" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition-colors">
+              <span>📋</span> <span>Copy List</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Subtotals Summary Strip -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4">
+          <div class="bg-slate-950/70 border border-slate-800 rounded-xl px-3.5 py-2.5">
+            <div class="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">Unique Materials</div>
+            <div class="flex items-baseline gap-2 mt-0.5">
+              <span id="shop-total-unique" class="text-base font-bold font-mono text-white">0</span>
+              <span id="shop-total-units" class="text-[11px] font-mono text-slate-400">(0 total units)</span>
+            </div>
+          </div>
+          <div class="bg-slate-950/70 border border-amber-500/20 rounded-xl px-3.5 py-2.5">
+            <div class="text-[10px] uppercase tracking-wider text-amber-400/80 font-semibold">AH / Farm Subtotal</div>
+            <div id="shop-total-ah" class="text-base font-bold font-mono text-amber-300 mt-0.5">0c</div>
+          </div>
+          <div class="bg-slate-950/70 border border-blue-500/20 rounded-xl px-3.5 py-2.5">
+            <div class="text-[10px] uppercase tracking-wider text-blue-400/80 font-semibold">NPC Vendor Subtotal</div>
+            <div id="shop-total-vendor" class="text-base font-bold font-mono text-blue-300 mt-0.5">0c</div>
+          </div>
+          <div class="bg-slate-950/90 border border-emerald-500/30 rounded-xl px-3.5 py-2.5">
+            <div class="text-[10px] uppercase tracking-wider text-emerald-400 font-semibold">Grand Total Mats Cost</div>
+            <div id="shop-total-grand" class="text-base font-black font-mono text-emerald-300 mt-0.5">0c</div>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table id="shopping-table" class="w-full text-xs text-left">
+            <thead>
+              <tr class="text-slate-400 border-b border-slate-800 uppercase tracking-wider text-[10px]">
+                <th class="pb-2.5 pr-2 w-8 text-center">✓</th>
+                <th onclick="sortTableByColumn(this, 'text')" class="pb-2.5 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Material <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th onclick="sortTableByColumn(this, 'text')" class="pb-2.5 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Used By <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th onclick="sortTableByColumn(this, 'text')" class="pb-2.5 cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Source <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th onclick="sortTableByColumn(this, 'number')" class="pb-2.5 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Total Qty <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th onclick="sortTableByColumn(this, 'currency')" class="pb-2.5 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Unit Price <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+                <th onclick="sortTableByColumn(this, 'currency')" class="pb-2.5 text-right cursor-pointer hover:text-amber-300 select-none transition-colors">
+                  Total Cost <span class="sort-icon text-slate-600 font-normal ml-0.5 text-[10px]">↕</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="shopping-list-body" class="divide-y divide-slate-800/50">
+              <!-- Master Shopping rows -->
+            </tbody>
+            <tfoot id="shopping-list-foot" class="border-t-2 border-slate-700 bg-slate-950/60 font-mono text-xs">
+              <!-- Grand total row -->
+            </tfoot>
+          </table>
+        </div>
       </div>
 
     </div>
@@ -1369,20 +1426,39 @@
         eList.appendChild(row);
       });
 
-      // Render Shopping List
-      const sBody = document.getElementById("shopping-list-body");
-      sBody.innerHTML = "";
-      for (const [mat, count] of Object.entries(data.shopping_tailoring)) {
-        const uPrice = marketPrices[mat]?.price || 0;
-        const total = uPrice * count;
-        const tr = document.createElement("tr");
-        tr.innerHTML = `
-          <td class="py-2 text-slate-300 font-medium">${mat}</td>
-          <td class="py-2 text-right font-mono font-bold text-white">${count}x</td>
-          <td class="py-2 text-right font-mono">${formatMoney(total)}</td>
-        `;
-        sBody.appendChild(tr);
+      // Render Master Materials Shopping List (Combined Tailoring + Enchanting)
+      window._lastShoppingCombined = data.shopping_combined || [];
+      window._lastShoppingTotals = data.shopping_totals || null;
+      if (!window._checkedShoppingMats) window._checkedShoppingMats = new Set();
+      if (!window._activeShoppingFilter) window._activeShoppingFilter = 'all';
+
+      // Fallback if server didn't return shopping_combined
+      if (window._lastShoppingCombined.length === 0 && (data.shopping_tailoring || data.shopping_enchanting)) {
+        const merged = {};
+        for (const [m, c] of Object.entries(data.shopping_tailoring || {})) {
+          merged[m] = { item: m, tailoring_qty: c, enchanting_qty: 0 };
+        }
+        for (const [m, c] of Object.entries(data.shopping_enchanting || {})) {
+          if (!merged[m]) merged[m] = { item: m, tailoring_qty: 0, enchanting_qty: c };
+          else merged[m].enchanting_qty += c;
+        }
+        window._lastShoppingCombined = Object.values(merged).map(x => {
+          const total_qty = x.tailoring_qty + x.enchanting_qty;
+          const uPrice = marketPrices[x.item]?.price || 0;
+          const isV = Boolean(marketPrices[x.item]?.is_vendor);
+          return {
+            ...x,
+            total_qty,
+            profession: x.tailoring_qty > 0 && x.enchanting_qty > 0 ? 'Both' : (x.tailoring_qty > 0 ? 'Tailoring' : 'Enchanting'),
+            unit_price: uPrice,
+            total_cost: total_qty * uPrice,
+            is_vendor: isV,
+            source: isV ? 'Vendor' : 'AH / Farm'
+          };
+        }).sort((a, b) => b.total_cost - a.total_cost);
       }
+
+      renderMasterShoppingList();
 
       // Render Accrued Intermediate Materials (Bolts)
       const aBody = document.getElementById("accrued-list-body");
@@ -1408,20 +1484,199 @@
 
       // Render Surplus Mats
       const surBody = document.getElementById("surplus-list-body");
+      const surFoot = document.getElementById("surplus-list-foot");
       surBody.innerHTML = "";
+      if (surFoot) surFoot.innerHTML = "";
       if (data.surplus_mats.length === 0) {
         surBody.innerHTML = `<tr><td colspan="3" class="py-3 text-center text-slate-500">All reagents consumed in enchanting skillups.</td></tr>`;
       } else {
+        let totalSurplusUnits = 0;
+        let totalSurplusRev = 0;
         data.surplus_mats.forEach(sm => {
+          totalSurplusUnits += sm.count || 0;
+          totalSurplusRev += sm.total_revenue || 0;
           const tr = document.createElement("tr");
           tr.innerHTML = `
             <td class="py-2 text-cyan-300 font-medium">${sm.item}</td>
-            <td class="py-2 text-right font-mono font-bold text-white">+${sm.count}x</td>
-            <td class="py-2 text-right font-mono text-emerald-400">+${formatMoney(sm.total_revenue)}</td>
+            <td class="py-2 text-right font-mono font-bold text-white" data-sort-val="${sm.count}">+${sm.count}x</td>
+            <td class="py-2 text-right font-mono text-emerald-400" data-sort-val="${sm.total_revenue}">+${formatMoney(sm.total_revenue)}</td>
           `;
           surBody.appendChild(tr);
         });
+        if (surFoot) {
+          surFoot.innerHTML = `
+            <tr class="text-slate-200 font-bold">
+              <td class="pt-2.5 text-slate-400 uppercase text-[10px] tracking-wider">Total Surplus (${data.surplus_mats.length} items)</td>
+              <td class="pt-2.5 text-right text-white">+${totalSurplusUnits.toLocaleString()}x</td>
+              <td class="pt-2.5 text-right text-emerald-400">+${formatMoney(totalSurplusRev)}</td>
+            </tr>
+          `;
+        }
       }
+    }
+
+    function setShoppingFilter(filter) {
+      window._activeShoppingFilter = filter;
+      document.querySelectorAll(".shop-filter-btn").forEach(btn => {
+        if (btn.getAttribute("data-filter") === filter) {
+          btn.className = "shop-filter-btn px-2.5 py-1 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30";
+        } else {
+          btn.className = "shop-filter-btn px-2.5 py-1 rounded text-slate-400 hover:text-slate-200";
+        }
+      });
+      renderMasterShoppingList();
+    }
+
+    function toggleShoppingCheck(itemName) {
+      if (!window._checkedShoppingMats) window._checkedShoppingMats = new Set();
+      if (window._checkedShoppingMats.has(itemName)) {
+        window._checkedShoppingMats.delete(itemName);
+      } else {
+        window._checkedShoppingMats.add(itemName);
+      }
+      renderMasterShoppingList();
+    }
+
+    function formatStacksHint(qty) {
+      if (qty < 20) return "";
+      const stacks = Math.floor(qty / 20);
+      const rem = qty % 20;
+      if (rem === 0) return ` (${stacks} stack${stacks > 1 ? 's' : ''})`;
+      return ` (${stacks}s + ${rem})`;
+    }
+
+    function renderMasterShoppingList() {
+      const items = window._lastShoppingCombined || [];
+      const totals = window._lastShoppingTotals;
+      const filter = window._activeShoppingFilter || 'all';
+      const checkedSet = window._checkedShoppingMats || new Set();
+
+      // Update top summary strip (always reflects full policy totals)
+      const allUnique = totals ? totals.unique_items : items.length;
+      const allUnits = totals ? totals.total_units : items.reduce((acc, i) => acc + i.total_qty, 0);
+      const allAh = totals ? totals.ah_cost : items.filter(i => !i.is_vendor).reduce((acc, i) => acc + i.total_cost, 0);
+      const allVendor = totals ? totals.vendor_cost : items.filter(i => i.is_vendor).reduce((acc, i) => acc + i.total_cost, 0);
+      const allGrand = totals ? totals.grand_total_cost : (allAh + allVendor);
+
+      const elUnique = document.getElementById("shop-total-unique");
+      const elUnits = document.getElementById("shop-total-units");
+      const elAh = document.getElementById("shop-total-ah");
+      const elVendor = document.getElementById("shop-total-vendor");
+      const elGrand = document.getElementById("shop-total-grand");
+      if (elUnique) elUnique.textContent = allUnique.toLocaleString();
+      if (elUnits) elUnits.textContent = `(${allUnits.toLocaleString()} total units)`;
+      if (elAh) elAh.innerHTML = formatMoney(allAh);
+      if (elVendor) elVendor.innerHTML = formatMoney(allVendor);
+      if (elGrand) elGrand.innerHTML = formatMoney(allGrand);
+
+      // Apply active filter
+      let visible = items.filter(i => {
+        if (filter === 'ah') return !i.is_vendor;
+        if (filter === 'vendor') return i.is_vendor;
+        if (filter === 'tailoring') return i.tailoring_qty > 0;
+        if (filter === 'enchanting') return i.enchanting_qty > 0;
+        return true;
+      }).map(i => {
+        if (filter === 'tailoring') {
+          return { ...i, display_qty: i.tailoring_qty, display_cost: i.tailoring_qty * i.unit_price };
+        }
+        if (filter === 'enchanting') {
+          return { ...i, display_qty: i.enchanting_qty, display_cost: i.enchanting_qty * i.unit_price };
+        }
+        return { ...i, display_qty: i.total_qty, display_cost: i.total_cost };
+      });
+
+      const sBody = document.getElementById("shopping-list-body");
+      const sFoot = document.getElementById("shopping-list-foot");
+      sBody.innerHTML = "";
+      if (sFoot) sFoot.innerHTML = "";
+
+      if (visible.length === 0) {
+        sBody.innerHTML = `<tr><td colspan="7" class="py-5 text-center text-slate-500">No materials required for this filter.</td></tr>`;
+        return;
+      }
+
+      let sumUnits = 0;
+      let sumCost = 0;
+
+      visible.forEach(m => {
+        sumUnits += m.display_qty;
+        sumCost += m.display_cost;
+        const isChecked = checkedSet.has(m.item);
+        const safeName = m.item.replace(/'/g, "\\'");
+
+        const profBadge = m.profession === 'Both'
+          ? `<span class="px-1.5 py-0.5 rounded bg-purple-500/15 text-purple-300 border border-purple-500/30 text-[10px] font-semibold">Both (${m.tailoring_qty}T / ${m.enchanting_qty}E)</span>`
+          : (m.profession === 'Tailoring'
+              ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-300 border border-amber-500/20 text-[10px] font-medium">Tailoring</span>`
+              : `<span class="px-1.5 py-0.5 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 text-[10px] font-medium">Enchanting</span>`);
+
+        const srcBadge = m.is_vendor
+          ? `<span class="px-1.5 py-0.5 rounded bg-blue-500/10 text-blue-300 border border-blue-500/30 text-[10px] font-semibold uppercase tracking-wider">Vendor</span>`
+          : `<span class="px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-300 border border-amber-500/30 text-[10px] font-semibold uppercase tracking-wider">AH / Farm</span>`;
+
+        const stacksHint = formatStacksHint(m.display_qty);
+        const tr = document.createElement("tr");
+        tr.className = `transition-colors ${isChecked ? 'opacity-45 bg-slate-950/40' : 'hover:bg-slate-800/40'}`;
+        tr.innerHTML = `
+          <td class="py-2.5 pr-2 text-center">
+            <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="toggleShoppingCheck('${safeName}')" class="rounded border-slate-600 bg-slate-900 text-amber-500 focus:ring-amber-500 cursor-pointer">
+          </td>
+          <td class="py-2.5 font-semibold ${isChecked ? 'line-through text-slate-500' : 'text-slate-200'}">${m.item}</td>
+          <td class="py-2.5">${profBadge}</td>
+          <td class="py-2.5">${srcBadge}</td>
+          <td class="py-2.5 text-right font-mono" data-sort-val="${m.display_qty}">
+            <span class="font-bold ${isChecked ? 'line-through text-slate-500' : 'text-white'}">${m.display_qty.toLocaleString()}x</span>
+            ${stacksHint ? `<span class="text-[10px] text-slate-400 ml-1">${stacksHint}</span>` : ''}
+          </td>
+          <td class="py-2.5 text-right font-mono text-slate-400" data-sort-val="${m.unit_price}">${formatMoney(m.unit_price)}</td>
+          <td class="py-2.5 text-right font-mono font-bold ${isChecked ? 'line-through text-slate-500' : 'text-amber-300'}" data-sort-val="${m.display_cost}">${formatMoney(m.display_cost)}</td>
+        `;
+        sBody.appendChild(tr);
+      });
+
+      if (sFoot) {
+        const filterLabel = filter === 'all' ? 'GRAND TOTAL (ALL POLICY MATS)' : `FILTERED TOTAL (${filter.toUpperCase()})`;
+        sFoot.innerHTML = `
+          <tr class="text-white font-bold">
+            <td class="py-3"></td>
+            <td class="py-3 text-amber-300 uppercase tracking-wider text-[11px]" colspan="3">
+              ${filterLabel} &bull; ${visible.length} Material${visible.length === 1 ? '' : 's'}
+            </td>
+            <td class="py-3 text-right text-white">${sumUnits.toLocaleString()}x</td>
+            <td class="py-3 text-right text-slate-500">—</td>
+            <td class="py-3 text-right text-emerald-400 text-sm font-black">${formatMoney(sumCost)}</td>
+          </tr>
+        `;
+      }
+    }
+
+    function copyShoppingList() {
+      const items = window._lastShoppingCombined || [];
+      const filter = window._activeShoppingFilter || 'all';
+      const visible = items.filter(i => {
+        if (filter === 'ah') return !i.is_vendor;
+        if (filter === 'vendor') return i.is_vendor;
+        if (filter === 'tailoring') return i.tailoring_qty > 0;
+        if (filter === 'enchanting') return i.enchanting_qty > 0;
+        return true;
+      });
+      if (visible.length === 0) return;
+
+      const lines = visible.map(m => {
+        const qty = filter === 'tailoring' ? m.tailoring_qty : (filter === 'enchanting' ? m.enchanting_qty : m.total_qty);
+        const hint = formatStacksHint(qty);
+        return `${qty}x ${m.item}${hint} [${m.source}]`;
+      });
+      const text = `WoW Crafting Policy Shopping List (${filter.toUpperCase()}):\n` + lines.join('\n');
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = document.getElementById("btn-copy-shopping");
+        if (btn) {
+          const orig = btn.innerHTML;
+          btn.innerHTML = `<span>✅</span> <span>Copied!</span>`;
+          setTimeout(() => { btn.innerHTML = orig; }, 1800);
+        }
+      });
     }
 
     // Generic DOM-based column sorting for static / summary tables
@@ -1479,16 +1734,18 @@
         const cellA = rowA.children[colIndex];
         const cellB = rowB.children[colIndex];
         if (!cellA || !cellB) return 0;
+        const rawSortA = cellA.getAttribute("data-sort-val");
+        const rawSortB = cellB.getAttribute("data-sort-val");
         const textA = cellA.textContent.trim();
         const textB = cellB.textContent.trim();
 
         if (type === "currency") {
-          const valA = parseMoneyValue(textA);
-          const valB = parseMoneyValue(textB);
+          const valA = rawSortA !== null ? parseFloat(rawSortA) : parseMoneyValue(textA);
+          const valB = rawSortB !== null ? parseFloat(rawSortB) : parseMoneyValue(textB);
           return newDir === "asc" ? valA - valB : valB - valA;
         } else if (type === "number") {
-          const valA = parseFloat(textA.replace(/[^0-9.-]/g, "")) || 0;
-          const valB = parseFloat(textB.replace(/[^0-9.-]/g, "")) || 0;
+          const valA = rawSortA !== null ? parseFloat(rawSortA) : (parseFloat(textA.replace(/[^0-9.-]/g, "")) || 0);
+          const valB = rawSortB !== null ? parseFloat(rawSortB) : (parseFloat(textB.replace(/[^0-9.-]/g, "")) || 0);
           return newDir === "asc" ? valA - valB : valB - valA;
         } else {
           return newDir === "asc" ? textA.localeCompare(textB) : textB.localeCompare(textA);
