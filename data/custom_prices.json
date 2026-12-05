@@ -35,7 +35,7 @@
     "quantity": 9157
   },
   "Felcloth": {
-    "id": 14227,
+    "id": 14256,
     "price": 8873,
     "is_vendor": false,
     "category": "Cloth",
@@ -70,14 +70,14 @@
     "quantity": 1868
   },
   "Bolt of Mageweave": {
-    "id": 10285,
+    "id": 4339,
     "price": 1000,
     "is_vendor": false,
     "category": "Crafted Reagent",
     "quantity": 1221
   },
   "Bolt of Runecloth": {
-    "id": 14256,
+    "id": 14048,
     "price": 5291,
     "is_vendor": false,
     "category": "Crafted Reagent",
@@ -120,7 +120,7 @@
     "category": "Vendor Reagent"
   },
   "Blue Dye": {
-    "id": 2605,
+    "id": 6260,
     "price": 250,
     "is_vendor": true,
     "category": "Vendor Reagent"
@@ -381,20 +381,20 @@
     "quantity": 337
   },
   "Small Silk Pack": {
-    "id": 4315,
+    "id": 4245,
     "price": 3408,
     "is_vendor": false,
     "category": "Bag",
     "quantity": 113
   },
   "Runecloth Bag": {
-    "id": 14000,
+    "id": 14046,
     "price": 38000,
     "is_vendor": false,
     "category": "Bag"
   },
   "Mooncloth Bag": {
-    "id": 14156,
+    "id": 14155,
     "price": 280000,
     "is_vendor": false,
     "category": "Bag"
@@ -407,123 +407,123 @@
     "quantity": 27
   },
   "Red Linen Robe": {
-    "id": 2972,
+    "id": 2572,
     "price": 82,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 35
   },
   "Double-stitched Woolen Shoulders": {
-    "id": 4242,
+    "id": 4314,
     "price": 366,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 48
   },
   "Azure Silk Hood": {
-    "id": 7026,
+    "id": 7048,
     "price": 22,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 208
   },
   "Silk Headband": {
-    "id": 7033,
+    "id": 7050,
     "price": 2200,
     "is_vendor": false,
     "category": "Crafted Armor"
   },
   "Azure Silk Cloak": {
-    "id": 7047,
+    "id": 7053,
     "price": 3300,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 65
   },
   "Crimson Silk Vest": {
-    "id": 7050,
+    "id": 7058,
     "price": 1615,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 217
   },
   "Crimson Silk Pantaloons": {
-    "id": 7054,
+    "id": 7062,
     "price": 3800,
     "is_vendor": false,
     "category": "Crafted Armor"
   },
   "Crimson Silk Cloak": {
-    "id": 7062,
+    "id": 7056,
     "price": 2424,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 177
   },
   "Red Mageweave Pants": {
-    "id": 10001,
+    "id": 10009,
     "price": 5275,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 16
   },
   "Red Mageweave Gloves": {
-    "id": 10003,
+    "id": 10018,
     "price": 4043,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 208
   },
   "Black Mageweave Leggings": {
-    "id": 10008,
+    "id": 9999,
     "price": 5028,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 73
   },
   "Black Mageweave Boots": {
-    "id": 10009,
+    "id": 10026,
     "price": 10292,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 75
   },
   "Black Mageweave Shoulders": {
-    "id": 10011,
+    "id": 10027,
     "price": 15585,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 17
   },
   "Runecloth Belt": {
-    "id": 14046,
+    "id": 13856,
     "price": 52741,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 184
   },
   "Runecloth Cloak": {
-    "id": 14047,
+    "id": 13860,
     "price": 519,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 9157
   },
   "Runecloth Gloves": {
-    "id": 14048,
+    "id": 13863,
     "price": 2945,
     "is_vendor": false,
     "category": "Crafted Armor",
     "quantity": 1226
   },
   "Runecloth Boots": {
-    "id": 14049,
+    "id": 13864,
     "price": 9500,
     "is_vendor": false,
     "category": "Crafted Armor"
   },
   "Runecloth Pants": {
-    "id": 14050,
+    "id": 13865,
     "price": 11000,
     "is_vendor": false,
     "category": "Crafted Armor"

@@ -48,6 +48,8 @@ class CraftingEngine:
                     for k, v in custom.items():
                         if k in self.prices:
                             self.prices[k]["price"] = v.get("price", self.prices[k]["price"])
+                            if "quantity" in v:
+                                self.prices[k]["quantity"] = v["quantity"]
                         else:
                             self.prices[k] = v
             except Exception:
@@ -251,6 +253,26 @@ class CraftingEngine:
             "unlisted_items": unlisted_list
         }
 
+    def is_disenchantable(self, recipe: Dict[str, Any]) -> bool:
+        """
+        Returns True ONLY if a crafted item can actually be disenchanted in WoW Classic:
+        - Must be Uncommon (green), Rare (blue), or Epic (purple)
+        - Must have an item level > 0
+        - Must be equippable armor/weapon gear (NOT Trade Goods, Bags, Shirts, Camps, etc.)
+        - Must not be a cooldown reagent (e.g. Mooncloth)
+        """
+        if recipe.get("quality") not in ["uncommon", "rare", "epic"]:
+            return False
+        if recipe.get("ilvl", 0) <= 0:
+            return False
+        if recipe.get("is_cooldown") or recipe.get("cooldown_seconds", 0) > 0:
+            return False
+        non_de_slots = {"trade goods", "bag", "bags", "shirt", "shirts", "camp", "other", "consumable", "reagent", "general", ""}
+        slot = (recipe.get("slot") or "").strip().lower()
+        if slot in non_de_slots:
+            return False
+        return True
+
     def calculate_disenchant_value(self, ilvl: int, quality: str = "uncommon", item_type: str = "armor") -> Dict[str, Any]:
         """Calculates Expected Disenchant Value (EDV) and yields breakdown for an item."""
         if quality not in ["uncommon", "rare"] or ilvl <= 0:
@@ -401,7 +423,7 @@ class CraftingEngine:
             total_craft_cost = u_cost * crafts_needed
 
             is_bolt = r_name.startswith("Bolt of ")
-            is_green = r.get("quality") in ["uncommon", "rare"]
+            is_green = self.is_disenchantable(r)
             cand_liq = self.get_liquidity_profile(r_name, r)
 
             if is_bolt:
@@ -503,11 +525,12 @@ class CraftingEngine:
         quality = recipe.get("quality", "common") if recipe else "common"
         recipe_type = recipe.get("type", "") if recipe else ""
 
-        is_bag = slot == "Bag" or "Bag" in item_name or "Pack" in item_name
+        is_bag = slot.lower() in ["bag", "bags"] or "bag" in item_name.lower() or "pack" in item_name.lower() or "pouch" in item_name.lower()
         is_wand = (recipe_type == "Crafted Item" and "Wand" in item_name) or ("Wand" in item_name and slot == "Ranged")
         is_reagent = (
-            item_name.startswith("Bolt of ")
-            or "Cloth" in item_name
+            slot.lower() == "trade goods"
+            or item_name.startswith("Bolt of ")
+            or ("cloth" in item_name.lower() and not is_bag and slot.lower() in ["", "trade goods"])
             or "Dust" in item_name
             or "Essence" in item_name
             or "Shard" in item_name
@@ -620,9 +643,7 @@ class CraftingEngine:
         shuffles = []
 
         for recipe in self.tailoring_recipes:
-            if recipe.get("quality") not in ["uncommon", "rare"] or recipe.get("ilvl", 0) <= 0:
-                continue
-            if recipe.get("is_cooldown") or recipe.get("cooldown_seconds", 0) > 0 or recipe["name"] == "Mooncloth":
+            if not self.is_disenchantable(recipe):
                 continue
             if recipe.get("skill_req", 0) > max_skill:
                 continue
@@ -691,7 +712,7 @@ class CraftingEngine:
             deposit_24h = max(1, int(vendor_price * 0.30)) if vendor_price > 0 else 0
             deposit_48h = max(1, int(vendor_price * 0.60)) if vendor_price > 0 else 0
 
-            is_green = recipe.get("quality") in ["uncommon", "rare"]
+            is_green = self.is_disenchantable(recipe)
             de_data = self.calculate_disenchant_value(recipe.get("ilvl", 0), recipe.get("quality", "common"), "armor") if is_green else {"edv": 0, "breakdown": []}
             edv = de_data.get("edv", 0)
 
@@ -881,7 +902,7 @@ class CraftingEngine:
                         else:
                             marginal_cost += deficit * self.get_price(rg_name)
 
-                is_green = r.get("quality") in ["uncommon", "rare"]
+                is_green = self.is_disenchantable(r)
                 edv = self.calculate_disenchant_value(r.get("ilvl", 0), r.get("quality", "common"), "armor")["edv"] if is_green else 0
                 ah_val = int(self.get_price(r["name"]) * (1.0 - ah_cut))
                 vendor_val = r.get("vendor_price", 0)

@@ -3136,7 +3136,7 @@
     "yellow": 290,
     "green": 305,
     "grey": 320,
-    "quality": "rare",
+    "quality": "common",
     "reagents": [
       {
         "item": "Felcloth",
@@ -3293,7 +3293,7 @@
     "yellow": 315,
     "green": 330,
     "grey": 345,
-    "quality": "rare",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Runecloth",
