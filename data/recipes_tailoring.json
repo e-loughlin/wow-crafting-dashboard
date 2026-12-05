@@ -380,7 +380,7 @@
     "yellow": 55,
     "green": 72,
     "grey": 90,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Linen Cloth",
@@ -432,7 +432,7 @@
     "yellow": 65,
     "green": 82,
     "grey": 100,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Linen Cloth",
@@ -526,7 +526,7 @@
     "yellow": 55,
     "green": 72,
     "grey": 90,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Linen Cloth",
@@ -612,7 +612,7 @@
     "yellow": 95,
     "green": 112,
     "grey": 130,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Linen Cloth",
@@ -702,7 +702,7 @@
     "yellow": 95,
     "green": 112,
     "grey": 130,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Linen Cloth",
@@ -832,7 +832,7 @@
     "yellow": 105,
     "green": 122,
     "grey": 140,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Linen Cloth",
@@ -918,7 +918,7 @@
     "yellow": 110,
     "green": 127,
     "grey": 145,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Woolen Cloth",
@@ -974,7 +974,7 @@
     "yellow": 115,
     "green": 132,
     "grey": 150,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Woolen Cloth",
@@ -1004,7 +1004,7 @@
     "yellow": 120,
     "green": 137,
     "grey": 155,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Woolen Cloth",
@@ -1094,7 +1094,7 @@
     "yellow": 130,
     "green": 147,
     "grey": 165,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Woolen Cloth",
@@ -1124,7 +1124,7 @@
     "yellow": 135,
     "green": 152,
     "grey": 170,
-    "quality": "uncommon",
+    "quality": "common",
     "reagents": [
       {
         "item": "Bolt of Woolen Cloth",
@@ -1150,7 +1150,7 @@
     "yellow": 135,
     "green": 152,
     "grey": 170,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Woolen Cloth",
@@ -1288,7 +1288,7 @@
     "yellow": 150,
     "green": 167,
     "grey": 185,
-    "quality": "uncommon",
+    "quality": "rare",
     "reagents": [
       {
         "item": "Bolt of Silk Cloth",
@@ -1412,7 +1412,7 @@
     "yellow": 155,
     "green": 160,
     "grey": 165,
-    "quality": "uncommon",
+    "quality": "common",
     "reagents": [
       {
         "item": "Bolt of Silk Cloth",
@@ -1476,7 +1476,7 @@
     "yellow": 170,
     "green": 175,
     "grey": 180,
-    "quality": "uncommon",
+    "quality": "common",
     "reagents": [
       {
         "item": "Bolt of Silk Cloth",
@@ -1700,7 +1700,7 @@
     "yellow": 195,
     "green": 210,
     "grey": 225,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Silk Cloth",
@@ -1768,7 +1768,7 @@
     "yellow": 195,
     "green": 210,
     "grey": 225,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Silk Cloth",
@@ -1896,7 +1896,7 @@
     "yellow": 205,
     "green": 215,
     "grey": 225,
-    "quality": "uncommon",
+    "quality": "common",
     "reagents": [
       {
         "item": "Bolt of Silk Cloth",
@@ -1956,7 +1956,7 @@
     "yellow": 205,
     "green": 220,
     "grey": 235,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Silk Cloth",
@@ -1986,7 +1986,7 @@
     "yellow": 210,
     "green": 225,
     "grey": 240,
-    "quality": "uncommon",
+    "quality": "rare",
     "reagents": [
       {
         "item": "Bolt of Mageweave",
@@ -2028,7 +2028,7 @@
     "yellow": 215,
     "green": 225,
     "grey": 235,
-    "quality": "uncommon",
+    "quality": "common",
     "reagents": [
       {
         "item": "Bolt of Silk Cloth",
@@ -2470,7 +2470,7 @@
     "yellow": 240,
     "green": 255,
     "grey": 270,
-    "quality": "uncommon",
+    "quality": "rare",
     "reagents": [
       {
         "item": "Bolt of Mageweave",
@@ -2504,7 +2504,7 @@
     "yellow": 240,
     "green": 255,
     "grey": 270,
-    "quality": "uncommon",
+    "quality": "rare",
     "reagents": [
       {
         "item": "Bolt of Mageweave",
@@ -2538,7 +2538,7 @@
     "yellow": 240,
     "green": 255,
     "grey": 270,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Mageweave",
@@ -2654,7 +2654,7 @@
     "yellow": 240,
     "green": 245,
     "grey": 250,
-    "quality": "uncommon",
+    "quality": "common",
     "reagents": [
       {
         "item": "Bolt of Mageweave",
@@ -2838,7 +2838,7 @@
     "yellow": 265,
     "green": 280,
     "grey": 295,
-    "quality": "uncommon",
+    "quality": "rare",
     "reagents": [
       {
         "item": "Bolt of Mageweave",
@@ -2880,7 +2880,7 @@
     "yellow": 270,
     "green": 285,
     "grey": 300,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Runecloth",
@@ -2978,7 +2978,7 @@
     "yellow": 275,
     "green": 290,
     "grey": 305,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Runecloth",
@@ -3042,7 +3042,7 @@
     "yellow": 290,
     "green": 305,
     "grey": 320,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Runecloth",
@@ -3076,7 +3076,7 @@
     "yellow": 290,
     "green": 305,
     "grey": 320,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Runecloth",
@@ -3225,7 +3225,7 @@
     "yellow": 300,
     "green": 315,
     "grey": 330,
-    "quality": "common",
+    "quality": "rare",
     "reagents": [
       {
         "item": "Felcloth",
@@ -3259,7 +3259,7 @@
     "yellow": 315,
     "green": 330,
     "grey": 345,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Runecloth",
@@ -3377,7 +3377,7 @@
     "yellow": 315,
     "green": 330,
     "grey": 345,
-    "quality": "common",
+    "quality": "uncommon",
     "reagents": [
       {
         "item": "Bolt of Runecloth",
@@ -3437,7 +3437,7 @@
     "yellow": 315,
     "green": 330,
     "grey": 345,
-    "quality": "common",
+    "quality": "rare",
     "reagents": [
       {
         "item": "Bolt of Runecloth",
@@ -3529,7 +3529,7 @@
     "yellow": 315,
     "green": 330,
     "grey": 345,
-    "quality": "common",
+    "quality": "epic",
     "reagents": [
       {
         "item": "Felcloth",
