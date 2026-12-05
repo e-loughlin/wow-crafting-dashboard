@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local secrets & Blizzard API cache
+data/config.json
+data/blizzard_cache.json
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db

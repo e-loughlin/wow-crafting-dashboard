@@ -32,11 +32,11 @@ A dedicated, safe, and automated strategy engine designed for **World of Warcraf
 ## 🚀 Quick Start
 
 ### 1. Launch the Server
-From the root directory or `apps/wow-crafting-dashboard`:
+From the repository root:
 ```powershell
-python apps/wow-crafting-dashboard/server.py 8000
+python server.py 8000
 ```
-Or double-click `apps/wow-crafting-dashboard/run.bat`.
+Or double-click `run.bat`.
 
 ### 2. Open the Web Dashboard
 Open your web browser and navigate to:
